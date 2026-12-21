@@ -1,0 +1,3 @@
+effective_date,action,symbol,current_symbol,isin,company,source_url_or_file,notes,event_kind,bse_code
+2026-09-30,remove,AGARWALEYE,AGARWALEYE,INE943P01029,Dr. Agarwal's Health Care Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,JLHL,JLHL,INE682M01020,Jupiter Life Line Hospitals Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,

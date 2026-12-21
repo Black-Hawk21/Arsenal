@@ -1,0 +1,9 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYMETAL,2014-07-09 14:58,2014-07-09,http://nseindia.com/content/indices/ind_cnxmetallist.csv,15,15,MATCH,0,,,
+NIFTYMETAL,2015-03-25 07:32,2015-03-25,http://nseindia.com/content/indices/ind_cnxmetallist.csv,15,15,MATCH,0,,,
+NIFTYMETAL,2017-10-26 20:55,2017-10-26,http://www.niftyindices.com:80/IndexConstituent/ind_niftymetallist.csv,15,15,MATCH,0,,,
+NIFTYMETAL,2018-02-15 19:31,2018-02-15,http://www.niftyindices.com:80/IndexConstituent/ind_niftymetallist.csv,15,15,MATCH,0,,,
+NIFTYMETAL,2019-01-11 00:45,2019-01-11,http://niftyindices.com:80/IndexConstituent/ind_niftymetallist.csv,15,15,MATCH,0,,,
+NIFTYMETAL,2023-08-11 23:34,2023-08-11,https://www.niftyindices.com/IndexConstituent/ind_niftymetallist.csv,15,15,MATCH,0,,,
+NIFTYMETAL,2023-08-13 07:53,2023-08-13,http://www.niftyindices.com/IndexConstituent/ind_niftymetallist.csv,15,15,MATCH,0,,,
+NIFTYMETAL,2026-03-12 12:42,2026-03-12,https://niftyindices.com/IndexConstituent/ind_niftymetallist.csv,15,15,MATCH,0,,,

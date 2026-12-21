@@ -1,0 +1,63 @@
+effective_date,action,symbol,bse_code,company,source,notes
+2015-06-22,remove,TATAPOWER,500400,Tata Power Co. Ltd.,https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20150522-22,semi-annual reconstitution
+2015-06-22,add,LUPIN,500257,Lupin Ltd.,https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20150522-22,semi-annual reconstitution
+2015-12-21,remove,VEDL,500295,Vedanta Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/264944_mr-reviewofspbseindices-20151120.pdf,semi-annual reconstitution
+2015-12-21,remove,HINDALCO,500440,Hindalco Industries Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/264944_mr-reviewofspbseindices-20151120.pdf,semi-annual reconstitution
+2015-12-21,add,ADANIPORTS,532921,Adani Ports and Special Economic Zone Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/264944_mr-reviewofspbseindices-20151120.pdf,semi-annual reconstitution
+2015-12-21,add,ASIANPAINT,500820,Asian Paints Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/264944_mr-reviewofspbseindices-20151120.pdf,semi-annual reconstitution
+2016-06-20,remove,BHEL,500103,Bharat Heavy Electricals Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/349744_mediarelease-reviews&pbseindices.pdf,semi-annual reconstitution
+2016-06-20,add,POWERGRID,532898,Power Grid Corporation of India Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/349744_mediarelease-reviews&pbseindices.pdf,semi-annual reconstitution
+2017-06-19,remove,GAIL,532155,GAIL (India) Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/529549_mediarelease-reconstitutionofs&pbseindices20170519.pdf,semi-annual reconstitution
+2017-06-19,add,KOTAKBANK,500247,Kotak Mahindra Bank Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/529549_mediarelease-reconstitutionofs&pbseindices20170519.pdf,semi-annual reconstitution
+2017-06-19,add,TATAMTRDVR,570001,Tata Motors Ltd. DVR,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/529549_mediarelease-reconstitutionofs&pbseindices20170519.pdf,DVR share class added alongside Tata Motors (31 securities / 30 companies)
+2017-12-18,remove,CIPLA,500087,Cipla Ltd.,https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20171117-23,semi-annual reconstitution
+2017-12-18,remove,LUPIN,500257,Lupin Ltd.,https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20171117-23,semi-annual reconstitution
+2017-12-18,add,INDUSINDBK,532187,IndusInd Bank Ltd.,https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20171117-23,semi-annual reconstitution
+2017-12-18,add,YESBANK,532648,Yes Bank Ltd.,https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20171117-23,semi-annual reconstitution
+2018-06-18,remove,DRREDDY,500124,Dr. Reddy's Laboratories Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/710951_mediarelease-reconstitutionofs&pbseindices-20180518.pdf,semi-annual reconstitution
+2018-06-18,add,VEDL,500295,Vedanta Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/710951_mediarelease-reconstitutionofs&pbseindices-20180518.pdf,semi-annual reconstitution
+2018-12-24,remove,WIPRO,507685,Wipro Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/821358_mediarelease-reconstitutionofs&pbseindices-20181122.pdf,semi-annual reconstitution
+2018-12-24,remove,ADANIPORTS,532921,Adani Ports and Special Economic Zone Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/821358_mediarelease-reconstitutionofs&pbseindices-20181122.pdf,semi-annual reconstitution
+2018-12-24,add,HCLTECH,532281,HCL Technologies Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/821358_mediarelease-reconstitutionofs&pbseindices-20181122.pdf,semi-annual reconstitution
+2018-12-24,add,BAJFINANCE,500034,Bajaj Finance Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/821358_mediarelease-reconstitutionofs&pbseindices-20181122.pdf,semi-annual reconstitution
+2019-06-24,remove,COALINDIA,533278,Coal India Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/934158_mediarelease-reconstitutionofs&pbseindices-20190524.pdf,semi-annual reconstitution (add/drop list in attached xls; names from secondary sources)
+2019-06-24,add,TECHM,532755,Tech Mahindra Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/934158_mediarelease-reconstitutionofs&pbseindices-20190524.pdf,semi-annual reconstitution (add/drop list in attached xls; names from secondary sources)
+2019-12-23,remove,VEDL,500295,Vedanta Ltd.,https://www.moneycontrol.com/news/business/yes-bank-tata-motors-others-to-be-removed-from-sensex-from-december-23-4665741.html,semi-annual reconstitution (BSE notice of 22 Nov 2019; secondary source cited)
+2019-12-23,remove,YESBANK,532648,Yes Bank Ltd.,https://www.moneycontrol.com/news/business/yes-bank-tata-motors-others-to-be-removed-from-sensex-from-december-23-4665741.html,semi-annual reconstitution
+2019-12-23,remove,TATAMOTORS,500570,Tata Motors Ltd.,https://www.moneycontrol.com/news/business/yes-bank-tata-motors-others-to-be-removed-from-sensex-from-december-23-4665741.html,semi-annual reconstitution
+2019-12-23,remove,TATAMTRDVR,570001,Tata Motors Ltd. DVR,https://www.moneycontrol.com/news/business/yes-bank-tata-motors-others-to-be-removed-from-sensex-from-december-23-4665741.html,DVR removed with Tata Motors
+2019-12-23,add,NESTLEIND,500790,Nestle India Ltd.,https://www.moneycontrol.com/news/business/yes-bank-tata-motors-others-to-be-removed-from-sensex-from-december-23-4665741.html,semi-annual reconstitution
+2019-12-23,add,TITAN,500114,Titan Company Ltd.,https://www.moneycontrol.com/news/business/yes-bank-tata-motors-others-to-be-removed-from-sensex-from-december-23-4665741.html,semi-annual reconstitution
+2019-12-23,add,ULTRACEMCO,532538,UltraTech Cement Ltd.,https://www.moneycontrol.com/news/business/yes-bank-tata-motors-others-to-be-removed-from-sensex-from-december-23-4665741.html,semi-annual reconstitution
+2020-06-22,remove,HEROMOTOCO,500182,Hero MotoCorp Ltd.,https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20200522-13,semi-annual reconstitution
+2020-06-22,add,BAJAJFINSV,532978,Bajaj Finserv Ltd.,https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20200522-13,semi-annual reconstitution
+2020-12-21,remove,TATASTEEL,500470,Tata Steel Ltd.,https://en.wikipedia.org/wiki/BSE_SENSEX,semi-annual reconstitution (secondary source)
+2020-12-21,add,DRREDDY,500124,Dr. Reddy's Laboratories Ltd.,https://en.wikipedia.org/wiki/BSE_SENSEX,semi-annual reconstitution (secondary source)
+2021-06-21,remove,ONGC,500312,Oil & Natural Gas Corp. Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/1379959_mediareleasereconstitutionofs&pbseindices20210521.pdf,semi-annual reconstitution
+2021-06-21,add,TATASTEEL,500470,Tata Steel Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/1379959_mediareleasereconstitutionofs&pbseindices20210521.pdf,semi-annual reconstitution
+2021-12-20,remove,BAJAJ-AUTO,532977,Bajaj Auto Ltd.,https://en.wikipedia.org/wiki/List_of_BSE_SENSEX_companies,semi-annual reconstitution (secondary source)
+2021-12-20,add,WIPRO,507685,Wipro Ltd.,https://en.wikipedia.org/wiki/List_of_BSE_SENSEX_companies,semi-annual reconstitution (secondary source)
+2022-12-19,remove,DRREDDY,500124,Dr. Reddy's Laboratories Ltd.,https://en.wikipedia.org/wiki/List_of_BSE_SENSEX_companies,semi-annual reconstitution (secondary source)
+2022-12-19,add,TATAMOTORS,500570,Tata Motors Ltd.,https://en.wikipedia.org/wiki/List_of_BSE_SENSEX_companies,semi-annual reconstitution (secondary source)
+2023-07-13,remove,HDFC,500010,Housing Development Finance Corporation Ltd.,https://en.wikipedia.org/wiki/List_of_BSE_SENSEX_companies,HDFC merged into HDFC Bank (secondary source)
+2023-07-13,add,JSWSTEEL,500228,JSW Steel Ltd.,https://en.wikipedia.org/wiki/List_of_BSE_SENSEX_companies,replacement for HDFC (secondary source)
+2023-07-20,add,JIOFIN,543940,Jio Financial Services Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/1465858_mediareleasechangestothes&pbseindices20230831.pdf,demerger dummy (spun off from Reliance) carried at zero price
+2023-09-01,remove,JIOFIN,543940,Jio Financial Services Ltd.,https://www.bseindia.com/downloads/SPDJ_ANN/MediaReleasePDF/1465858_mediareleasechangestothes&pbseindices20230831.pdf,spun-off entity excluded after listing
+2024-06-24,remove,WIPRO,507685,Wipro Ltd.,https://en.wikipedia.org/wiki/List_of_BSE_SENSEX_companies,semi-annual reconstitution (secondary source)
+2024-06-24,add,ADANIPORTS,532921,Adani Ports and Special Economic Zone Ltd.,https://en.wikipedia.org/wiki/List_of_BSE_SENSEX_companies,semi-annual reconstitution (secondary source)
+2024-12-23,remove,JSWSTEEL,500228,JSW Steel Ltd.,https://en.wikipedia.org/wiki/List_of_BSE_SENSEX_companies,semi-annual reconstitution (secondary source)
+2024-12-23,add,ZOMATO,543320,Zomato Ltd. (now Eternal),https://en.wikipedia.org/wiki/List_of_BSE_SENSEX_companies,semi-annual reconstitution (secondary source)
+2025-01-06,add,ITCHOTELS,544325,ITC Hotels Ltd.,https://www.bseindices.com/DisplayNoticescircular/20250130-42,demerger dummy (spun off from ITC) carried at zero price
+2025-02-05,remove,ITCHOTELS,544325,ITC Hotels Ltd.,https://www.bseindices.com/DisplayNoticescircular/20250130-42,spun-off entity excluded after listing
+2025-06-23,remove,NESTLEIND,500790,Nestle India Ltd.,https://www.bseindices.com/Downloads/MediaRelease/Reconstitution_of_BSE_Indices_20252205.pdf,semi-annual reconstitution
+2025-06-23,remove,INDUSINDBK,532187,IndusInd Bank Ltd.,https://www.bseindices.com/Downloads/MediaRelease/Reconstitution_of_BSE_Indices_20252205.pdf,semi-annual reconstitution
+2025-06-23,add,TRENT,500251,Trent Ltd.,https://www.bseindices.com/Downloads/MediaRelease/Reconstitution_of_BSE_Indices_20252205.pdf,semi-annual reconstitution
+2025-06-23,add,BEL,500049,Bharat Electronics Ltd.,https://www.bseindices.com/Downloads/MediaRelease/Reconstitution_of_BSE_Indices_20252205.pdf,semi-annual reconstitution
+2025-10-14,add,TMCV,544569,TML Commercial Vehicles Ltd. (now Tata Motors Ltd.),https://www.bseindices.com/DisplayNoticescircular/20251113-9,demerger dummy (spun off from Tata Motors) carried at zero price; add date assumed equal to NSE (14 Oct 2025)
+2025-11-17,remove,TMCV,544569,Tata Motors Ltd. (formerly TML Commercial Vehicles),https://www.bseindices.com/DisplayNoticescircular/20251113-9,spun-off entity excluded after listing
+2025-12-05,add,KWIL,544656,Kwality Wall's (India) Ltd.,https://www.bseindices.com/DisplayNoticescircular/20251128-11,demerger dummy (spun off from Hindustan Unilever) carried at zero price
+2025-12-22,remove,TMPV,500570,Tata Motors Passenger Vehicles Ltd. (TMPV),https://www.bseindices.com/DisplayNoticescircular/20251121-50,semi-annual reconstitution
+2025-12-22,add,INDIGO,539448,InterGlobe Aviation Ltd.,https://www.bseindices.com/DisplayNoticescircular/20251121-50,semi-annual reconstitution
+2026-02-24,remove,KWIL,544656,Kwality Wall's (India) Ltd.,https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20260220-22,spun-off entity excluded after listing
+2026-12-21,remove,TRENT,500251,Trent Ltd.,https://www.bseindia.com/downloads/UploadDocs/Notices/20261120-18/20261120-18.pdf,UPCOMING semi-annual reconstitution (announced 20 Nov 2026)
+2026-12-21,add,SHRIRAMFIN,511218,Shriram Finance Ltd.,https://www.bseindia.com/downloads/UploadDocs/Notices/20261120-18/20261120-18.pdf,UPCOMING semi-annual reconstitution (announced 20 Nov 2026)

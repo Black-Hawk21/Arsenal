@@ -1,0 +1,56 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+ABBOTINDIA,ABBOTINDIA,2025-06-25,,Abbott India Ltd.,True
+AJANTPHARM,AJANTPHARM,2025-06-25,,Ajanta Pharmaceuticals Ltd.,True
+ALIVUS,ALIVUS,2025-06-25,2025-09-30,Alivus Life Sciences Ltd.,True
+ALKEM,ALKEM,2025-06-25,,Alkem Laboratories Ltd.,True
+APLLTD,APLLTD,2025-06-25,2026-03-30,Alembic Pharmaceuticals Ltd.,True
+APOLLOHOSP,APOLLOHOSP,2025-06-25,,Apollo Hospitals Enterprise Ltd.,True
+ASTERDM,ASTERDM,2025-06-25,,Aster DM Quality Care Ltd.,True
+ASTRAZEN,ASTRAZEN,2025-06-25,2026-03-30,AstraZenca Pharma India Ltd.,True
+AUROPHARMA,AUROPHARMA,2025-06-25,,Aurobindo Pharma Ltd.,True
+BIOCON,BIOCON,2025-06-25,,Biocon Ltd.,True
+CAPLIPOINT,CAPLIPOINT,2025-06-25,,Caplin Point Laboratories Ltd.,True
+CIPLA,CIPLA,2025-06-25,,Cipla Ltd.,True
+COHANCE,COHANCE,2025-06-25,,Cohance Lifesciences Ltd.,True
+CONCORDBIO,CONCORDBIO,2025-06-25,,Concord Biotech Ltd.,True
+DIVISLAB,DIVISLAB,2025-06-25,,Divi's Laboratories Ltd.,True
+DRREDDY,DRREDDY,2025-06-25,,Dr. Reddy's Laboratories Ltd.,True
+EMCURE,EMCURE,2025-06-25,,Emcure Pharmaceuticals Ltd.,True
+ERIS,ERIS,2025-06-25,2026-09-30,Eris Lifesciences Ltd.,True
+FORTIS,FORTIS,2025-06-25,,Fortis Healthcare Ltd.,True
+GLAND,GLAND,2025-06-25,,Gland Pharma Ltd.,True
+GLAXO,GLAXO,2025-06-25,,Glaxosmithkline Pharmaceuticals Ltd.,True
+GLENMARK,GLENMARK,2025-06-25,,Glenmark Pharmaceuticals Ltd.,True
+GRANULES,GRANULES,2025-06-25,,Granules India Ltd.,True
+INDGN,INDGN,2025-06-25,2026-09-30,Indegene Ltd.,True
+IPCALAB,IPCALAB,2025-06-25,,Ipca Laboratories Ltd.,True
+JBCHEPHARM,JBCHEPHARM,2025-06-25,2026-07-17,J.B. Chemicals & Pharmaceuticals Ltd.,True
+JUBLPHARMA,JUBLPHARMA,2025-06-25,2026-09-30,Jubilant Pharmova Ltd.,True
+KIMS,KIMS,2025-06-25,,Krishna Institute of Medical Sciences Ltd.,True
+LALPATHLAB,LALPATHLAB,2025-06-25,,Dr. Lal Path Labs Ltd.,True
+LAURUSLABS,LAURUSLABS,2025-06-25,,Laurus Labs Ltd.,True
+LUPIN,LUPIN,2025-06-25,,Lupin Ltd.,True
+MANKIND,MANKIND,2025-06-25,,Mankind Pharma Ltd.,True
+MAXHEALTH,MAXHEALTH,2025-06-25,,Max Healthcare Institute Ltd.,True
+MEDANTA,MEDANTA,2025-06-25,,Global Health Ltd.,True
+METROPOLIS,METROPOLIS,2025-06-25,2026-03-30,Metropolis Healthcare Ltd.,True
+NATCOPHARM,NATCOPHARM,2025-06-25,,NATCO Pharma Ltd.,True
+NEULANDLAB,NEULANDLAB,2025-06-25,,Neuland Laboratories Ltd.,True
+NH,NH,2025-06-25,,Narayana Hrudayalaya Ltd.,True
+PFIZER,PFIZER,2025-06-25,2026-09-30,Pfizer Ltd.,True
+POLYMED,POLYMED,2025-06-25,,Poly Medicure Ltd.,True
+PPLPHARMA,PPLPHARMA,2025-06-25,,Piramal Pharma Ltd.,True
+RAINBOW,RAINBOW,2025-06-25,,Rainbow Childrens Medicare Ltd.,True
+SAILIFE,SAILIFE,2025-06-25,,Sai Life Sciences Ltd.,True
+SUNPHARMA,SUNPHARMA,2025-06-25,,Sun Pharmaceutical Industries Ltd.,True
+SYNGENE,SYNGENE,2025-06-25,,Syngene International Ltd.,True
+TORNTPHARM,TORNTPHARM,2025-06-25,,Torrent Pharmaceuticals Ltd.,True
+VIJAYA,VIJAYA,2025-06-25,,Vijaya Diagnostic Centre Ltd.,True
+ZYDUSLIFE,ZYDUSLIFE,2025-06-25,,Zydus Lifesciences Ltd.,True
+AGARWALEYE,AGARWALEYE,2025-09-30,2026-03-30,Dr. Agarwal's Health Care Ltd.,False
+ONESOURCE,ONESOURCE,2025-09-30,,Onesource Specialty Pharma Ltd.,False
+WOCKPHARMA,WOCKPHARMA,2025-09-30,,Wockhardt Ltd.,False
+ACUTAAS,ACUTAAS,2026-03-30,,Acutaas Chemicals Ltd.,False
+ANTHEM,ANTHEM,2026-03-30,,Anthem Biosciences Ltd.,False
+BLUEJET,BLUEJET,2026-03-30,2026-09-30,Blue Jet Healthcare Ltd.,False
+RUBICON,RUBICON,2026-09-30,,Rubicon Research Ltd.,False

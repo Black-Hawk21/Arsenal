@@ -1,0 +1,27 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+BRITANNIA,BRITANNIA,2015-01-01,,Britannia Industries Ltd.,True
+COLPAL,COLPAL,2015-01-01,,Colgate Palmolive (India) Ltd.,True
+DABUR,DABUR,2015-01-01,,Dabur India Ltd.,True
+EMAMILTD,EMAMILTD,2015-01-01,2024-03-28,Emami Ltd.,True
+GODREJCP,GODREJCP,2015-01-01,,Godrej Consumer Products Ltd.,True
+GODREJIND,GODREJIND,2015-01-01,2020-06-26,Godrej Industries Ltd.,True
+GSKCONS,GSKCONS,2015-01-01,2019-09-27,GlaxoSmithkline Consumer Healthcare Ltd.*,True
+HINDUNILVR,HINDUNILVR,2015-01-01,,Hindustan Unilever Ltd.,True
+ITC,ITC,2015-01-01,,ITC Ltd.,True
+JUBLFOOD,JUBLFOOD,2015-01-01,2021-09-30,,True
+MARICO,MARICO,2015-01-01,,Marico Ltd.,True
+MCLEODRUSS,MCLEODRUSS,2015-01-01,2015-03-27,McLeod Russel India Ltd.,True
+RASOYPR,RASOYPR,2015-01-01,2015-03-27,Rasoya Proteins Ltd.,True
+TATACONSUM,TATAGLOBAL,2015-01-01,,Tata Consumer Products Ltd.,True
+UBL,UBL,2015-01-01,,United Breweries Ltd.,True
+PGHH,PGHH,2015-03-27,2025-03-28,Procter & Gamble Hygiene & Health Care Ltd.,False
+UNITDSPR,MCDOWELL-N,2015-03-27,,United Spirits Ltd.,False
+NESTLEIND,NESTLEIND,2019-09-27,,Nestle India Ltd.,False
+VBL,VBL,2020-06-26,,Varun Beverages Ltd.,False
+RADICO,RADICO,2021-09-30,,Radico Khaitan Ltd,False
+BALRAMCHIN,BALRAMCHIN,2024-03-28,2025-03-28,Balrampur Chini Mills Ltd.,False
+ITCHOTELS,DUMMYITC,2025-01-06,2025-02-10,ITC Hotels spun off from ITC,False
+EMAMILTD,EMAMILTD,2025-03-28,2026-09-30,Emami Ltd.,False
+PATANJALI,PATANJALI,2025-03-28,,Patanjali Foods Ltd.,False
+KWIL,DUMMYHDLVR,2025-12-05,2026-02-24,Kwality Wall's (India) spun off from Hindustan Unilever,False
+GODFRYPHLP,GODFRYPHLP,2026-09-30,,Godfrey Phillips India Ltd.,False

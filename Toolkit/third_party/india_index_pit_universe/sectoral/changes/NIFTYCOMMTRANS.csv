@@ -1,0 +1,12 @@
+effective_date,action,symbol,current_symbol,isin,company,source_url_or_file,notes,event_kind,bse_code
+2026-07-31,add,DUMMYINXGN,DUMMYINXGN,DUM510W01014,Inox Green demerger entity; still carried as dummy on 30 Nov 2026,https://www.niftyindices.com/Press_Release/ind_prs28072026_1.pdf,demerger dummy DUMMYINXGN included at zero price,dummy-add,
+2026-09-30,remove,AWFIS,AWFIS,INE108V01019,Awfis Space Solutions Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,BLUEDART,BLUEDART,INE233B01017,Blue Dart Express Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,HEMIPROP,HEMIPROP,INE0AJG01018,Hemisphere Properties India Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,INOXGREEN,INOXGREEN,INE510W01014,Inox Green Energy Services Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,NESCO,NESCO,INE317F01035,Nesco Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,SMARTWORKS,SMARTWORKS,INE0NAZ01010,Smartworks Coworking Spaces Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,add,CMPDI,CMPDI,INE05HV01027,Central Mine Planning & Design Institute Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,add,KMEW,KMEW,INE0CJD01029,Knowledge Marine & Engineering Works Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,add,SHADOWFAX,SHADOWFAX,INE12UN01015,Shadowfax Technologies Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,add,SHREEJISPG,SHREEJISPG,INE1B6101010,Shreeji Shipping Global Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,

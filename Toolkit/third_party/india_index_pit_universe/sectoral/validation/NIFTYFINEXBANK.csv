@@ -1,0 +1,2 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYFINEXBANK,2026-03-11 19:12,2026-03-11,https://www.niftyindices.com/IndexConstituent/ind_niftyfinancialservicesexbank_list.csv,30,30,MATCH,0,,,

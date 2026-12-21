@@ -1,0 +1,61 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+AXISBANK,AXISBANK,2015-01-01,,Axis Bank Ltd.,True
+BAJAJ-AUTO,BAJAJ-AUTO,2015-01-01,2021-12-20,Bajaj Auto Ltd.,True
+BHARTIARTL,BHARTIARTL,2015-01-01,,Bharti Airtel Ltd.,True
+BHEL,BHEL,2015-01-01,2016-06-20,Bharat Heavy Electricals Ltd.,True
+CIPLA,CIPLA,2015-01-01,2017-12-18,Cipla Ltd.,True
+COALINDIA,COALINDIA,2015-01-01,2019-06-24,Coal India Ltd.,True
+DRREDDY,DRREDDY,2015-01-01,2018-06-18,Dr. Reddy's Laboratories Ltd.,True
+GAIL,GAIL,2015-01-01,2017-06-19,GAIL (India) Ltd.,True
+HDFC,HDFC,2015-01-01,2023-07-13,Housing Development Finance Corporation Ltd.,True
+HDFCBANK,HDFCBANK,2015-01-01,,HDFC Bank Ltd.,True
+HEROMOTOCO,HEROMOTOCO,2015-01-01,2020-06-22,Hero MotoCorp Ltd.,True
+HINDALCO,HINDALCO,2015-01-01,2015-12-21,Hindalco Industries Ltd.,True
+HINDUNILVR,HINDUNILVR,2015-01-01,,Hindustan Unilever Ltd.,True
+ICICIBANK,ICICIBANK,2015-01-01,,ICICI Bank Ltd.,True
+INFY,INFY,2015-01-01,,Infosys Ltd.,True
+ITC,ITC,2015-01-01,,ITC Ltd.,True
+LT,LT,2015-01-01,,Larsen & Toubro Ltd.,True
+M&M,M&M,2015-01-01,,Mahindra & Mahindra Ltd.,True
+MARUTI,MARUTI,2015-01-01,,Maruti Suzuki India Ltd.,True
+NTPC,NTPC,2015-01-01,,NTPC Ltd.,True
+ONGC,ONGC,2015-01-01,2021-06-21,Oil & Natural Gas Corp. Ltd.,True
+RELIANCE,RELIANCE,2015-01-01,,Reliance Industries Ltd.,True
+SBIN,SBIN,2015-01-01,,State Bank of India,True
+SUNPHARMA,SUNPHARMA,2015-01-01,,Sun Pharmaceutical Industries Ltd.,True
+TATAPOWER,TATAPOWER,2015-01-01,2015-06-22,Tata Power Co. Ltd.,True
+TATASTEEL,TATASTEEL,2015-01-01,2020-12-21,Tata Steel Ltd.,True
+TCS,TCS,2015-01-01,,Tata Consultancy Services Ltd.,True
+TMPV,TATAMOTORS,2015-01-01,2019-12-23,Tata Motors Ltd.,True
+VEDL,SSLT,2015-01-01,2015-12-21,Vedanta Ltd.,True
+WIPRO,WIPRO,2015-01-01,2018-12-24,Wipro Ltd.,True
+LUPIN,LUPIN,2015-06-22,2017-12-18,Lupin Ltd.,False
+ADANIPORTS,ADANIPORTS,2015-12-21,2018-12-24,Adani Ports and Special Economic Zone Ltd.,False
+ASIANPAINT,ASIANPAINT,2015-12-21,,Asian Paints Ltd.,False
+POWERGRID,POWERGRID,2016-06-20,,Power Grid Corporation of India Ltd.,False
+KOTAKBANK,KOTAKBANK,2017-06-19,,Kotak Mahindra Bank Ltd.,False
+TATAMTRDVR,TATAMTRDVR,2017-06-19,2019-12-23,Tata Motors Ltd. DVR,False
+INDUSINDBK,INDUSINDBK,2017-12-18,2025-06-23,IndusInd Bank Ltd.,False
+YESBANK,YESBANK,2017-12-18,2019-12-23,Yes Bank Ltd.,False
+VEDL,VEDL,2018-06-18,2019-12-23,Vedanta Ltd.,False
+BAJFINANCE,BAJFINANCE,2018-12-24,,Bajaj Finance Ltd.,False
+HCLTECH,HCLTECH,2018-12-24,,HCL Technologies Ltd.,False
+TECHM,TECHM,2019-06-24,,Tech Mahindra Ltd.,False
+NESTLEIND,NESTLEIND,2019-12-23,2025-06-23,Nestle India Ltd.,False
+TITAN,TITAN,2019-12-23,,Titan Company Ltd.,False
+ULTRACEMCO,ULTRACEMCO,2019-12-23,,UltraTech Cement Ltd.,False
+BAJAJFINSV,BAJAJFINSV,2020-06-22,,Bajaj Finserv Ltd.,False
+DRREDDY,DRREDDY,2020-12-21,2022-12-19,Dr. Reddy's Laboratories Ltd.,False
+TATASTEEL,TATASTEEL,2021-06-21,,Tata Steel Ltd.,False
+WIPRO,WIPRO,2021-12-20,2024-06-24,Wipro Ltd.,False
+TMPV,TATAMOTORS,2022-12-19,2025-12-22,Tata Motors Ltd.,False
+JSWSTEEL,JSWSTEEL,2023-07-13,2024-12-23,JSW Steel Ltd.,False
+JIOFIN,DUMMYREL,2023-07-20,2023-09-01,Jio Financial Services Ltd.,False
+ADANIPORTS,ADANIPORTS,2024-06-24,,Adani Ports and Special Economic Zone Ltd.,False
+ETERNAL,ZOMATO,2024-12-23,,Eternal Ltd.,False
+ITCHOTELS,DUMMYITC,2025-01-06,2025-02-05,ITC Hotels Ltd.,False
+BEL,BEL,2025-06-23,,Bharat Electronics Ltd.,False
+TRENT,TRENT,2025-06-23,,Trent Ltd.,False
+TMCV,DUMMYTATAM,2025-10-14,2025-11-17,TML Commercial Vehicles Ltd. (now Tata Motors Ltd.),False
+KWIL,DUMMYHDLVR,2025-12-05,2026-02-24,Kwality Wall's (India) Ltd.,False
+INDIGO,INDIGO,2025-12-22,,InterGlobe Aviation Ltd.,False

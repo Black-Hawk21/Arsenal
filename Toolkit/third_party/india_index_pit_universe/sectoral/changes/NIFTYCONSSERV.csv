@@ -1,0 +1,4 @@
+effective_date,action,symbol,current_symbol,isin,company,source_url_or_file,notes,event_kind,bse_code
+2026-09-30,remove,CRIZAC,CRIZAC,INE0S4R01014,Crizac Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,RTNINDIA,RTNINDIA,INE834M01019,RattanIndia Enterprises Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,TRAVELFOOD,TRAVELFOOD,INE103V01028,Travel Food Services Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,

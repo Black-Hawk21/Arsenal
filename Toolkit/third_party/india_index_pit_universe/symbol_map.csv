@@ -1,0 +1,1530 @@
+isin,symbol,first_traded,last_traded,current_or_last_symbol,event_type,event_date,successor,source
+INE466L01020,IIFLWAM,2019-09-19,2023-01-20,360ONE,symbol change,2023-01-23,360ONE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE466L01020,360ONE,2023-01-23,2023-03-01,360ONE,ISIN change (same ticker continues),2023-03-01,360ONE,NSE bhavcopy ISIN continuity
+INE466L01038,360ONE,2023-03-02,2026-11-27,360ONE,listed (trading),,,NSE bhavcopy
+,BIRLA3M,,,3MINDIA,symbol change,2004-06-15,3MINDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE470A01017,3MINDIA,2014-08-01,2026-11-27,3MINDIA,listed (trading),,,NSE bhavcopy
+INE111B01023,FINANTECH,2014-08-01,2017-01-18,63MOONS,symbol change,2017-01-19,63MOONS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE111B01023,63MOONS,2017-01-19,2026-11-27,63MOONS,listed (trading),,,NSE bhavcopy
+INE883F01010,AADHARHFC,2024-05-15,2026-11-27,AADHARHFC,listed (trading),,,NSE bhavcopy
+INE767A01016,AARTIDRUGS,2014-08-01,2026-11-27,AARTIDRUGS,listed (trading),,,NSE bhavcopy
+INE769A01020,AARTIIND,2014-08-01,2026-11-27,AARTIIND,listed (trading),,,NSE bhavcopy
+INE216P01012,AAVAS,2018-10-08,2026-11-27,AAVAS,listed (trading),,,NSE bhavcopy
+,ABANLLOYD,,,ABAN,symbol change,2005-01-17,ABANLOYD,NSE symbolchange.csv / bhavcopy ISIN continuity
+,ABANLOYD,,,ABAN,symbol change,2006-08-18,ABAN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE421A01028,ABAN,2014-08-01,2026-11-27,ABAN,listed (trading),,,NSE bhavcopy
+INE117A01022,ABB,2014-08-01,2026-11-27,ABB,listed (trading),,,NSE bhavcopy
+INE358A01014,ABBOTINDIA,2014-08-01,2026-11-27,ABBOTINDIA,listed (trading),,,NSE bhavcopy
+INE674K01013,ABCAPITAL,2017-09-01,2026-11-27,ABCAPITAL,listed (trading),,,NSE bhavcopy
+INE552Z01027,ABDL,2024-07-02,2026-11-27,ABDL,listed (trading),,,NSE bhavcopy
+INE647O01011,PFRL,2014-08-01,2016-01-28,ABFRL,symbol change,2016-01-29,ABFRL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE647O01011,ABFRL,2016-01-29,2026-11-27,ABFRL,listed (trading),,,NSE bhavcopy
+INE067H01016,ABGSHIP,2014-08-01,2019-05-15,ABGSHIP,"delisted (Delisting - Liquidation, NSE date 02-Mar-20)",2019-05-15,,https://www.niftyindices.com/Press_Release/ind_prs12082016.pdf ; NSE bhavcopy last trade date
+,INDRAYON,,,ABIRLANUVO,symbol change,2005-12-07,ABIRLANUVO,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE069A01017,ABIRLANUVO,2014-08-01,2017-07-04,ABIRLANUVO,merged into GRASIM,2017-07-01,GRASIM,manual/mergers.csv (Aditya Birla Nuvo amalgamated into Grasim Industries)
+,DUMMYABFRL,,,ABLBL,demerger dummy (zero-price placeholder),2025-06-23,ABLBL,manual/dummies.csv
+INE14LE01019,ABLBL,2025-06-23,2026-11-27,ABLBL,listed (trading),,,NSE bhavcopy
+INE055A01016,CENTURYTEX,2014-08-01,2024-10-09,ABREL,symbol change,2024-10-10,ABREL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE055A01016,ABREL,2024-10-10,2026-11-27,ABREL,listed (trading),,,NSE bhavcopy
+INE404A01024,ABSLAMC,2021-10-11,2026-11-27,ABSLAMC,listed (trading),,,NSE bhavcopy
+INE012A01025,ACC,2014-08-01,2026-11-27,ACC,listed (trading),,,NSE bhavcopy
+INE731H01025,ACE,2014-08-01,2026-11-27,ACE,listed (trading),,,NSE bhavcopy
+INE128X01021,ACI,2022-11-21,2026-11-27,ACI,listed (trading),,,NSE bhavcopy
+INE152B01027,GATI,2014-08-01,2023-11-29,ACLGATI,symbol change,2023-11-30,ACLGATI,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE152B01027,ACLGATI,2023-11-30,2025-11-11,ACLGATI,stopped trading (reason not stated in index notices),2025-11-11,,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf ; NSE bhavcopy last trade date
+INE622W01025,ACMESOLAR,2024-11-13,2026-11-27,ACMESOLAR,listed (trading),,,NSE bhavcopy
+INE00FF01017,AMIORG,2021-09-14,2025-04-24,ACUTAAS,ISIN change (same ticker continues),2025-04-24,AMIORG,NSE bhavcopy ISIN continuity
+INE00FF01025,AMIORG,2025-04-25,2025-05-30,ACUTAAS,symbol change,2025-06-02,ACUTAAS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE00FF01025,ACUTAAS,2025-06-02,2026-11-27,ACUTAAS,listed (trading),,,NSE bhavcopy
+INE931S01010,ADANITRANS,2015-07-31,2023-08-23,ADANIENSOL,symbol change,2023-08-24,ADANIENSOL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE931S01010,ADANIENSOL,2023-08-24,2026-11-27,ADANIENSOL,listed (trading),,,NSE bhavcopy
+,ADANIEXPO,,,ADANIENT,symbol change,2006-09-20,ADANIENT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE423A01024,ADANIENT,2014-08-01,2026-11-27,ADANIENT,listed (trading),,,NSE bhavcopy
+INE364U01010,ADANIGREEN,2018-06-18,2026-11-27,ADANIGREEN,listed (trading),,,NSE bhavcopy
+,MUNDRAPORT,,,ADANIPORTS,symbol change,2012-01-17,ADANIPORTS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE742F01042,ADANIPORTS,2014-08-01,2026-11-27,ADANIPORTS,listed (trading),,,NSE bhavcopy
+INE814H01011,ADANIPOWER,2014-08-01,2025-09-19,ADANIPOWER,ISIN change (same ticker continues),2025-09-19,ADANIPOWER,NSE bhavcopy ISIN continuity
+INE814H01029,ADANIPOWER,2025-09-22,2026-11-27,ADANIPOWER,listed (trading),,,NSE bhavcopy
+INE517H01028,ADVANTA,2014-08-01,2016-07-29,ADVANTA,demerger-related exclusion (stock continued to trade until last trade date),2016-07-29,,https://www.niftyindices.com/Press_Release/ind_prs22042016.pdf ; NSE bhavcopy last trade date
+,DUMMYDBRLT,,,ADVENTHTL,demerger dummy (zero-price placeholder),2025-11-13,ADVENTHTL,manual/dummies.csv
+INE28GN01010,ADVENTHTL,2025-11-13,2026-11-27,ADVENTHTL,listed (trading),,,NSE bhavcopy
+INE837H01012,ADVENZYMES,2016-08-01,2017-05-25,ADVENZYMES,ISIN change (same ticker continues),2017-05-25,ADVENZYMES,NSE bhavcopy ISIN continuity
+INE837H01020,ADVENZYMES,2017-05-26,2026-11-27,ADVENZYMES,listed (trading),,,NSE bhavcopy
+INE208C01017,AEGISCHEM,2014-08-01,2015-09-16,AEGISLOG,ISIN change (same ticker continues),2015-09-16,AEGISCHEM,NSE bhavcopy ISIN continuity
+INE208C01025,AEGISCHEM,2015-09-18,2024-06-06,AEGISLOG,symbol change,2024-06-07,AEGISLOG,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE208C01025,AEGISLOG,2024-06-07,2026-11-27,AEGISLOG,listed (trading),,,NSE bhavcopy
+INE0INX01018,AEGISVOPAK,2025-06-02,2026-11-27,AEGISVOPAK,listed (trading),,,NSE bhavcopy
+INE0BWX01014,AETHER,2022-06-03,2026-11-27,AETHER,listed (trading),,,NSE bhavcopy
+INE101I01011,AFCONS,2024-11-04,2026-11-27,AFCONS,listed (trading),,,NSE bhavcopy
+INE00WC01019,AFFLE,2019-08-08,2021-10-07,AFFLE,ISIN change (same ticker continues),2021-10-07,AFFLE,NSE bhavcopy ISIN continuity
+INE00WC01027,AFFLE,2021-10-08,2026-11-27,AFFLE,listed (trading),,,NSE bhavcopy
+INE943P01029,AGARWALEYE,2025-02-04,2026-11-27,AGARWALEYE,listed (trading),,,NSE bhavcopy
+,HINDSANIT,,,AGI,symbol change,2009-04-27,HSIL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE415A01038,HSIL,2014-08-01,2022-05-10,AGI,symbol change,2022-05-11,AGI,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE415A01038,AGI,2022-05-11,2026-11-27,AGI,listed (trading),,,NSE bhavcopy
+INE758C01029,AHLUCONT,2014-08-01,2026-11-27,AHLUCONT,listed (trading),,,NSE bhavcopy
+INE212H01026,AIAENG,2014-08-01,2026-11-27,AIAENG,listed (trading),,,NSE bhavcopy
+INE206F01022,AIIL,2024-04-23,2026-11-27,AIIL,listed (trading),,,NSE bhavcopy
+INE031B01031,AJANTPHARM,2014-08-01,2015-03-20,AJANTPHARM,ISIN change (same ticker continues),2015-03-20,AJANTPHARM,NSE bhavcopy ISIN continuity
+INE031B01049,AJANTPHARM,2015-03-23,2026-11-27,AJANTPHARM,listed (trading),,,NSE bhavcopy
+INE181G01025,GAMMNINFRA,2014-08-01,2021-08-13,AJRINFRA,symbol change,2021-08-16,AJRINFRA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE181G01025,AJRINFRA,2021-08-16,2023-10-03,AJRINFRA,stopped trading (reason not stated in index notices),2023-10-03,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf ; NSE bhavcopy last trade date
+INE09XN01023,AKUMS,2024-08-06,2026-11-27,AKUMS,listed (trading),,,NSE bhavcopy
+INE428A01015,ALBK,2014-08-01,2020-03-19,ALBK,merged into INDIANB,2020-04-01,INDIANB,manual/mergers.csv (Allahabad Bank amalgamated into Indian Bank)
+,ALMBICHEM,,,ALEMBICLTD,symbol change,1999-09-22,ALEMBICLTD,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE426A01027,ALEMBICLTD,2014-08-01,2026-11-27,ALEMBICLTD,listed (trading),,,NSE bhavcopy
+INE03Q201024,GLS,2021-08-06,2025-01-17,ALIVUS,symbol change,2025-01-20,ALIVUS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE03Q201024,ALIVUS,2025-01-20,2026-11-27,ALIVUS,listed (trading),,,NSE bhavcopy
+INE540L01014,ALKEM,2015-12-23,2026-11-27,ALKEM,listed (trading),,,NSE bhavcopy
+INE150B01013,ALKYLAMINE,2014-08-01,2014-09-08,ALKYLAMINE,ISIN change (same ticker continues),2014-09-08,ALKYLAMINE,NSE bhavcopy ISIN continuity
+INE150B01021,ALKYLAMINE,2014-09-09,2021-05-11,ALKYLAMINE,ISIN change (same ticker continues),2021-05-11,ALKYLAMINE,NSE bhavcopy ISIN continuity
+INE150B01039,ALKYLAMINE,2021-05-12,2026-11-27,ALKYLAMINE,listed (trading),,,NSE bhavcopy
+INE418H01029,ALLCARGO,2014-08-01,2026-11-27,ALLCARGO,listed (trading),,,NSE bhavcopy
+INE270A01029,ALOKINDS,2020-02-19,2026-11-27,ALOKINDS,listed (trading),,,NSE bhavcopy
+INE270A01011,ALOKTEXT,2014-08-01,2020-01-30,ALOKTEXT,stopped trading (reason not stated in index notices),2020-01-30,,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf ; NSE bhavcopy last trade date
+INE371P01015,AMBER,2018-01-30,2026-11-27,AMBER,listed (trading),,,NSE bhavcopy
+,GUJAMBCEM,,,AMBUJACEM,symbol change,2007-07-24,AMBUJACEM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE079A01024,AMBUJACEM,2014-08-01,2026-11-27,AMBUJACEM,listed (trading),,,NSE bhavcopy
+INE130C01021,AMTEKAUTO,2014-08-01,2019-04-01,AMTEKAUTO,stopped trading (reason not stated in index notices),2019-04-01,,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf ; NSE bhavcopy last trade date
+INE463V01026,ANANDRATHI,2021-12-14,2026-11-27,ANANDRATHI,listed (trading),,,NSE bhavcopy
+INE242C01024,ANANTRAJ,2014-08-01,2026-11-27,ANANTRAJ,listed (trading),,,NSE bhavcopy
+INE434A01013,ANDHRABANK,2014-08-01,2020-03-19,ANDHRABANK,merged into UNIONBANK,2020-04-01,UNIONBANK,manual/mergers.csv (amalgamated into Union Bank of India)
+,APPAPER,,,ANDHRAPAP,symbol change,2014-01-21,IPAPPM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE435A01028,IPAPPM,2014-08-01,2020-01-21,ANDHRAPAP,symbol change,2020-01-22,ANDPAPER,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE435A01028,ANDPAPER,2020-01-22,2020-03-04,ANDHRAPAP,symbol change,2020-03-05,ANDHRAPAP,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE435A01028,ANDHRAPAP,2020-03-05,2024-09-10,ANDHRAPAP,ISIN change (same ticker continues),2024-09-10,ANDHRAPAP,NSE bhavcopy ISIN continuity
+INE435A01051,ANDHRAPAP,2024-09-11,2026-11-27,ANDHRAPAP,listed (trading),,,NSE bhavcopy
+INE732I01013,ANGELBRKG,2020-10-05,2021-11-10,ANGELONE,symbol change,2021-11-11,ANGELONE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE732I01013,ANGELONE,2021-11-11,2026-02-25,ANGELONE,ISIN change (same ticker continues),2026-02-25,ANGELONE,NSE bhavcopy ISIN continuity
+INE732I01021,ANGELONE,2026-02-26,2026-11-27,ANGELONE,listed (trading),,,NSE bhavcopy
+,ANSALPROP,,,ANSALAPI,symbol change,2006-01-27,ANSALINFRA,NSE symbolchange.csv / bhavcopy ISIN continuity
+,ANSALINFRA,,,ANSALAPI,symbol change,2010-05-14,ANSALAPI,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE436A01026,ANSALAPI,2014-08-01,2026-11-27,ANSALAPI,listed (trading),,,NSE bhavcopy
+INE0CZ201020,ANTHEM,2025-07-21,2026-11-27,ANTHEM,listed (trading),,,NSE bhavcopy
+INE930P01018,ANURAS,2021-03-24,2026-11-27,ANURAS,listed (trading),,,NSE bhavcopy
+INE372A01015,APARINDS,2014-08-01,2026-11-27,APARINDS,listed (trading),,,NSE bhavcopy
+INE702C01019,APLAPOLLO,2014-08-01,2020-12-15,APLAPOLLO,ISIN change (same ticker continues),2020-12-15,APLAPOLLO,NSE bhavcopy ISIN continuity
+INE702C01027,APLAPOLLO,2020-12-16,2026-11-27,APLAPOLLO,listed (trading),,,NSE bhavcopy
+INE901L01018,APLLTD,2014-08-01,2026-11-27,APLLTD,listed (trading),,,NSE bhavcopy
+INE437A01024,APOLLOHOSP,2014-08-01,2026-11-27,APOLLOHOSP,listed (trading),,,NSE bhavcopy
+INE438A01022,APOLLOTYRE,2014-08-01,2026-11-27,APOLLOTYRE,listed (trading),,,NSE bhavcopy
+INE852O01025,APTUS,2021-08-24,2026-11-27,APTUS,listed (trading),,,NSE bhavcopy
+INE885A01032,AMARAJABAT,2014-08-01,2023-10-26,ARE&M,symbol change,2023-10-27,ARE&M,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE885A01032,ARE&M,2023-10-27,2026-11-27,ARE&M,listed (trading),,,NSE bhavcopy
+,ARVINDMILL,,,ARVIND,symbol change,2008-07-07,ARVIND,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE034A01011,ARVIND,2014-08-01,2026-11-27,ARVIND,listed (trading),,,NSE bhavcopy
+INE955V01021,ARVINDFASN,2019-03-08,2026-11-27,ARVINDFASN,listed (trading),,,NSE bhavcopy
+INE439A01020,ASAHIINDIA,2014-08-01,2026-11-27,ASAHIINDIA,listed (trading),,,NSE bhavcopy
+INE365D01021,ASHIANA,2014-08-01,2026-11-27,ASHIANA,listed (trading),,,NSE bhavcopy
+INE442H01029,ASHOKA,2014-08-01,2026-11-27,ASHOKA,listed (trading),,,NSE bhavcopy
+INE208A01029,ASHOKLEY,2014-08-01,2026-11-27,ASHOKLEY,listed (trading),,,NSE bhavcopy
+INE021A01026,ASIANPAINT,2014-08-01,2026-11-27,ASIANPAINT,listed (trading),,,NSE bhavcopy
+INE914M01019,ASTERDM,2018-02-26,2026-11-27,ASTERDM,listed (trading),,,NSE bhavcopy
+INE006I01038,ASTRAL,2014-08-01,2014-09-25,ASTRAL,ISIN change (same ticker continues),2014-09-25,ASTRAL,NSE bhavcopy ISIN continuity
+INE006I01046,ASTRAL,2014-09-26,2026-11-27,ASTRAL,listed (trading),,,NSE bhavcopy
+INE386C01029,ASTRAMICRO,2014-08-01,2026-11-27,ASTRAMICRO,listed (trading),,,NSE bhavcopy
+,ASTRAIDL,,,ASTRAZEN,symbol change,2007-04-10,ASTRAZEN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE203A01020,ASTRAZEN,2014-08-01,2026-11-27,ASTRAZEN,listed (trading),,,NSE bhavcopy
+INE399L01023,ADANIGAS,2018-11-05,2021-01-12,ATGL,symbol change,2021-01-13,ATGL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE399L01023,ATGL,2021-01-13,2026-11-27,ATGL,listed (trading),,,NSE bhavcopy
+INE0LEZ01016,ATHERENERG,2025-05-06,2026-11-27,ATHERENERG,listed (trading),,,NSE bhavcopy
+,ATULPROD,,,ATUL,symbol change,2005-03-10,ATUL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE100A01010,ATUL,2014-08-01,2026-11-27,ATUL,listed (trading),,,NSE bhavcopy
+INE949L01017,AUBANK,2017-07-10,2026-11-27,AUBANK,listed (trading),,,NSE bhavcopy
+INE406A01037,AUROPHARMA,2014-08-01,2026-11-27,AUROPHARMA,listed (trading),,,NSE bhavcopy
+INE449A01011,AUTOAXLES,2014-08-01,2026-11-27,AUTOAXLES,listed (trading),,,NSE bhavcopy
+INE871C01012,AVANTI,2014-08-01,2015-01-29,AVANTIFEED,symbol change,2015-04-15,AVANTIFEED,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE871C01012,AVANTIFEED,2015-04-15,2015-11-26,AVANTIFEED,ISIN change (same ticker continues),2015-11-26,AVANTIFEED,NSE bhavcopy ISIN continuity
+INE871C01020,AVANTIFEED,2015-11-27,2018-06-26,AVANTIFEED,ISIN change (same ticker continues),2018-06-26,AVANTIFEED,NSE bhavcopy ISIN continuity
+INE871C01038,AVANTIFEED,2018-06-27,2026-11-27,AVANTIFEED,listed (trading),,,NSE bhavcopy
+INE679V01027,AVL,2024-11-06,2026-11-27,AVL,listed (trading),,,NSE bhavcopy
+INE108V01019,AWFIS,2024-05-30,2026-11-27,AWFIS,listed (trading),,,NSE bhavcopy
+INE699H01024,AWL,2022-02-08,2026-11-27,AWL,listed (trading),,,NSE bhavcopy
+,UTIBANK,,,AXISBANK,symbol change,2007-08-16,AXISBANK,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE238A01034,AXISBANK,2014-08-01,2026-11-27,AXISBANK,listed (trading),,,NSE bhavcopy
+INE02IJ01035,AZAD,2023-12-28,2026-11-27,AZAD,listed (trading),,,NSE bhavcopy
+INE2OVN25015,BAGMANE,,,BAGMANE,listed (no bhavcopy history),,,official constituent list
+INE917I01010,BAJAJ-AUTO,2014-08-01,2026-11-27,BAJAJ-AUTO,listed (trading),,,NSE bhavcopy
+INE933K01021,BAJAJCORP,2014-08-01,2019-01-14,BAJAJCON,symbol change,2019-01-15,BAJAJCON,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE933K01021,BAJAJCON,2019-01-15,2026-11-27,BAJAJCON,listed (trading),,,NSE bhavcopy
+INE193E01025,BAJAJELEC,2014-08-01,2026-11-27,BAJAJELEC,listed (trading),,,NSE bhavcopy
+INE918I01018,BAJAJFINSV,2014-08-01,2022-09-13,BAJAJFINSV,ISIN change (same ticker continues),2022-09-13,BAJAJFINSV,NSE bhavcopy ISIN continuity
+INE918I01026,BAJAJFINSV,2022-09-14,2026-11-27,BAJAJFINSV,listed (trading),,,NSE bhavcopy
+INE377Y01014,BAJAJHFL,2024-09-16,2026-11-27,BAJAJHFL,listed (trading),,,NSE bhavcopy
+INE306A01021,BAJAJHIND,2014-08-01,2026-11-27,BAJAJHIND,listed (trading),,,NSE bhavcopy
+,BAJAJAUTO,,,BAJAJHLDNG,symbol change,2008-03-14,BAJAJHLDNG,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE118A01012,BAJAJHLDNG,2014-08-01,2026-11-27,BAJAJHLDNG,listed (trading),,,NSE bhavcopy
+,BAJAUTOFIN,,,BAJFINANCE,symbol change,2010-09-29,BAJFINANCE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE296A01016,BAJFINANCE,2014-08-01,2016-09-08,BAJFINANCE,ISIN change (same ticker continues),2016-09-08,BAJFINANCE,NSE bhavcopy ISIN continuity
+INE296A01024,BAJFINANCE,2016-09-09,2025-06-13,BAJFINANCE,ISIN change (same ticker continues),2025-06-13,BAJFINANCE,NSE bhavcopy ISIN continuity
+INE296A01032,BAJFINANCE,2025-06-16,2026-11-27,BAJFINANCE,listed (trading),,,NSE bhavcopy
+INE794B01026,BALAJITELE,2014-08-01,2026-11-27,BALAJITELE,listed (trading),,,NSE bhavcopy
+INE050E01027,BALAMINES,2014-08-01,2026-11-27,BALAMINES,listed (trading),,,NSE bhavcopy
+INE787D01026,BALKRISIND,2014-08-01,2026-11-27,BALKRISIND,listed (trading),,,NSE bhavcopy
+INE294A01037,BALLARPUR,2014-08-01,2023-06-22,BALLARPUR,stopped trading (reason not stated in index notices),2023-06-22,,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf ; NSE bhavcopy last trade date
+INE164A01016,BALMLAWRIE,2014-08-01,2026-11-27,BALMLAWRIE,listed (trading),,,NSE bhavcopy
+INE119A01028,BALRAMCHIN,2014-08-01,2026-11-27,BALRAMCHIN,listed (trading),,,NSE bhavcopy
+INE545U01014,BANDHANBNK,2018-03-27,2026-11-27,BANDHANBNK,listed (trading),,,NSE bhavcopy
+INE028A01013,BANKBARODA,2014-08-01,2015-01-22,BANKBARODA,ISIN change (same ticker continues),2015-01-22,BANKBARODA,NSE bhavcopy ISIN continuity
+INE028A01039,BANKBARODA,2015-01-23,2026-11-27,BANKBARODA,listed (trading),,,NSE bhavcopy
+INE084A01016,BANKINDIA,2014-08-01,2026-11-27,BANKINDIA,listed (trading),,,NSE bhavcopy
+INE373A01013,BASF,2014-08-01,2026-11-27,BASF,listed (trading),,,NSE bhavcopy
+INE176A01010,BATAINDIA,2014-08-01,2015-10-07,BATAINDIA,ISIN change (same ticker continues),2015-10-07,BATAINDIA,NSE bhavcopy ISIN continuity
+INE176A01028,BATAINDIA,2015-10-08,2026-11-27,BATAINDIA,listed (trading),,,NSE bhavcopy
+INE462A01022,BAYERCROP,2014-08-01,2026-11-27,BAYERCROP,listed (trading),,,NSE bhavcopy
+,TATATELECM,,,BBOX,symbol change,2004-11-01,AVAYAGCL,NSE symbolchange.csv / bhavcopy ISIN continuity
+,AVAYAGCL,,,BBOX,symbol change,2010-06-08,AGCNET,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE676A01019,AGCNET,2014-08-01,2021-12-02,BBOX,symbol change,2021-12-03,BBOX,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE676A01019,BBOX,2021-12-03,2022-05-16,BBOX,ISIN change (same ticker continues),2022-05-16,BBOX,NSE bhavcopy ISIN continuity
+INE676A01027,BBOX,2022-05-17,2026-11-27,BBOX,listed (trading),,,NSE bhavcopy
+INE050A01025,BBTC,2014-08-01,2026-11-27,BBTC,listed (trading),,,NSE bhavcopy
+INE425B01027,LYCOS,2015-05-08,2018-10-05,BCG,symbol change,2018-10-08,BCG,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE425B01027,BCG,2018-10-08,2026-11-27,BCG,listed (trading),,,NSE bhavcopy
+INE171Z01018,BDL,2018-03-23,2024-05-24,BDL,ISIN change (same ticker continues),2024-05-24,BDL,NSE bhavcopy ISIN continuity
+INE171Z01026,BDL,2024-05-27,2026-11-27,BDL,listed (trading),,,NSE bhavcopy
+INE263A01016,BEL,2014-08-01,2017-03-16,BEL,ISIN change (same ticker continues),2017-03-16,BEL,NSE bhavcopy ISIN continuity
+INE263A01024,BEL,2017-03-17,2026-11-27,BEL,listed (trading),,,NSE bhavcopy
+INE894V01022,BELRISE,2025-05-28,2026-11-27,BELRISE,listed (trading),,,NSE bhavcopy
+INE258A01016,BEML,2014-08-01,2025-10-31,BEML,ISIN change (same ticker continues),2025-10-31,BEML,NSE bhavcopy ISIN continuity
+INE258A01024,BEML,2025-11-03,2026-11-27,BEML,listed (trading),,,NSE bhavcopy
+INE463A01020,BERGEPAINT,2014-08-01,2015-01-08,BERGEPAINT,ISIN change (same ticker continues),2015-01-08,BERGEPAINT,NSE bhavcopy ISIN continuity
+INE463A01038,BERGEPAINT,2015-01-09,2026-11-27,BERGEPAINT,listed (trading),,,NSE bhavcopy
+INE243D01012,BFUTILITIE,2014-08-01,2026-11-27,BFUTILITIE,listed (trading),,,NSE bhavcopy
+INE661I01014,BGRENERGY,2014-08-01,2026-11-27,BGRENERGY,listed (trading),,,NSE bhavcopy
+INE05XR01022,BHARATCOAL,2026-01-19,2026-11-27,BHARATCOAL,listed (trading),,,NSE bhavcopy
+INE180K01011,SKSMICRO,2014-08-01,2016-06-30,BHARATFIN,symbol change,2016-07-01,BHARATFIN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE180K01011,BHARATFIN,2016-07-01,2019-07-02,BHARATFIN,merged into INDUSINDBK,2019-07-04,INDUSINDBK,manual/mergers.csv (Bharat Financial Inclusion amalgamated into IndusInd Bank)
+INE465A01025,BHARATFORG,2014-08-01,2026-11-27,BHARATFORG,listed (trading),,,NSE bhavcopy
+INE838B01013,BHARATRAS,2014-08-01,2025-12-11,BHARATRAS,ISIN change (same ticker continues),2025-12-11,BHARATRAS,NSE bhavcopy ISIN continuity
+INE838B01021,BHARATRAS,2025-12-12,2026-11-27,BHARATRAS,listed (trading),,,NSE bhavcopy
+,BHARTI,,,BHARTIARTL,symbol change,2006-06-19,BHARTIARTL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE397D01024,BHARTIARTL,2014-08-01,2026-11-27,BHARTIARTL,listed (trading),,,NSE bhavcopy
+,LIST000857,,,BHARTIHEXA,symbol change,2024-04-08,BHARTIHEXA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE343G01021,BHARTIHEXA,2024-04-12,2026-11-27,BHARTIHEXA,listed (trading),,,NSE bhavcopy
+INE257A01026,BHEL,2014-08-01,2026-11-27,BHEL,listed (trading),,,NSE bhavcopy
+INE00E101023,BIKAJI,2022-11-16,2026-11-27,BIKAJI,listed (trading),,,NSE bhavcopy
+INE376G01013,BIOCON,2014-08-01,2026-11-27,BIOCON,listed (trading),,,NSE bhavcopy
+INE0FDU25010,BIRET,,,BIRET,listed (no bhavcopy history),,,official constituent list
+,BIRLAJUTE,,,BIRLACORPN,symbol change,2008-07-28,BIRLACORPN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE340A01012,BIRLACORPN,2014-08-01,2026-11-27,BIRLACORPN,listed (trading),,,NSE bhavcopy
+INE0UIZ01018,BLACKBUCK,2024-11-22,2026-11-27,BLACKBUCK,listed (trading),,,NSE bhavcopy
+INE416D01022,BLISSGVS,2014-08-01,2026-11-27,BLISSGVS,listed (trading),,,NSE bhavcopy
+INE153T01019,BLS,2016-06-15,2017-04-26,BLS,ISIN change (same ticker continues),2017-04-26,BLS,NSE bhavcopy ISIN continuity
+INE153T01027,BLS,2017-04-27,2026-11-27,BLS,listed (trading),,,NSE bhavcopy
+INE233B01017,BLUEDART,2014-08-01,2026-11-27,BLUEDART,listed (trading),,,NSE bhavcopy
+INE0KBH01020,BLUEJET,2023-11-01,2026-11-27,BLUEJET,listed (trading),,,NSE bhavcopy
+INE472A01039,BLUESTARCO,2014-08-01,2026-11-27,BLUESTARCO,listed (trading),,,NSE bhavcopy
+INE032A01023,BOMDYEING,2014-08-01,2026-11-27,BOMDYEING,listed (trading),,,NSE bhavcopy
+INE666D01022,BOROSIL,2018-05-25,2020-02-19,BORORENEW,symbol change,2020-02-20,BORORENEW,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE666D01022,BORORENEW,2020-02-20,2026-11-27,BORORENEW,listed (trading),,,NSE bhavcopy
+,AMTREXAPPL,,,BOSCH-HCIL,symbol change,2006-04-04,HITACHIHOM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE782A01015,HITACHIHOM,2014-08-01,2016-09-09,BOSCH-HCIL,symbol change,2016-09-12,JCHAC,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE782A01015,JCHAC,2016-09-12,2025-12-23,BOSCH-HCIL,symbol change,2025-12-24,BOSCH-HCIL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE782A01015,BOSCH-HCIL,2025-12-24,2026-11-27,BOSCH-HCIL,listed (trading),,,NSE bhavcopy
+,MICO,,,BOSCHLTD,symbol change,2008-02-28,BOSCHLTD,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE323A01026,BOSCHLTD,2014-08-01,2026-11-27,BOSCHLTD,listed (trading),,,NSE bhavcopy
+INE029A01011,BPCL,2014-08-01,2026-11-27,BPCL,listed (trading),,,NSE bhavcopy
+INE589G01011,BRFL,2014-08-01,2022-12-12,BRFL,stopped trading (reason not stated in index notices),2022-12-12,,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf ; NSE bhavcopy last trade date
+INE791I01019,BRIGADE,2014-08-01,2026-11-27,BRIGADE,listed (trading),,,NSE bhavcopy
+INE216A01022,BRITANNIA,2014-08-01,2018-11-29,BRITANNIA,ISIN change (same ticker continues),2018-11-29,BRITANNIA,NSE bhavcopy ISIN continuity
+INE216A01030,BRITANNIA,2018-11-30,2026-11-27,BRITANNIA,listed (trading),,,NSE bhavcopy
+INE118H01025,BSE,2017-02-03,2026-11-27,BSE,listed (trading),,,NSE bhavcopy
+INE836A01035,KPIT,2014-08-01,2019-02-25,BSOFT,symbol change,2019-02-26,BSOFT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE836A01035,BSOFT,2019-02-26,2026-11-27,BSOFT,listed (trading),,,NSE bhavcopy
+INE910H01017,CAIRN,2014-08-01,2017-04-25,CAIRN,merged into VEDL,2017-04-11,VEDL,manual/mergers.csv (Cairn India amalgamated into Vedanta)
+INE052I01032,CAMLINFINE,2015-01-20,2026-11-27,CAMLINFINE,listed (trading),,,NSE bhavcopy
+INE278Y01022,CAMPUS,2022-05-09,2026-11-27,CAMPUS,listed (trading),,,NSE bhavcopy
+INE596I01012,CAMS,2020-10-05,2025-12-04,CAMS,ISIN change (same ticker continues),2025-12-04,CAMS,NSE bhavcopy ISIN continuity
+INE596I01020,CAMS,2025-12-05,2026-11-27,CAMS,listed (trading),,,NSE bhavcopy
+INE476A01014,CANBK,2014-08-01,2024-05-14,CANBK,ISIN change (same ticker continues),2024-05-14,CANBK,NSE bhavcopy ISIN continuity
+INE476A01022,CANBK,2024-05-15,2026-11-27,CANBK,listed (trading),,,NSE bhavcopy
+INE477A01012,CANFINHOME,2014-08-01,2017-10-12,CANFINHOME,ISIN change (same ticker continues),2017-10-12,CANFINHOME,NSE bhavcopy ISIN continuity
+INE477A01020,CANFINHOME,2017-10-13,2026-11-27,CANFINHOME,listed (trading),,,NSE bhavcopy
+INE01TY01017,CANHLIFE,2025-10-17,2026-11-27,CANHLIFE,listed (trading),,,NSE bhavcopy
+,FCH,,,CAPF,symbol change,2012-12-06,CAPF,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE688I01017,CAPF,2014-08-01,2018-12-27,CAPF,merged into IDFCFIRSTB,2018-12-18,IDFCFIRSTB,manual/mergers.csv (Capital First merged with IDFC Bank (renamed IDFC First Bank))
+INE475E01018,CAPLIPOINT,2014-08-01,2016-10-19,CAPLIPOINT,ISIN change (same ticker continues),2016-10-19,CAPLIPOINT,NSE bhavcopy ISIN continuity
+INE475E01026,CAPLIPOINT,2016-10-20,2026-11-27,CAPLIPOINT,listed (trading),,,NSE bhavcopy
+INE120A01034,CARBORUNIV,2014-08-01,2026-11-27,CARBORUNIV,listed (trading),,,NSE bhavcopy
+INE752H01013,CARERATING,2014-08-01,2026-11-27,CARERATING,listed (trading),,,NSE bhavcopy
+INE290S01011,CARTRADE,2021-08-20,2026-11-27,CARTRADE,listed (trading),,,NSE bhavcopy
+INE068D01021,AMTEKINDIA,2014-08-01,2015-06-10,CASTEXTECH,symbol change,2015-06-11,CASTEXTECH,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE068D01021,CASTEXTECH,2015-06-11,2021-07-20,CASTEXTECH,stopped trading (reason not stated in index notices),2021-07-20,,https://www.niftyindices.com/Press_Release/ind_prs12082016.pdf ; NSE bhavcopy last trade date
+INE172A01027,CASTROLIND,2014-08-01,2026-11-27,CASTROLIND,listed (trading),,,NSE bhavcopy
+INE483S01012,INFIBEAM,2016-04-04,2017-08-31,CCAVENUE,ISIN change (same ticker continues),2017-08-31,INFIBEAM,NSE bhavcopy ISIN continuity
+INE483S01020,INFIBEAM,2017-09-01,2026-02-02,CCAVENUE,symbol change,2026-02-03,CCAVENUE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE483S01020,CCAVENUE,2026-02-03,2026-10-12,CCAVENUE,ISIN change (same ticker continues),2026-10-12,CCAVENUE,NSE bhavcopy ISIN continuity
+INE483S01038,CCAVENUE,2026-10-19,2026-11-27,CCAVENUE,listed (trading),,,NSE bhavcopy
+INE421D01022,CCL,2014-08-01,2026-11-27,CCL,listed (trading),,,NSE bhavcopy
+INE736A01011,CDSL,2017-06-30,2026-11-27,CDSL,listed (trading),,,NSE bhavcopy
+INE482A01020,CEATLTD,2014-08-01,2026-11-27,CEATLTD,listed (trading),,,NSE bhavcopy
+INE0AG901020,CEIGALL,2024-08-08,2026-11-27,CEIGALL,listed (trading),,,NSE bhavcopy
+INE0LMW01024,CELLO,2023-11-06,2026-11-27,CELLO,listed (trading),,,NSE bhavcopy
+,TRAFALHSE,,,CEMPRO,symbol change,2005-08-16,ITDCEM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE686A01018,ITDCEM,2014-08-01,2015-08-21,CEMPRO,ISIN change (same ticker continues),2015-08-21,ITDCEM,NSE bhavcopy ISIN continuity
+INE686A01026,ITDCEM,2015-08-24,2025-09-16,CEMPRO,symbol change,2025-09-17,CEMPRO,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE686A01026,CEMPRO,2025-09-17,2026-11-27,CEMPRO,listed (trading),,,NSE bhavcopy
+INE485A01015,CENTENKA,2014-08-01,2026-11-27,CENTENKA,listed (trading),,,NSE bhavcopy
+INE483A01010,CENTRALBK,2014-08-01,2026-11-27,CENTRALBK,listed (trading),,,NSE bhavcopy
+INE348B01021,CENTURYPLY,2014-08-01,2026-11-27,CENTURYPLY,listed (trading),,,NSE bhavcopy
+INE739E01017,CERA,2014-08-01,2026-11-27,CERA,listed (trading),,,NSE bhavcopy
+INE486A01013,CESC,2014-08-01,2021-09-17,CESC,ISIN change (same ticker continues),2021-09-17,CESC,NSE bhavcopy ISIN continuity
+INE486A01021,CESC,2021-09-20,2026-11-27,CESC,listed (trading),,,NSE bhavcopy
+,MMFSL,,,CGCL,symbol change,2013-08-05,CGCL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE180C01018,CGCL,2014-08-01,2016-11-23,CGCL,ISIN change (same ticker continues),2016-11-23,CGCL,NSE bhavcopy ISIN continuity
+INE180C01026,CGCL,2016-11-24,2024-03-04,CGCL,ISIN change (same ticker continues),2024-03-04,CGCL,NSE bhavcopy ISIN continuity
+INE180C01042,CGCL,2024-03-05,2026-11-27,CGCL,listed (trading),,,NSE bhavcopy
+INE067A01029,CROMPGREAV,2014-08-01,2017-03-07,CGPOWER,symbol change,2017-03-08,CGPOWER,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE067A01029,CGPOWER,2017-03-08,2026-11-27,CGPOWER,listed (trading),,,NSE bhavcopy
+INE427F01016,CHALET,2019-02-07,2026-11-27,CHALET,listed (trading),,,NSE bhavcopy
+INE085A01013,CHAMBLFERT,2014-08-01,2026-11-27,CHAMBLFERT,listed (trading),,,NSE bhavcopy
+INE488A01050,CHEMPLASTS,2021-08-24,2026-11-27,CHEMPLASTS,listed (trading),,,NSE bhavcopy
+,MADRASREFN,,,CHENNPETRO,symbol change,2000-08-09,CHENNPETRO,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE178A01016,CHENNPETRO,2014-08-01,2026-11-27,CHENNPETRO,listed (trading),,,NSE bhavcopy
+INE102B01014,CHOICEIN,2022-04-08,2026-11-27,CHOICEIN,listed (trading),,,NSE bhavcopy
+,CHOLAINV,,,CHOLAFIN,symbol change,2006-06-01,CHOLADBS,NSE symbolchange.csv / bhavcopy ISIN continuity
+,CHOLADBS,,,CHOLAFIN,symbol change,2010-06-22,CHOLAFIN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE121A01016,CHOLAFIN,2014-08-01,2019-06-14,CHOLAFIN,ISIN change (same ticker continues),2019-06-14,CHOLAFIN,NSE bhavcopy ISIN continuity
+INE121A01024,CHOLAFIN,2019-06-17,2026-11-27,CHOLAFIN,listed (trading),,,NSE bhavcopy
+INE149A01033,TIFIN,2017-09-25,2019-04-08,CHOLAHLDNG,symbol change,2019-04-09,CHOLAHLDNG,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE149A01033,CHOLAHLDNG,2019-04-09,2026-11-27,CHOLAHLDNG,listed (trading),,,NSE bhavcopy
+,MAHINDFORG,,,CIEINDIA,symbol change,2013-12-17,MAHINDCIE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE536H01010,MAHINDCIE,2014-08-01,2023-06-16,CIEINDIA,symbol change,2023-06-19,CIEINDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE536H01010,CIEINDIA,2023-06-19,2026-11-27,CIEINDIA,listed (trading),,,NSE bhavcopy
+INE059A01026,CIPLA,2014-08-01,2026-11-27,CIPLA,listed (trading),,,NSE bhavcopy
+INE227W01023,CLEAN,2021-07-19,2026-11-27,CLEAN,listed (trading),,,NSE bhavcopy
+INE647U01026,CLEANMAX,2026-03-02,2026-11-27,CLEANMAX,listed (trading),,,NSE bhavcopy
+INE314A01017,CMC,2014-08-01,2015-09-29,CMC,merged into TCS,2015-09-29,TCS,manual/mergers.csv (CMC Ltd amalgamated into Tata Consultancy Services)
+INE05HV01027,CMPDI,2026-03-30,2026-11-27,CMPDI,listed (trading),,,NSE bhavcopy
+INE925R01014,CMSINFO,2021-12-31,2026-11-27,CMSINFO,listed (trading),,,NSE bhavcopy
+INE522F01014,COALINDIA,2014-08-01,2026-11-27,COALINDIA,listed (trading),,,NSE bhavcopy
+INE704P01017,COCHINSHIP,2017-08-11,2024-01-09,COCHINSHIP,ISIN change (same ticker continues),2024-01-09,COCHINSHIP,NSE bhavcopy ISIN continuity
+INE704P01025,COCHINSHIP,2024-01-10,2026-11-27,COCHINSHIP,listed (trading),,,NSE bhavcopy
+INE335K01011,COFFEEDAY,2015-11-02,2026-11-27,COFFEEDAY,listed (trading),,,NSE bhavcopy
+INE591G01017,NIITTECH,2014-08-01,2020-08-19,COFORGE,symbol change,2020-08-20,COFORGE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE591G01017,COFORGE,2020-08-20,2025-06-03,COFORGE,ISIN change (same ticker continues),2025-06-03,COFORGE,NSE bhavcopy ISIN continuity
+INE591G01025,COFORGE,2025-06-04,2026-11-27,COFORGE,listed (trading),,,NSE bhavcopy
+INE03QK01018,SUVENPHAR,2020-03-09,2025-05-16,COHANCE,symbol change,2025-05-19,COHANCE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE03QK01018,COHANCE,2025-05-19,2026-11-27,COHANCE,listed (trading),,,NSE bhavcopy
+INE259A01022,COLPAL,2014-08-01,2026-11-27,COLPAL,listed (trading),,,NSE bhavcopy
+INE111A01017,CONCOR,2014-08-01,2018-06-26,CONCOR,ISIN change (same ticker continues),2018-06-26,CONCOR,NSE bhavcopy ISIN continuity
+INE111A01025,CONCOR,2018-06-27,2026-11-27,CONCOR,listed (trading),,,NSE bhavcopy
+INE338H01029,CONCORDBIO,2023-08-18,2026-11-27,CONCORDBIO,listed (trading),,,NSE bhavcopy
+,COROMNFERT,,,COROMANDEL,symbol change,2009-10-12,COROMANDEL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE169A01031,COROMANDEL,2014-08-01,2026-11-27,COROMANDEL,listed (trading),,,NSE bhavcopy
+INE112A01015,CORPBANK,2014-08-01,2015-01-22,CORPBANK,ISIN change (same ticker continues),2015-01-22,CORPBANK,NSE bhavcopy ISIN continuity
+INE112A01023,CORPBANK,2015-01-23,2020-03-19,CORPBANK,merged into UNIONBANK,2020-04-01,UNIONBANK,manual/mergers.csv (amalgamated into Union Bank of India)
+INE008I01026,COX&KINGS,2014-08-01,2022-02-10,COX&KINGS,stopped trading (reason not stated in index notices),2022-02-10,,https://www.niftyindices.com/Press_Release/ind_prs18122019.pdf ; NSE bhavcopy last trade date
+INE819V01029,CPPLUS,2025-08-05,2026-11-27,CPPLUS,listed (trading),,,NSE bhavcopy
+INE00LO01017,CRAFTSMAN,2021-03-25,2026-11-27,CRAFTSMAN,listed (trading),,,NSE bhavcopy
+INE741K01010,CREDITACC,2018-08-23,2026-11-27,CREDITACC,listed (trading),,,NSE bhavcopy
+INE007A01025,CRISIL,2014-08-01,2026-11-27,CRISIL,listed (trading),,,NSE bhavcopy
+INE0S4R01014,CRIZAC,2025-07-09,2026-11-27,CRIZAC,listed (trading),,,NSE bhavcopy
+INE299U01018,CROMPTON,2016-05-13,2026-11-27,CROMPTON,listed (trading),,,NSE bhavcopy
+INE679A01013,CSBBANK,2019-12-04,2026-11-27,CSBBANK,listed (trading),,,NSE bhavcopy
+INE491A01021,CUB,2014-08-01,2026-11-27,CUB,listed (trading),,,NSE bhavcopy
+,KIRLOSKCUM,,,CUMMINSIND,symbol change,2005-06-17,CUMMINSIND,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE298A01020,CUMMINSIND,2014-08-01,2026-11-27,CUMMINSIND,listed (trading),,,NSE bhavcopy
+INE509F01011,CUPID,2016-09-16,2024-04-04,CUPID,ISIN change (same ticker continues),2024-04-04,CUPID,NSE bhavcopy ISIN continuity
+INE509F01029,CUPID,2024-04-05,2026-11-27,CUPID,listed (trading),,,NSE bhavcopy
+,INFOTECENT,,,CYIENT,symbol change,2014-05-22,CYIENT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE136B01020,CYIENT,2014-08-01,2026-11-27,CYIENT,listed (trading),,,NSE bhavcopy
+INE016A01026,DABUR,2014-08-01,2026-11-27,DABUR,listed (trading),,,NSE bhavcopy
+INE00R701025,DALBHARAT,2019-01-22,2026-11-27,DALBHARAT,listed (trading),,,NSE bhavcopy
+,DALMIABEL,,,DALMIABHA,symbol change,2013-01-09,DALMIABHA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE439L01019,DALMIABHA,2014-08-01,2018-11-28,DALMIABHA,merged into DALBHARAT,2018-11-28,DALBHARAT,manual/mergers.csv (Dalmia Bharat Ltd amalgamated into Odisha Cement (renamed Dalmia Bharat Ltd))
+INE0IX101010,DATAPATTNS,2021-12-24,2026-11-27,DATAPATTNS,listed (trading),,,NSE bhavcopy
+INE950I01011,DBCORP,2014-08-01,2026-11-27,DBCORP,listed (trading),,,NSE bhavcopy
+INE917M01012,DBL,2016-08-11,2026-11-27,DBL,listed (trading),,,NSE bhavcopy
+INE879I01012,DBREALTY,2014-08-01,2026-11-27,DBREALTY,listed (trading),,,NSE bhavcopy
+INE385W01011,DCAL,2017-09-21,2026-11-27,DCAL,listed (trading),,,NSE bhavcopy
+,DCB,,,DCBBANK,symbol change,2014-01-15,DCBBANK,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE503A01015,DCBBANK,2014-08-01,2026-11-27,DCBBANK,listed (trading),,,NSE bhavcopy
+,DCMSRMCONS,,,DCMSHRIRAM,symbol change,2014-03-13,DCMSHRIRAM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE499A01024,DCMSHRIRAM,2014-08-01,2026-11-27,DCMSHRIRAM,listed (trading),,,NSE bhavcopy
+INE500A01029,DCW,2014-08-01,2026-11-27,DCW,listed (trading),,,NSE bhavcopy
+INE501A01019,DEEPAKFERT,2014-08-01,2026-11-27,DEEPAKFERT,listed (trading),,,NSE bhavcopy
+INE288B01029,DEEPAKNTR,2014-08-01,2026-11-27,DEEPAKNTR,listed (trading),,,NSE bhavcopy
+INE148O01028,DELHIVERY,2022-05-24,2026-11-27,DELHIVERY,listed (trading),,,NSE bhavcopy
+,ARROWGROUP,,,DELTACORP,symbol change,2008-12-11,DELTACORP,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE124G01033,DELTACORP,2014-08-01,2026-11-27,DELTACORP,listed (trading),,,NSE bhavcopy
+INE947J01015,DEN,2014-08-01,2026-11-27,DEN,listed (trading),,,NSE bhavcopy
+INE077A01010,DENABANK,2014-08-01,2019-03-07,DENABANK,merged into BANKBARODA,2019-04-01,BANKBARODA,manual/mergers.csv (amalgamated into Bank of Baroda)
+INE872J01023,DEVYANI,2021-08-16,2026-11-27,DEVYANI,listed (trading),,,NSE bhavcopy
+INE680A01011,DHANBANK,2014-08-01,2026-11-27,DHANBANK,listed (trading),,,NSE bhavcopy
+INE274G01010,IBSEC,2014-08-01,2015-03-31,DHANI,symbol change,2015-04-01,IBVENTURES,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE274G01010,IBVENTURES,2015-04-01,2020-10-27,DHANI,symbol change,2020-10-28,DHANI,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE274G01010,DHANI,2020-10-28,2025-10-27,DHANI,demerger-related exclusion (stock continued to trade until last trade date),2025-10-27,,https://www.niftyindices.com/Press_Release/ind_prs17022023_1.pdf ; NSE bhavcopy last trade date
+INE435G01025,DHANUKA,2014-08-01,2026-11-27,DHANUKA,listed (trading),,,NSE bhavcopy
+,DEWANHOUS,,,DHFL,symbol change,2012-05-22,DHFL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE202B01012,DHFL,2014-08-01,2021-06-11,DHFL,stopped trading (reason not stated in index notices),2021-06-11,,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf ; NSE bhavcopy last trade date
+INE353G01020,DISHMAN,2014-08-01,2017-05-29,DISHMAN,merged / amalgamated (per index exclusion notice; see source for the acquirer),2017-05-29,,https://www.niftyindices.com/Press_Release/ind_prs16012017.pdf ; NSE bhavcopy last trade date
+INE836F01026,DISHTV,2014-08-01,2026-11-27,DISHTV,listed (trading),,,NSE bhavcopy
+INE361B01024,DIVISLAB,2014-08-01,2026-11-27,DIVISLAB,listed (trading),,,NSE bhavcopy
+INE935N01012,DIXON,2017-09-18,2021-03-18,DIXON,ISIN change (same ticker continues),2021-03-18,DIXON,NSE bhavcopy ISIN continuity
+INE935N01020,DIXON,2021-03-19,2026-11-27,DIXON,listed (trading),,,NSE bhavcopy
+INE271C01023,DLF,2014-08-01,2026-11-27,DLF,listed (trading),,,NSE bhavcopy
+INE192R01011,DMART,2017-03-21,2026-11-27,DMART,listed (trading),,,NSE bhavcopy
+INE321T01012,DOMS,2023-12-20,2026-11-27,DOMS,listed (trading),,,NSE bhavcopy
+INE506A01018,DREDGECORP,2014-08-01,2026-11-27,DREDGECORP,listed (trading),,,NSE bhavcopy
+INE089A01023,DRREDDY,2014-08-01,2024-10-25,DRREDDY,ISIN change (same ticker continues),2024-10-25,DRREDDY,NSE bhavcopy ISIN continuity
+INE089A01031,DRREDDY,2024-10-28,2026-11-27,DRREDDY,listed (trading),,,NSE bhavcopy
+DUM510W01014,DUMMYINXGN,,,DUMMYINXGN,demerger dummy (zero-price placeholder),,,manual/dummies.csv
+INE221B01012,DYNAMATECH,2014-08-01,2026-11-27,DYNAMATECH,listed (trading),,,NSE bhavcopy
+INE07O001018,EASEMYTRIP,2021-03-19,2022-11-21,EASEMYTRIP,ISIN change (same ticker continues),2022-11-21,EASEMYTRIP,NSE bhavcopy ISIN continuity
+INE07O001026,EASEMYTRIP,2022-11-22,2026-11-27,EASEMYTRIP,listed (trading),,,NSE bhavcopy
+INE738I01010,ECLERX,2014-08-01,2026-11-27,ECLERX,listed (trading),,,NSE bhavcopy
+INE532F01054,EDELWEISS,2014-08-01,2026-11-27,EDELWEISS,listed (trading),,,NSE bhavcopy
+INE216H01027,EDUCOMP,2014-08-01,2026-11-23,EDUCOMP,listed (trading),,,NSE bhavcopy
+INE066A01013,EICHERMOT,2014-08-01,2020-08-24,EICHERMOT,ISIN change (same ticker continues),2020-08-24,EICHERMOT,NSE bhavcopy ISIN continuity
+INE066A01021,EICHERMOT,2020-08-25,2026-11-27,EICHERMOT,listed (trading),,,NSE bhavcopy
+INE126A01031,EIDPARRY,2014-08-01,2026-11-27,EIDPARRY,listed (trading),,,NSE bhavcopy
+INE230A01023,EIHOTEL,2014-08-01,2026-11-27,EIHOTEL,listed (trading),,,NSE bhavcopy
+INE975A01015,ELDERPHARM,2014-08-01,2016-09-12,ELDERPHARM,"delisted (Delisting - Liquidation, NSE date 30-May-18)",2016-09-12,,https://www.niftyindices.com/Press_Release/ind_prs20022015.pdf ; NSE bhavcopy last trade date
+,ELECONENGG,,,ELECON,symbol change,2006-09-29,ELECON,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE205B01023,ELECON,2014-08-01,2024-07-18,ELECON,ISIN change (same ticker continues),2024-07-18,ELECON,NSE bhavcopy ISIN continuity
+INE205B01031,ELECON,2024-07-19,2026-11-27,ELECON,listed (trading),,,NSE bhavcopy
+INE086A01029,ELECTCAST,2014-08-01,2026-11-27,ELECTCAST,listed (trading),,,NSE bhavcopy
+INE285A01027,ELGIEQUIP,2014-08-01,2026-11-27,ELGIEQUIP,listed (trading),,,NSE bhavcopy
+INE548C01032,EMAMILTD,2014-08-01,2026-11-27,EMAMILTD,listed (trading),,,NSE bhavcopy
+INE041025011,EMBASSY,,,EMBASSY,listed (no bhavcopy history),,,official constituent list
+INE069I01010,IBREALEST,2014-08-01,2024-07-05,EMBDL,symbol change,2024-07-08,EMBDL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE069I01010,EMBDL,2024-07-08,2026-11-27,EMBDL,listed (trading),,,NSE bhavcopy
+INE168P01015,EMCURE,2024-07-10,2026-11-27,EMCURE,listed (trading),,,NSE bhavcopy
+INE02YR01019,EMIL,2022-10-17,2026-11-27,EMIL,listed (trading),,,NSE bhavcopy
+INE1C6T01020,EMMVEE,2025-11-18,2026-11-27,EMMVEE,listed (trading),,,NSE bhavcopy
+INE913H01037,ENDURANCE,2016-10-19,2026-11-27,ENDURANCE,listed (trading),,,NSE bhavcopy
+INE510A01028,ENGINERSIN,2014-08-01,2026-11-27,ENGINERSIN,listed (trading),,,NSE bhavcopy
+INE265F01028,ENIL,2014-08-01,2026-11-27,ENIL,listed (trading),,,NSE bhavcopy
+,DUMMYSIEMS,,,ENRIN,demerger dummy (zero-price placeholder),2025-06-19,ENRIN,manual/dummies.csv
+INE1NPP01017,ENRIN,2025-06-19,2026-11-27,ENRIN,listed (trading),,,NSE bhavcopy
+INE010601016,ENTERO,2024-02-16,2026-11-27,ENTERO,listed (trading),,,NSE bhavcopy
+INE071N01016,MFL,2021-08-18,2023-09-08,EPIGRAL,symbol change,2023-09-11,EPIGRAL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE071N01016,EPIGRAL,2023-09-11,2026-11-27,EPIGRAL,listed (trading),,,NSE bhavcopy
+INE255A01020,ESSELPACK,2014-08-01,2020-10-16,EPL,symbol change,2020-10-19,EPL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE255A01020,EPL,2020-10-19,2026-11-27,EPL,listed (trading),,,NSE bhavcopy
+INE988K01017,EQUITAS,2016-04-21,2023-02-02,EQUITAS,merged into EQUITASBNK,2023-03-15,EQUITASBNK,manual/mergers.csv (Equitas Holdings amalgamated into Equitas Small Finance Bank)
+INE063P01018,EQUITASBNK,2020-11-02,2026-11-27,EQUITASBNK,listed (trading),,,NSE bhavcopy
+INE406M01024,ERIS,2017-06-29,2026-11-27,ERIS,listed (trading),,,NSE bhavcopy
+INE416L01017,EROSMEDIA,2014-08-01,2025-06-30,EROSMEDIA,stopped trading (reason not stated in index notices),2025-06-30,,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf ; NSE bhavcopy last trade date
+INE284A01012,ESABINDIA,2014-08-01,2026-11-27,ESABINDIA,listed (trading),,,NSE bhavcopy
+INE042A01014,ESCORTS,2014-08-01,2026-11-27,ESCORTS,listed (trading),,,NSE bhavcopy
+INE825H01017,ESSDEE,2014-08-01,2020-01-20,ESSDEE,stopped trading (reason not stated in index notices),2020-01-20,,https://www.niftyindices.com/Press_Release/ind_prs12082016.pdf ; NSE bhavcopy last trade date
+INE758T01015,ZOMATO,2021-07-23,2025-04-08,ETERNAL,symbol change,2025-04-09,ETERNAL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE758T01015,ETERNAL,2025-04-09,2026-11-27,ETERNAL,listed (trading),,,NSE bhavcopy
+INE128A01029,EVEREADY,2014-08-01,2026-11-27,EVEREADY,listed (trading),,,NSE bhavcopy
+INE223G01017,EXCELCROP,2014-08-01,2019-08-28,EXCELCROP,merged / amalgamated (per index exclusion notice; see source for the acquirer),2019-08-28,,https://www.niftyindices.com/Press_Release/ind_prs08042019.pdf ; NSE bhavcopy last trade date
+,CHLORIDIND,,,EXIDEIND,symbol change,2005-09-12,EXIDEIND,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE302A01020,EXIDEIND,2014-08-01,2026-11-27,EXIDEIND,listed (trading),,,NSE bhavcopy
+INE188A01015,FACT,2014-08-01,2026-11-27,FACT,listed (trading),,,NSE bhavcopy
+,FVIL,,,FCONSUMER,symbol change,2013-10-17,FCEL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE220J01025,FCEL,2014-08-01,2016-10-24,FCONSUMER,symbol change,2016-10-25,FCONSUMER,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE220J01025,FCONSUMER,2016-10-25,2026-08-31,FCONSUMER,stopped trading (reason not stated in index notices),2026-08-31,,https://www.niftyindices.com/Press_Release/ind_prs15092021.pdf ; NSE bhavcopy last trade date
+INE258B01022,FDC,2014-08-01,2026-11-27,FDC,listed (trading),,,NSE bhavcopy
+INE171A01029,FEDERALBNK,2014-08-01,2026-11-27,FEDERALBNK,listed (trading),,,NSE bhavcopy
+INE007N01010,FEDFINA,2023-11-30,2026-11-27,FEDFINA,listed (trading),,,NSE bhavcopy
+,PANTALOONR,,,FEL,symbol change,2013-04-11,FRL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE623B01027,FRL,2014-08-01,2016-05-12,FEL,symbol change,2016-05-13,FEL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE623B01027,FEL,2016-05-13,2026-11-27,FEL,listed (trading),,,NSE bhavcopy
+INE235A01022,FINCABLES,2014-08-01,2026-11-27,FINCABLES,listed (trading),,,NSE bhavcopy
+INE686Y01026,FINEORG,2018-07-02,2026-11-27,FINEORG,listed (trading),,,NSE bhavcopy
+INE183A01016,FINPIPE,2014-08-01,2021-04-16,FINPIPE,ISIN change (same ticker continues),2021-04-16,FINPIPE,NSE bhavcopy ISIN continuity
+INE183A01024,FINPIPE,2021-04-19,2026-11-27,FINPIPE,listed (trading),,,NSE bhavcopy
+INE02RE01045,FIRSTCRY,2024-08-13,2026-11-27,FIRSTCRY,listed (trading),,,NSE bhavcopy
+INE128S01021,FIVESTAR,2022-11-21,2026-11-27,FIVESTAR,listed (trading),,,NSE bhavcopy
+INE060J01017,FLEXITUFF,2014-08-01,2026-11-27,FLEXITUFF,listed (trading),,,NSE bhavcopy
+INE452O01016,FLFL,2014-08-01,2026-11-27,FLFL,listed (trading),,,NSE bhavcopy
+INE09N301011,FLUOROCHEM,2019-10-16,2026-11-27,FLUOROCHEM,listed (trading),,,NSE bhavcopy
+,GOETZEIND,,,FMGOETZE,symbol change,2006-09-12,FMGOETZE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE529A01010,FMGOETZE,2014-08-01,2026-11-27,FMGOETZE,listed (trading),,,NSE bhavcopy
+,BAJAJTEMPO,,,FORCEMOT,symbol change,2019-08-19,FORCEMOT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE451A01017,FORCEMOT,2019-08-19,2026-11-27,FORCEMOT,listed (trading),,,NSE bhavcopy
+INE061F01013,FORTIS,2014-08-01,2026-11-27,FORTIS,listed (trading),,,NSE bhavcopy
+INE212S01015,FRACTAL,2026-02-16,2026-11-27,FRACTAL,listed (trading),,,NSE bhavcopy
+INE752P01024,FRETAIL,2016-08-29,2024-08-01,FRETAIL,stopped trading (reason not stated in index notices),2024-08-01,,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf ; NSE bhavcopy last trade date
+INE684F01012,FSL,2014-08-01,2026-11-27,FSL,listed (trading),,,NSE bhavcopy
+INE524A01029,GABRIEL,2014-08-01,2026-11-27,GABRIEL,listed (trading),,,NSE bhavcopy
+INE036B01022,GAEL,2014-08-01,2020-10-01,GAEL,ISIN change (same ticker continues),2020-10-01,GAEL,NSE bhavcopy ISIN continuity
+INE036B01030,GAEL,2020-10-05,2026-11-27,GAEL,listed (trading),,,NSE bhavcopy
+INE129A01019,GAIL,2014-08-01,2026-11-27,GAIL,listed (trading),,,NSE bhavcopy
+INE600K01018,GALAXYSURF,2018-02-08,2026-11-27,GALAXYSURF,listed (trading),,,NSE bhavcopy
+INE297H01019,GALLANTT,2014-08-01,2026-11-27,GALLANTT,listed (trading),,,NSE bhavcopy
+INE259B01020,GAMMONIND,2014-08-01,2018-09-10,GAMMONIND,stopped trading (reason not stated in index notices),2018-09-10,,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf ; NSE bhavcopy last trade date
+INE276A01018,GARWALLROP,2014-08-01,2018-08-10,GARFIBRES,symbol change,2018-08-13,GARFIBRES,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE276A01018,GARFIBRES,2018-08-13,2026-11-27,GARFIBRES,listed (trading),,,NSE bhavcopy
+INE336H01015,GAYAPROJ,2014-08-01,2017-02-10,GAYAPROJ,ISIN change (same ticker continues),2017-02-10,GAYAPROJ,NSE bhavcopy ISIN continuity
+INE336H01023,GAYAPROJ,2017-02-13,2026-11-27,GAYAPROJ,listed (trading),,,NSE bhavcopy
+INE852F01015,GDL,2014-08-01,2022-01-04,GDL,demerger-related exclusion (stock continued to trade until last trade date),2022-01-04,,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf ; NSE bhavcopy last trade date
+,GEOJIT,,,GEOJITFSL,symbol change,2009-06-05,GEOJITBNPP,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE007B01023,GEOJITBNPP,2014-08-01,2017-03-01,GEOJITFSL,symbol change,2017-03-02,GEOJITFSL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE007B01023,GEOJITFSL,2017-03-02,2026-11-27,GEOJITFSL,listed (trading),,,NSE bhavcopy
+INE797A01021,GEOMETRIC,2014-08-01,2017-03-10,GEOMETRIC,stopped trading (reason not stated in index notices),2017-03-10,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf ; NSE bhavcopy last trade date
+INE017A01032,GESHIP,2014-08-01,2026-11-27,GESHIP,listed (trading),,,NSE bhavcopy
+INE538A01037,GUJFLUORO,2014-08-01,2019-07-24,GFLLIMITED,symbol change,2019-07-25,GFLLIMITED,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE538A01037,GFLLIMITED,2019-07-25,2026-11-27,GFLLIMITED,listed (trading),,,NSE bhavcopy
+INE539A01019,GHCL,2014-08-01,2026-11-27,GHCL,listed (trading),,,NSE bhavcopy
+INE481Y01014,GICRE,2017-10-25,2026-11-27,GICRE,listed (trading),,,NSE bhavcopy
+,INDSHAVING,,,GILLETTE,symbol change,2006-04-04,GILLETTE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE322A01010,GILLETTE,2014-08-01,2026-11-27,GILLETTE,listed (trading),,,NSE bhavcopy
+INE162A01010,GIPCL,2014-08-01,2026-11-27,GIPCL,listed (trading),,,NSE bhavcopy
+INE346H01014,GITANJALI,2014-08-01,2019-04-01,GITANJALI,stopped trading (reason not stated in index notices),2019-04-01,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf ; NSE bhavcopy last trade date
+INE068V01023,GLAND,2020-11-20,2026-11-27,GLAND,listed (trading),,,NSE bhavcopy
+INE159A01016,GLAXO,2014-08-01,2026-11-27,GLAXO,listed (trading),,,NSE bhavcopy
+INE935A01035,GLENMARK,2014-08-01,2026-11-27,GLENMARK,listed (trading),,,NSE bhavcopy
+,GARWOFFS,,,GLOBOFFS,symbol change,2011-06-07,GLOBOFFS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE446C01013,GLOBOFFS,2014-08-01,2021-03-12,GLOBOFFS,stopped trading (reason not stated in index notices),2021-03-12,,https://www.niftyindices.com/Press_Release/ind_prs12082016.pdf ; NSE bhavcopy last trade date
+INE131A01031,GMDCLTD,2014-08-01,2026-11-27,GMDCLTD,listed (trading),,,NSE bhavcopy
+INE541A01023,GMMPFAUDLR,2018-03-05,2026-11-27,GMMPFAUDLR,listed (trading),,,NSE bhavcopy
+INE776C01039,GMRINFRA,2014-08-01,2024-12-10,GMRAIRPORT,symbol change,2024-12-11,GMRAIRPORT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE776C01039,GMRAIRPORT,2024-12-11,2026-11-27,GMRAIRPORT,listed (trading),,,NSE bhavcopy
+INE0CU601026,GMRP&UI,2022-03-23,2026-11-27,GMRP&UI,listed (trading),,,NSE bhavcopy
+INE113A01013,GNFC,2014-08-01,2026-11-27,GNFC,listed (trading),,,NSE bhavcopy
+INE0BJS01011,GOCOLORS,2021-11-30,2026-11-27,GOCOLORS,listed (trading),,,NSE bhavcopy
+INE260B01010,GODFRYPHLP,2014-08-01,2014-11-28,GODFRYPHLP,ISIN change (same ticker continues),2014-11-28,GODFRYPHLP,NSE bhavcopy ISIN continuity
+INE260B01028,GODFRYPHLP,2014-12-01,2026-11-27,GODFRYPHLP,listed (trading),,,NSE bhavcopy
+INE03JT01014,GODIGIT,2024-05-23,2026-11-27,GODIGIT,listed (trading),,,NSE bhavcopy
+INE850D01014,GODREJAGRO,2017-10-16,2026-11-27,GODREJAGRO,listed (trading),,,NSE bhavcopy
+INE102D01028,GODREJCP,2014-08-01,2026-11-27,GODREJCP,listed (trading),,,NSE bhavcopy
+INE233A01035,GODREJIND,2014-08-01,2026-11-27,GODREJIND,listed (trading),,,NSE bhavcopy
+INE484J01027,GODREJPROP,2014-08-01,2026-11-27,GODREJPROP,listed (trading),,,NSE bhavcopy
+INE177H01013,GPIL,2014-08-01,2021-10-26,GPIL,ISIN change (same ticker continues),2021-10-26,GPIL,NSE bhavcopy ISIN continuity
+INE177H01021,GPIL,2021-10-27,2024-10-03,GPIL,ISIN change (same ticker continues),2024-10-03,GPIL,NSE bhavcopy ISIN continuity
+INE177H01039,GPIL,2024-10-04,2026-11-27,GPIL,listed (trading),,,NSE bhavcopy
+INE517F01014,GPPL,2014-08-01,2026-11-27,GPPL,listed (trading),,,NSE bhavcopy
+INE101D01012,GRANULES,2014-08-01,2015-03-23,GRANULES,ISIN change (same ticker continues),2015-03-23,GRANULES,NSE bhavcopy ISIN continuity
+INE101D01020,GRANULES,2015-03-24,2026-11-27,GRANULES,listed (trading),,,NSE bhavcopy
+,CARBEVFLOW,,,GRAPHITE,symbol change,2003-01-13,GRAPHITE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE371A01025,GRAPHITE,2014-08-01,2026-11-27,GRAPHITE,listed (trading),,,NSE bhavcopy
+INE047A01013,GRASIM,2014-08-01,2016-10-06,GRASIM,ISIN change (same ticker continues),2016-10-06,GRASIM,NSE bhavcopy ISIN continuity
+INE047A01021,GRASIM,2016-10-07,2026-11-27,GRASIM,listed (trading),,,NSE bhavcopy
+INE024L01027,GRAVITA,2014-08-01,2026-11-27,GRAVITA,listed (trading),,,NSE bhavcopy
+,GREAVES,,,GREAVESCOT,symbol change,2004-09-09,GREAVESCOT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE224A01026,GREAVESCOT,2014-08-01,2026-11-27,GREAVESCOT,listed (trading),,,NSE bhavcopy
+INE08ZM01014,GREENPANEL,2019-10-23,2026-11-27,GREENPANEL,listed (trading),,,NSE bhavcopy
+,MITTALLAMI,,,GREENPLY,symbol change,2004-12-09,GREENPLY,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE461C01020,GREENPLY,2014-08-01,2016-01-06,GREENPLY,ISIN change (same ticker continues),2016-01-06,GREENPLY,NSE bhavcopy ISIN continuity
+INE461C01038,GREENPLY,2016-01-07,2026-11-27,GREENPLY,listed (trading),,,NSE bhavcopy
+INE536A01023,GRINDWELL,2014-08-01,2026-11-27,GRINDWELL,listed (trading),,,NSE bhavcopy
+INE201P01022,GRINFRA,2021-07-19,2026-11-27,GRINFRA,listed (trading),,,NSE bhavcopy
+INE0HOQ01053,GROWW,2025-11-12,2026-11-27,GROWW,listed (trading),,,NSE bhavcopy
+INE382Z01011,GRSE,2018-10-10,2026-11-27,GRSE,listed (trading),,,NSE bhavcopy
+INE580B01029,GRUH,2014-08-01,2019-10-15,GRUH,merged into BANDHANBNK,2019-10-17,BANDHANBNK,manual/mergers.csv (Gruh Finance amalgamated into Bandhan Bank)
+INE026A01025,GSFC,2014-08-01,2026-11-27,GSFC,listed (trading),,,NSE bhavcopy
+,SMITKLBECH,,,GSKCONS,symbol change,2003-07-29,GSKCONS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE264A01014,GSKCONS,2014-08-01,2020-04-15,GSKCONS,merged into HINDUNILVR,2020-04-01,HINDUNILVR,manual/mergers.csv (GlaxoSmithKline Consumer Healthcare amalgamated into Hindustan Unilever)
+INE246F01010,GSPL,2014-08-01,2026-05-11,GSPL,merged / amalgamated (per index exclusion notice; see source for the acquirer),2026-05-11,,https://www.niftyindices.com/Press_Release/ind_prs04052026.pdf ; NSE bhavcopy last trade date
+INE221H01019,GTLINFRA,2014-08-01,2026-11-27,GTLINFRA,listed (trading),,,NSE bhavcopy
+INE186A01019,GUJALKALI,2014-08-01,2026-11-27,GUJALKALI,listed (trading),,,NSE bhavcopy
+INE844O01022,GUJGASLTD,2015-09-15,2019-01-15,GUJENERGY,ISIN change (same ticker continues),2019-01-15,GUJGASLTD,NSE bhavcopy ISIN continuity
+INE844O01030,GUJGASLTD,2019-01-16,2026-06-30,GUJENERGY,symbol change,2026-07-01,GUJENERGY,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE844O01030,GUJENERGY,2026-07-01,2026-11-27,GUJENERGY,listed (trading),,,NSE bhavcopy
+INE110D01013,GUJNRECOKE,2014-08-01,2018-02-09,GUJNRECOKE,stopped trading (reason not stated in index notices),2018-02-09,,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf ; NSE bhavcopy last trade date
+INE374A01029,GUJRATGAS,2014-08-01,2015-05-26,GUJRATGAS,merged into GUJGASLTD,2015-05-26,GUJGASLTD,manual/mergers.csv (Gujarat Gas Co. amalgamated into GSPC Gas (renamed Gujarat Gas Ltd))
+INE635Q01029,GULFOILLUB,2014-08-01,2026-11-27,GULFOILLUB,listed (trading),,,NSE bhavcopy
+INE251H01024,GVKPIL,2014-08-01,2026-11-27,GVKPIL,listed (trading),,,NSE bhavcopy
+,ABBALPO,,,GVPIL,symbol change,2003-05-19,APIL,NSE symbolchange.csv / bhavcopy ISIN continuity
+,APIL,,,GVPIL,symbol change,2012-07-11,AIL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE878A01011,AIL,2014-08-01,2016-09-12,GVPIL,symbol change,2016-09-14,GEPIL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE878A01011,GEPIL,2016-09-14,2025-08-26,GVPIL,symbol change,2025-08-28,GVPIL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE878A01011,GVPIL,2025-08-28,2026-11-27,GVPIL,listed (trading),,,NSE bhavcopy
+,GECALSTHOM,,,GVT&D,symbol change,2008-06-30,AREVA,NSE symbolchange.csv / bhavcopy ISIN continuity
+,AREVA,,,GVT&D,symbol change,2008-07-14,AREVAT&D,NSE symbolchange.csv / bhavcopy ISIN continuity
+,AREVAT&D,,,GVT&D,symbol change,2012-03-12,ALSTOMT&D,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE200A01026,ALSTOMT&D,2014-08-01,2016-09-12,GVT&D,symbol change,2016-09-14,GET&D,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE200A01026,GET&D,2016-09-14,2024-11-04,GVT&D,symbol change,2024-11-05,GVT&D,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE200A01026,GVT&D,2024-11-05,2026-11-27,GVT&D,listed (trading),,,NSE bhavcopy
+INE066F01012,HAL,2018-03-28,2023-09-27,HAL,ISIN change (same ticker continues),2023-09-27,HAL,NSE bhavcopy ISIN continuity
+INE066F01020,HAL,2023-09-28,2026-11-27,HAL,listed (trading),,,NSE bhavcopy
+INE419U01012,HAPPSTMNDS,2020-09-17,2026-11-27,HAPPSTMNDS,listed (trading),,,NSE bhavcopy
+INE330T01021,HAPPYFORGE,2023-12-27,2026-11-27,HAPPYFORGE,listed (trading),,,NSE bhavcopy
+INE982F01028,HATHWAY,2014-08-01,2015-01-06,HATHWAY,ISIN change (same ticker continues),2015-01-06,HATHWAY,NSE bhavcopy ISIN continuity
+INE982F01036,HATHWAY,2015-01-07,2026-11-27,HATHWAY,listed (trading),,,NSE bhavcopy
+INE473B01035,HATSUN,2014-08-01,2026-11-27,HATSUN,listed (trading),,,NSE bhavcopy
+INE176B01026,HAVELLS,2014-08-01,2014-08-26,HAVELLS,ISIN change (same ticker continues),2014-08-26,HAVELLS,NSE bhavcopy ISIN continuity
+INE176B01034,HAVELLS,2014-08-27,2026-11-27,HAVELLS,listed (trading),,,NSE bhavcopy
+INE292B01021,HBLPOWER,2014-08-01,2024-12-20,HBLENGINE,symbol change,2024-12-23,HBLENGINE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE292B01021,HBLENGINE,2024-12-23,2026-11-27,HBLENGINE,listed (trading),,,NSE bhavcopy
+,HINDCONS,,,HCC,symbol change,2006-07-10,HCC,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE549A01026,HCC,2014-08-01,2026-11-27,HCC,listed (trading),,,NSE bhavcopy
+INE075I01017,HCG,2016-03-30,2026-11-27,HCG,listed (trading),,,NSE bhavcopy
+,HCL-HP,,,HCL-INSYS,symbol change,2000-04-12,HCL-INSYS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE236A01020,HCL-INSYS,2014-08-01,2026-11-27,HCL-INSYS,listed (trading),,,NSE bhavcopy
+INE860A01027,HCLTECH,2014-08-01,2026-11-27,HCLTECH,listed (trading),,,NSE bhavcopy
+INE756I01012,HDBFS,2025-07-02,2026-11-27,HDBFS,listed (trading),,,NSE bhavcopy
+INE001A01036,HDFC,2014-08-01,2023-07-12,HDFC,merged into HDFCBANK,2023-07-01,HDFCBANK,manual/mergers.csv (HDFC Ltd amalgamated into HDFC Bank)
+INE127D01025,HDFCAMC,2018-08-06,2026-11-27,HDFCAMC,listed (trading),,,NSE bhavcopy
+INE040A01026,HDFCBANK,2014-08-01,2019-09-19,HDFCBANK,ISIN change (same ticker continues),2019-09-19,HDFCBANK,NSE bhavcopy ISIN continuity
+INE040A01034,HDFCBANK,2019-09-20,2026-11-27,HDFCBANK,listed (trading),,,NSE bhavcopy
+INE795G01014,HDFCLIFE,2017-11-17,2026-11-27,HDFCLIFE,listed (trading),,,NSE bhavcopy
+INE191I01012,HDIL,2014-08-01,2026-11-27,HDIL,listed (trading),,,NSE bhavcopy
+INE545A01016,HEG,2014-08-01,2024-10-17,HEGAM,ISIN change (same ticker continues),2024-10-17,HEG,NSE bhavcopy ISIN continuity
+INE545A01024,HEG,2024-10-18,2026-09-21,HEGAM,symbol change,2026-09-22,HEGAM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE545A01024,HEGAM,2026-09-22,2026-11-27,HEGAM,listed (trading),,,NSE bhavcopy
+,DUMMYHEG,,,HEGRAPHITE,demerger dummy (zero-price placeholder),2026-11-27,HEGRAPHITE,manual/dummies.csv
+INE0Y9J01020,HEGRAPHITE,2026-11-27,2026-11-27,HEGRAPHITE,listed (trading),,,NSE bhavcopy
+,MYSORECEM,,,HEIDELBERG,symbol change,2009-05-15,HEIDELBERG,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE578A01017,HEIDELBERG,2014-08-01,2026-11-27,HEIDELBERG,listed (trading),,,NSE bhavcopy
+INE0AJG01018,HEMIPROP,2020-10-22,2026-11-27,HEMIPROP,listed (trading),,,NSE bhavcopy
+INE978A01019,HERITGFOOD,2014-08-01,2017-10-10,HERITGFOOD,ISIN change (same ticker continues),2017-10-10,HERITGFOOD,NSE bhavcopy ISIN continuity
+INE978A01027,HERITGFOOD,2017-10-11,2026-11-27,HERITGFOOD,listed (trading),,,NSE bhavcopy
+,HEROHONDA,,,HEROMOTOCO,symbol change,2011-08-08,HEROMOTOCO,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE158A01026,HEROMOTOCO,2014-08-01,2026-11-27,HEROMOTOCO,listed (trading),,,NSE bhavcopy
+INE093A01033,HEXAWARE,2014-08-01,2020-10-30,HEXAWARE,delisted,2020-10-30,,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf ; NSE bhavcopy last trade date
+INE093A01041,HEXT,2025-02-19,2026-11-27,HEXT,listed (trading),,,NSE bhavcopy
+INE548A01028,HFCL,2014-08-01,2026-11-27,HFCL,listed (trading),,,NSE bhavcopy
+INE926X01010,HGINFRA,2018-03-09,2026-11-27,HGINFRA,listed (trading),,,NSE bhavcopy
+,HTMTGLOBAL,,,HGS,symbol change,2009-01-23,HGSL,NSE symbolchange.csv / bhavcopy ISIN continuity
+,HGSL,,,HGS,symbol change,2011-11-30,HGS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE170I01016,HGS,2014-08-01,2026-11-27,HGS,listed (trading),,,NSE bhavcopy
+INE475B01014,HIKAL,2014-08-01,2015-02-28,HIKAL,ISIN change (same ticker continues),2015-02-28,HIKAL,NSE bhavcopy ISIN continuity
+INE475B01022,HIKAL,2015-03-02,2026-11-27,HIKAL,listed (trading),,,NSE bhavcopy
+INE049A01027,HIMATSEIDE,2014-08-01,2026-11-27,HIMATSEIDE,listed (trading),,,NSE bhavcopy
+,HINDALC0,,,HINDALCO,symbol change,2007-08-27,HINDALCO,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE038A01020,HINDALCO,2014-08-01,2026-11-27,HINDALCO,listed (trading),,,NSE bhavcopy
+INE531E01026,HINDCOPPER,2014-08-01,2026-11-27,HINDCOPPER,listed (trading),,,NSE bhavcopy
+INE345A01011,HINDOILEXP,2014-08-01,2026-11-27,HINDOILEXP,listed (trading),,,NSE bhavcopy
+INE094A01015,HINDPETRO,2014-08-01,2026-11-27,HINDPETRO,listed (trading),,,NSE bhavcopy
+,HINDLEVER,,,HINDUNILVR,symbol change,2007-07-19,HINDUNILVR,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE030A01027,HINDUNILVR,2014-08-01,2026-11-27,HINDUNILVR,listed (trading),,,NSE bhavcopy
+INE267A01025,HINDZINC,2014-08-01,2026-11-27,HINDZINC,listed (trading),,,NSE bhavcopy
+INE461D01010,HLEGLAS,2021-02-22,2022-10-18,HLEGLAS,ISIN change (same ticker continues),2022-10-18,HLEGLAS,NSE bhavcopy ISIN continuity
+INE461D01028,HLEGLAS,2022-10-19,2026-11-27,HLEGLAS,listed (trading),,,NSE bhavcopy
+INE102A01024,HOTELEELA,2014-08-01,2020-01-07,HLVLTD,symbol change,2020-01-08,HLVLTD,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE102A01024,HLVLTD,2020-01-08,2026-11-27,HLVLTD,listed (trading),,,NSE bhavcopy
+INE262A01018,HMT,2014-08-01,2026-11-27,HMT,listed (trading),,,NSE bhavcopy
+INE871K01015,HMVL,2014-08-01,2026-11-27,HMVL,listed (trading),,,NSE bhavcopy
+INE481N01025,HOMEFIRST,2021-02-03,2026-11-27,HOMEFIRST,listed (trading),,,NSE bhavcopy
+INE0J5401028,HONASA,2023-11-07,2026-11-27,HONASA,listed (trading),,,NSE bhavcopy
+,TATAHONEY,,,HONAUT,symbol change,2005-03-24,HONAUT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE671A01010,HONAUT,2014-08-01,2026-11-27,HONAUT,listed (trading),,,NSE bhavcopy
+,HIMADCHEM,,,HSCL,symbol change,2007-03-02,HCIL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE019C01026,HCIL,2014-08-01,2016-08-12,HSCL,symbol change,2016-08-16,HSCL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE019C01026,HSCL,2016-08-16,2026-11-27,HSCL,listed (trading),,,NSE bhavcopy
+INE501G01024,HTMEDIA,2014-08-01,2026-11-27,HTMEDIA,listed (trading),,,NSE bhavcopy
+,AKRUTI,,,HUBTOWN,symbol change,2009-06-30,ACKRUTI,NSE symbolchange.csv / bhavcopy ISIN continuity
+,ACKRUTI,,,HUBTOWN,symbol change,2011-11-15,HUBTOWN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE703H01016,HUBTOWN,2014-08-01,2026-11-27,HUBTOWN,listed (trading),,,NSE bhavcopy
+INE031A01017,HUDCO,2017-05-19,2026-11-27,HUDCO,listed (trading),,,NSE bhavcopy
+INE275B01026,PAPERPROD,2014-08-01,2020-11-25,HUHTAMAKI,symbol change,2020-11-26,HUHTAMAKI,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE275B01026,HUHTAMAKI,2020-11-26,2026-11-27,HUHTAMAKI,listed (trading),,,NSE bhavcopy
+INE0V6F01027,HYUNDAI,2024-10-22,2026-11-27,HYUNDAI,listed (trading),,,NSE bhavcopy
+INE126M01010,IBWSL,2014-08-01,2017-04-17,IBULLSLTD,symbol change,2017-04-18,SORILHOLD,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE126M01010,SORILHOLD,2017-04-18,2018-06-07,IBULLSLTD,symbol change,2018-06-08,IBULISL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE126M01010,IBULISL,2018-06-08,2020-12-07,IBULLSLTD,symbol change,2020-12-08,YAARII,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE126M01010,YAARII,2020-12-08,2021-12-14,IBULLSLTD,symbol change,2021-12-15,YAARI,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE126M01010,YAARI,2021-12-15,2025-11-03,IBULLSLTD,symbol change,2025-11-10,IBULLSLTD,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE126M01010,IBULLSLTD,2025-11-10,2026-11-27,IBULLSLTD,listed (trading),,,NSE bhavcopy
+INE346A01027,ICICIAMC,2025-12-19,2026-11-27,ICICIAMC,listed (trading),,,NSE bhavcopy
+INE090A01013,ICICIBANK,2014-08-01,2014-12-04,ICICIBANK,ISIN change (same ticker continues),2014-12-04,ICICIBANK,NSE bhavcopy ISIN continuity
+INE090A01021,ICICIBANK,2014-12-05,2026-11-27,ICICIBANK,listed (trading),,,NSE bhavcopy
+INE765G01017,ICICIGI,2017-09-27,2026-11-27,ICICIGI,listed (trading),,,NSE bhavcopy
+INE726G01019,ICICIPRULI,2016-09-29,2026-10-22,ICICILIFE,symbol change,2026-10-23,ICICILIFE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE726G01019,ICICILIFE,2026-10-23,2026-11-27,ICICILIFE,listed (trading),,,NSE bhavcopy
+,INDOCOUNT,,,ICIL,symbol change,2005-09-12,ICIL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE483B01018,ICIL,2014-08-01,2016-11-11,ICIL,ISIN change (same ticker continues),2016-11-11,ICIL,NSE bhavcopy ISIN continuity
+INE483B01026,ICIL,2016-11-15,2026-11-27,ICIL,listed (trading),,,NSE bhavcopy
+INE725G01011,ICRA,2014-08-01,2026-11-27,ICRA,listed (trading),,,NSE bhavcopy
+INE008A01015,IDBI,2014-08-01,2026-11-27,IDBI,listed (trading),,,NSE bhavcopy
+INE669E01016,IDEA,2014-08-01,2026-11-27,IDEA,listed (trading),,,NSE bhavcopy
+INE043D01016,IDFC,2014-08-01,2024-10-09,IDFC,merged into IDFCFIRSTB,2024-10-01,IDFCFIRSTB,manual/mergers.csv (IDFC Ltd amalgamated into IDFC First Bank)
+INE092T01019,IDFCBANK,2015-11-06,2019-01-15,IDFCFIRSTB,symbol change,2019-01-16,IDFCFIRSTB,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE092T01019,IDFCFIRSTB,2019-01-16,2026-11-27,IDFCFIRSTB,listed (trading),,,NSE bhavcopy
+INE022Q01012,IEX,2017-10-23,2018-10-19,IEX,ISIN change (same ticker continues),2018-10-19,IEX,NSE bhavcopy ISIN continuity
+INE022Q01020,IEX,2018-10-22,2026-11-27,IEX,listed (trading),,,NSE bhavcopy
+INE559A01017,IFBIND,2014-08-01,2026-11-27,IFBIND,listed (trading),,,NSE bhavcopy
+INE039A01010,IFCI,2014-08-01,2026-11-27,IFCI,listed (trading),,,NSE bhavcopy
+,CGIGARSH,,,IGARASHI,symbol change,2005-04-21,IGARASHI,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE188B01013,IGARASHI,2014-08-01,2026-11-27,IGARASHI,listed (trading),,,NSE bhavcopy
+INE0Q9301021,IGIL,2024-12-20,2026-11-27,IGIL,listed (trading),,,NSE bhavcopy
+INE203G01019,IGL,2014-08-01,2017-11-09,IGL,ISIN change (same ticker continues),2017-11-09,IGL,NSE bhavcopy ISIN continuity
+INE203G01027,IGL,2017-11-10,2026-11-27,IGL,listed (trading),,,NSE bhavcopy
+,INDIAINFO,,,IIFL,symbol change,2014-03-13,IIFL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE530B01024,IIFL,2014-08-01,2026-11-27,IIFL,listed (trading),,,NSE bhavcopy
+INE115Q01022,IKS,2024-12-19,2026-11-27,IKS,listed (trading),,,NSE bhavcopy
+,MAYTASINFR,,,IL&FSENGG,symbol change,2011-02-08,IL&FSENGG,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE369I01014,IL&FSENGG,2014-08-01,2026-11-27,IL&FSENGG,listed (trading),,,NSE bhavcopy
+,ILFSTRANS,,,IL&FSTRANS,symbol change,2010-04-16,IL&FSTRANS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE975G01012,IL&FSTRANS,2014-08-01,2026-11-27,IL&FSTRANS,listed (trading),,,NSE bhavcopy
+INE172N01012,ADLABS,2015-04-06,2020-04-21,IMAGICAA,symbol change,2020-04-22,IMAGICAA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE172N01012,IMAGICAA,2020-04-22,2026-11-27,IMAGICAA,listed (trading),,,NSE bhavcopy
+INE919H01018,IMFA,2014-08-01,2026-11-27,IMFA,listed (trading),,,NSE bhavcopy
+INE065X01017,INDGN,2024-05-13,2026-11-27,INDGN,listed (trading),,,NSE bhavcopy
+INE053A01029,INDHOTEL,2014-08-01,2026-11-27,INDHOTEL,listed (trading),,,NSE bhavcopy
+INE383A01012,INDIACEM,2014-08-01,2026-11-27,INDIACEM,listed (trading),,,NSE bhavcopy
+INE933S01016,INDIAMART,2019-07-04,2026-11-27,INDIAMART,listed (trading),,,NSE bhavcopy
+INE562A01011,INDIANB,2014-08-01,2026-11-27,INDIANB,listed (trading),,,NSE bhavcopy
+INE922K01024,INDIASHLTR,2023-12-20,2026-11-27,INDIASHLTR,listed (trading),,,NSE bhavcopy
+INE646L01027,INDIGO,2015-11-10,2026-11-27,INDIGO,listed (trading),,,NSE bhavcopy
+INE09VQ01012,INDIGOPNTS,2021-02-02,2026-11-27,INDIGOPNTS,listed (trading),,,NSE bhavcopy
+INE873D01024,INDOCO,2014-08-01,2026-11-27,INDOCO,listed (trading),,,NSE bhavcopy
+INE896L01010,INDOSTAR,2018-05-21,2026-11-27,INDOSTAR,listed (trading),,,NSE bhavcopy
+INE095A01012,INDUSINDBK,2014-08-01,2026-11-27,INDUSINDBK,listed (trading),,,NSE bhavcopy
+INE121J01017,INFRATEL,2014-08-01,2020-12-17,INDUSTOWER,symbol change,2020-12-18,INDUSTOWER,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE121J01017,INDUSTOWER,2020-12-18,2026-11-27,INDUSTOWER,listed (trading),,,NSE bhavcopy
+,INFOSYSTCH,,,INFY,symbol change,2011-06-29,INFY,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE009A01021,INFY,2014-08-01,2026-11-27,INFY,listed (trading),,,NSE bhavcopy
+INE177A01018,INGERRAND,2014-08-01,2026-11-27,INGERRAND,listed (trading),,,NSE bhavcopy
+,VYSYABANK,,,INGVYSYABK,symbol change,2005-08-16,INGVYSYABK,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE166A01011,INGVYSYABK,2014-08-01,2015-04-15,INGVYSYABK,merged into KOTAKBANK,2015-04-01,KOTAKBANK,manual/mergers.csv (ING Vysya Bank amalgamated into Kotak Mahindra Bank)
+INE510W01014,INOXGREEN,2022-11-23,2026-11-27,INOXGREEN,listed (trading),,,NSE bhavcopy
+INE616N01034,INOXINDIA,2023-12-21,2026-11-27,INOXINDIA,listed (trading),,,NSE bhavcopy
+INE312H01016,INOXLEISUR,2014-08-01,2023-02-16,INOXLEISUR,merged / amalgamated (per index exclusion notice; see source for the acquirer),2023-02-16,,https://www.niftyindices.com/Press_Release/ind_prs09022023_1.pdf ; NSE bhavcopy last trade date
+INE066P01011,INOXWIND,2015-04-09,2026-11-27,INOXWIND,listed (trading),,,NSE bhavcopy
+INE306R01017,INTELLECT,2014-12-18,2026-11-27,INTELLECT,listed (trading),,,NSE bhavcopy
+INE565A01014,IOB,2014-08-01,2026-11-27,IOB,listed (trading),,,NSE bhavcopy
+INE242A01010,IOC,2014-08-01,2026-11-27,IOC,listed (trading),,,NSE bhavcopy
+INE485C01011,IOLCP,2014-08-01,2025-03-10,IOLCP,ISIN change (same ticker continues),2025-03-10,IOLCP,NSE bhavcopy ISIN continuity
+INE485C01029,IOLCP,2025-03-11,2026-11-27,IOLCP,listed (trading),,,NSE bhavcopy
+INE571A01020,IPCALAB,2014-08-01,2022-01-10,IPCALAB,ISIN change (same ticker continues),2022-01-10,IPCALAB,NSE bhavcopy ISIN continuity
+INE571A01038,IPCALAB,2022-01-11,2026-11-27,IPCALAB,listed (trading),,,NSE bhavcopy
+INE821I01014,IRB,2014-08-01,2023-02-21,IRB,ISIN change (same ticker continues),2023-02-21,IRB,NSE bhavcopy ISIN continuity
+INE821I01022,IRB,2023-02-22,2026-11-27,IRB,listed (trading),,,NSE bhavcopy
+INE962Y01013,IRCON,2018-09-28,2020-04-07,IRCON,ISIN change (same ticker continues),2020-04-07,IRCON,NSE bhavcopy ISIN continuity
+INE962Y01021,IRCON,2020-04-08,2026-11-27,IRCON,listed (trading),,,NSE bhavcopy
+INE335Y01012,IRCTC,2019-10-14,2021-10-28,IRCTC,ISIN change (same ticker continues),2021-10-28,IRCTC,NSE bhavcopy ISIN continuity
+INE335Y01020,IRCTC,2021-10-29,2026-11-27,IRCTC,listed (trading),,,NSE bhavcopy
+INE202E01016,IREDA,2023-11-29,2026-11-27,IREDA,listed (trading),,,NSE bhavcopy
+INE053F01010,IRFC,2021-01-29,2026-11-27,IRFC,listed (trading),,,NSE bhavcopy
+INE763G01038,ISEC,2018-04-04,2025-03-21,ISEC,suspended,2025-03-21,,https://www.niftyindices.com/Press_Release/ind_prs17032025.pdf ; NSE bhavcopy last trade date
+INE154A01025,ITC,2014-08-01,2026-11-27,ITC,listed (trading),,,NSE bhavcopy
+,DUMMYITC,,,ITCHOTELS,demerger dummy (zero-price placeholder),2025-01-29,ITCHOTELS,manual/dummies.csv
+INE379A01028,ITCHOTELS,2025-01-29,2026-11-27,ITCHOTELS,listed (trading),,,NSE bhavcopy
+INE353K01014,ITDC,2016-12-30,2026-11-27,ITDC,listed (trading),,,NSE bhavcopy
+INE248A01017,ITI,2014-08-01,2026-11-27,ITI,listed (trading),,,NSE bhavcopy
+INE875A01025,IVRCLINFRA,2014-08-01,2019-08-30,IVRCLINFRA,stopped trading (reason not stated in index notices),2019-08-30,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf ; NSE bhavcopy last trade date
+INE0HV901016,IXIGO,2024-06-18,2026-11-27,IXIGO,listed (trading),,,NSE bhavcopy
+INE168A01017,J&KBANK,2014-08-01,2014-09-04,J&KBANK,ISIN change (same ticker continues),2014-09-04,J&KBANK,NSE bhavcopy ISIN continuity
+INE168A01041,J&KBANK,2014-09-05,2026-11-27,J&KBANK,listed (trading),,,NSE bhavcopy
+INE199G01027,JAGRAN,2014-08-01,2026-11-27,JAGRAN,listed (trading),,,NSE bhavcopy
+,BALASPONGE,,,JAIBALAJI,symbol change,2007-08-10,JAIBALAJI,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE091G01018,JAIBALAJI,2014-08-01,2025-01-16,JAIBALAJI,ISIN change (same ticker continues),2025-01-16,JAIBALAJI,NSE bhavcopy ISIN continuity
+INE091G01026,JAIBALAJI,2025-01-17,2026-11-27,JAIBALAJI,listed (trading),,,NSE bhavcopy
+INE070D01027,JAICORPLTD,2014-08-01,2026-11-27,JAICORPLTD,listed (trading),,,NSE bhavcopy
+INE0YD401026,JAINREC,2025-10-01,2026-11-27,JAINREC,listed (trading),,,NSE bhavcopy
+INE039C01016,JAMNAAUTO,2014-08-01,2015-12-03,JAMNAAUTO,ISIN change (same ticker continues),2015-12-03,JAMNAAUTO,NSE bhavcopy ISIN continuity
+INE039C01024,JAMNAAUTO,2015-12-04,2017-10-05,JAMNAAUTO,ISIN change (same ticker continues),2017-10-05,JAMNAAUTO,NSE bhavcopy ISIN continuity
+INE039C01032,JAMNAAUTO,2017-10-06,2026-11-27,JAMNAAUTO,listed (trading),,,NSE bhavcopy
+INE572A01028,JBCHEPHARM,2014-08-01,2023-09-15,JBCHEPHARM,ISIN change (same ticker continues),2023-09-15,JBCHEPHARM,NSE bhavcopy ISIN continuity
+INE572A01036,JBCHEPHARM,2023-09-18,2026-07-16,JBCHEPHARM,merged / amalgamated (per index exclusion notice; see source for the acquirer),2026-07-16,,https://www.niftyindices.com/Press_Release/ind_prs13072026_1.pdf ; NSE bhavcopy last trade date
+INE187A01017,JBFIND,2014-08-01,2023-10-03,JBFIND,stopped trading (reason not stated in index notices),2023-10-03,,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf ; NSE bhavcopy last trade date
+,JBMAUTOCOM,,,JBMA,symbol change,2006-01-04,JBMA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE927D01010,JBMA,2014-08-01,2014-10-08,JBMA,ISIN change (same ticker continues),2014-10-08,JBMA,NSE bhavcopy ISIN continuity
+INE927D01028,JBMA,2014-10-09,2022-02-21,JBMA,ISIN change (same ticker continues),2022-02-21,JBMA,NSE bhavcopy ISIN continuity
+INE927D01044,JBMA,2022-02-22,2025-01-30,JBMA,ISIN change (same ticker continues),2025-01-30,JBMA,NSE bhavcopy ISIN continuity
+INE927D01051,JBMA,2025-01-31,2026-11-27,JBMA,listed (trading),,,NSE bhavcopy
+INE802G01018,JETAIRWAYS,2014-08-01,2024-11-07,JETAIRWAYS,stopped trading (reason not stated in index notices),2024-11-07,,https://www.niftyindices.com/Press_Release/ind_prs17092019_1.pdf ; NSE bhavcopy last trade date
+INE197D01010,JINDALPOLY,2014-08-01,2026-11-27,JINDALPOLY,listed (trading),,,NSE bhavcopy
+,SAWPIPES,,,JINDALSAW,symbol change,2005-02-18,JINDALSAW,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE324A01024,JINDALSAW,2014-08-01,2024-10-08,JINDALSAW,ISIN change (same ticker continues),2024-10-08,JINDALSAW,NSE bhavcopy ISIN continuity
+INE324A01032,JINDALSAW,2024-10-09,2026-11-27,JINDALSAW,listed (trading),,,NSE bhavcopy
+INE749A01030,JINDALSTEL,2014-08-01,2026-11-27,JINDALSTEL,listed (trading),,,NSE bhavcopy
+INE247D01013,JINDWORLD,2014-08-01,2017-12-26,JINDWORLD,ISIN change (same ticker continues),2017-12-26,JINDWORLD,NSE bhavcopy ISIN continuity
+INE247D01021,JINDWORLD,2017-12-27,2018-10-31,JINDWORLD,ISIN change (same ticker continues),2018-10-31,JINDWORLD,NSE bhavcopy ISIN continuity
+INE247D01039,JINDWORLD,2018-11-01,2026-11-27,JINDWORLD,listed (trading),,,NSE bhavcopy
+,DUMMYREL,,,JIOFIN,demerger dummy (zero-price placeholder),2023-08-21,JIOFIN,manual/dummies.csv
+INE758E01017,JIOFIN,2023-08-21,2026-11-27,JIOFIN,listed (trading),,,NSE bhavcopy
+INE175A01038,JISLJALEQS,2014-08-01,2026-11-27,JISLJALEQS,listed (trading),,,NSE bhavcopy
+INE823G01014,JKCEMENT,2014-08-01,2026-11-27,JKCEMENT,listed (trading),,,NSE bhavcopy
+INE576I01014,JKIL,2014-08-01,2015-12-10,JKIL,ISIN change (same ticker continues),2015-12-10,JKIL,NSE bhavcopy ISIN continuity
+INE576I01022,JKIL,2015-12-11,2026-11-27,JKIL,listed (trading),,,NSE bhavcopy
+INE786A01032,JKLAKSHMI,2014-08-01,2026-11-27,JKLAKSHMI,listed (trading),,,NSE bhavcopy
+INE789E01012,JKPAPER,2014-08-01,2026-11-27,JKPAPER,listed (trading),,,NSE bhavcopy
+INE573A01034,JKTYRE,2014-08-01,2014-12-18,JKTYRE,ISIN change (same ticker continues),2014-12-18,JKTYRE,NSE bhavcopy ISIN continuity
+INE573A01042,JKTYRE,2014-12-19,2026-11-27,JKTYRE,listed (trading),,,NSE bhavcopy
+INE682M01012,JLHL,2023-09-18,2026-07-23,JLHL,ISIN change (same ticker continues),2026-07-23,JLHL,NSE bhavcopy ISIN continuity
+INE682M01020,JLHL,2026-07-24,2026-11-27,JLHL,listed (trading),,,NSE bhavcopy
+INE780C01023,JMFINANCIL,2014-08-01,2026-11-27,JMFINANCIL,listed (trading),,,NSE bhavcopy
+INE988E01010,JMTAUTOLTD,2014-08-01,2015-06-25,JMTAUTOLTD,ISIN change (same ticker continues),2015-06-25,JMTAUTOLTD,NSE bhavcopy ISIN continuity
+INE988E01028,JMTAUTOLTD,2015-06-26,2016-09-21,JMTAUTOLTD,ISIN change (same ticker continues),2016-09-21,JMTAUTOLTD,NSE bhavcopy ISIN continuity
+INE988E01036,JMTAUTOLTD,2016-09-22,2022-06-27,JMTAUTOLTD,stopped trading (reason not stated in index notices),2022-06-27,,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf ; NSE bhavcopy last trade date
+INE455F01025,JPASSOCIAT,2014-08-01,2026-03-17,JPASSOCIAT,merged / amalgamated (per index exclusion notice; see source for the acquirer),2026-03-17,,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf ; NSE bhavcopy last trade date
+INE099J01015,JPINFRATEC,2014-08-01,2023-03-06,JPINFRATEC,stopped trading (reason not stated in index notices),2023-03-06,,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf ; NSE bhavcopy last trade date
+,JPHYDRO,,,JPPOWER,symbol change,2010-01-08,JPPOWER,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE351F01018,JPPOWER,2014-08-01,2026-11-27,JPPOWER,listed (trading),,,NSE bhavcopy
+,JSTAINLESS,,,JSL,symbol change,2008-10-23,JSL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE220G01021,JSL,2014-08-01,2026-11-27,JSL,listed (trading),,,NSE bhavcopy
+INE455T01018,JSLHISAR,2016-01-28,2023-03-08,JSLHISAR,merged / amalgamated (per index exclusion notice; see source for the acquirer),2023-03-08,,https://www.niftyindices.com/Press_Release/ind_prs24052022.pdf ; NSE bhavcopy last trade date
+INE0J5801029,JSLL,2025-08-11,2026-11-27,JSLL,listed (trading),,,NSE bhavcopy
+INE718I01012,JSWCEMENT,2025-08-14,2026-11-27,JSWCEMENT,listed (trading),,,NSE bhavcopy
+,ICI,,,JSWDULUX,symbol change,2010-05-27,AKZOINDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE133A01011,AKZOINDIA,2014-08-01,2026-04-13,JSWDULUX,symbol change,2026-04-15,JSWDULUX,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE133A01011,JSWDULUX,2026-04-15,2026-10-21,JSWDULUX,ISIN change (same ticker continues),2026-10-21,JSWDULUX,NSE bhavcopy ISIN continuity
+INE133A01029,JSWDULUX,2026-10-22,2026-11-27,JSWDULUX,listed (trading),,,NSE bhavcopy
+INE121E01018,JSWENERGY,2014-08-01,2026-11-27,JSWENERGY,listed (trading),,,NSE bhavcopy
+,JINDALSWHL,,,JSWHL,symbol change,2013-07-30,JSWHL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE824G01012,JSWHL,2014-08-01,2026-11-27,JSWHL,listed (trading),,,NSE bhavcopy
+INE880J01026,JSWINFRA,2023-10-03,2026-11-27,JSWINFRA,listed (trading),,,NSE bhavcopy
+,JSWSTL,,,JSWSTEEL,symbol change,2005-09-16,JSWSTEEL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE019A01020,JSWSTEEL,2014-08-01,2017-01-04,JSWSTEEL,ISIN change (same ticker continues),2017-01-04,JSWSTEEL,NSE bhavcopy ISIN continuity
+INE019A01038,JSWSTEEL,2017-01-05,2026-11-27,JSWSTEEL,listed (trading),,,NSE bhavcopy
+INE643A01035,SONASTEER,2014-08-01,2018-04-20,JTEKTINDIA,symbol change,2018-04-23,JTEKTINDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE643A01035,JTEKTINDIA,2018-04-23,2026-11-27,JTEKTINDIA,listed (trading),,,NSE bhavcopy
+INE797F01012,JUBLFOOD,2014-08-01,2022-04-19,JUBLFOOD,ISIN change (same ticker continues),2022-04-19,JUBLFOOD,NSE bhavcopy ISIN continuity
+INE797F01020,JUBLFOOD,2022-04-20,2026-11-27,JUBLFOOD,listed (trading),,,NSE bhavcopy
+INE0BY001018,JUBLINGREA,2021-03-19,2026-11-27,JUBLINGREA,listed (trading),,,NSE bhavcopy
+,VAMORGANIC,,,JUBLPHARMA,symbol change,2003-09-30,JUBILANT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE700A01033,JUBILANT,2014-08-01,2021-02-11,JUBLPHARMA,symbol change,2021-02-12,JUBLPHARMA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE700A01033,JUBLPHARMA,2021-02-12,2026-11-27,JUBLPHARMA,listed (trading),,,NSE bhavcopy
+INE599M01018,JUSTDIAL,2014-08-01,2026-11-27,JUSTDIAL,listed (trading),,,NSE bhavcopy
+INE209L01016,CEBBCO,2014-08-01,2022-06-17,JWL,symbol change,2022-06-20,JWL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE209L01016,JWL,2022-06-20,2026-11-27,JWL,listed (trading),,,NSE bhavcopy
+INE668F01031,JYOTHYLAB,2014-08-01,2026-11-27,JYOTHYLAB,listed (trading),,,NSE bhavcopy
+INE980O01024,JYOTICNC,2024-01-16,2026-11-27,JYOTICNC,listed (trading),,,NSE bhavcopy
+INE197A01024,JYOTISTRUC,2014-08-01,2026-11-27,JYOTISTRUC,listed (trading),,,NSE bhavcopy
+INE217B01028,KAJARIACER,2014-08-01,2016-10-04,KAJARIACER,ISIN change (same ticker continues),2016-10-04,KAJARIACER,NSE bhavcopy ISIN continuity
+INE217B01036,KAJARIACER,2016-10-05,2026-11-27,KAJARIACER,listed (trading),,,NSE bhavcopy
+INE303R01014,KALYANKJIL,2021-03-26,2026-11-27,KALYANKJIL,listed (trading),,,NSE bhavcopy
+,GOODLASNER,,,KANSAINER,symbol change,2006-07-26,KANSAINER,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE531A01016,KANSAINER,2014-08-01,2015-03-26,KANSAINER,ISIN change (same ticker continues),2015-03-26,KANSAINER,NSE bhavcopy ISIN continuity
+INE531A01024,KANSAINER,2015-03-27,2026-11-27,KANSAINER,listed (trading),,,NSE bhavcopy
+INE036D01010,KARURVYSYA,2014-08-01,2016-11-17,KARURVYSYA,ISIN change (same ticker continues),2016-11-17,KARURVYSYA,NSE bhavcopy ISIN continuity
+INE036D01028,KARURVYSYA,2016-11-18,2026-11-27,KARURVYSYA,listed (trading),,,NSE bhavcopy
+INE918Z01012,KAYNES,2022-11-22,2026-11-27,KAYNES,listed (trading),,,NSE bhavcopy
+INE805C01028,KCP,2014-08-01,2026-11-27,KCP,listed (trading),,,NSE bhavcopy
+INE389H01022,KEC,2014-08-01,2026-11-27,KEC,listed (trading),,,NSE bhavcopy
+INE878B01027,KEI,2014-08-01,2026-11-27,KEI,listed (trading),,,NSE bhavcopy
+,WIDIA,,,KENNAMET,symbol change,2019-08-19,KENNAMET,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE717A01029,KENNAMET,2019-08-19,2026-11-27,KENNAMET,listed (trading),,,NSE bhavcopy
+INE087A01019,KESORAMIND,2014-08-01,2026-11-27,KESORAMIND,listed (trading),,,NSE bhavcopy
+INE138Y01010,KFINTECH,2022-12-29,2026-11-27,KFINTECH,listed (trading),,,NSE bhavcopy
+INE967H01017,KIMS,2021-06-28,2024-09-12,KIMS,ISIN change (same ticker continues),2024-09-12,KIMS,NSE bhavcopy ISIN continuity
+INE967H01025,KIMS,2024-09-13,2026-11-27,KIMS,listed (trading),,,NSE bhavcopy
+INE880L01014,KIOCL,2016-11-29,2026-11-27,KIOCL,listed (trading),,,NSE bhavcopy
+INE884B01025,KIRLFER,2019-11-13,2026-11-27,KIRLFER,listed (trading),,,NSE bhavcopy
+INE732A01036,KIRLOSBROS,2014-08-01,2026-11-27,KIRLOSBROS,listed (trading),,,NSE bhavcopy
+INE146L01010,KIRLOSENG,2014-08-01,2026-11-27,KIRLOSENG,listed (trading),,,NSE bhavcopy
+INE602G01020,KITEX,2014-08-01,2026-11-27,KITEX,listed (trading),,,NSE bhavcopy
+INE401H01017,KKCL,2014-08-01,2026-11-27,KKCL,listed (trading),,,NSE bhavcopy
+INE0CJD01011,KMEW,2024-11-14,2025-12-19,KMEW,ISIN change (same ticker continues),2025-12-19,KMEW,NSE bhavcopy ISIN continuity
+INE0CJD01029,KMEW,2025-12-22,2026-11-05,KMEW,ISIN change (same ticker continues),2026-11-05,KMEW,NSE bhavcopy ISIN continuity
+INE0CJD01037,KMEW,2026-11-06,2026-11-27,KMEW,listed (trading),,,NSE bhavcopy
+INE634I01011,KNRCON,2014-08-01,2016-12-13,KNRCON,ISIN change (same ticker continues),2016-12-13,KNRCON,NSE bhavcopy ISIN continuity
+INE634I01029,KNRCON,2016-12-14,2026-11-27,KNRCON,listed (trading),,,NSE bhavcopy
+INE094I01018,KOLTEPATIL,2014-08-01,2026-11-27,KOLTEPATIL,listed (trading),,,NSE bhavcopy
+,KOTAKMAH,,,KOTAKBANK,symbol change,2003-04-21,KOTAKBANK,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE237A01028,KOTAKBANK,2014-08-01,2026-01-13,KOTAKBANK,ISIN change (same ticker continues),2026-01-13,KOTAKBANK,NSE bhavcopy ISIN continuity
+INE237A01036,KOTAKBANK,2026-01-14,2026-11-27,KOTAKBANK,listed (trading),,,NSE bhavcopy
+INE542W01017,KPIGLOBAL,2021-07-27,2022-04-26,KPIGREEN,symbol change,2022-04-27,KPIGREEN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE542W01017,KPIGREEN,2022-04-27,2024-07-16,KPIGREEN,ISIN change (same ticker continues),2024-07-16,KPIGREEN,NSE bhavcopy ISIN continuity
+INE542W01025,KPIGREEN,2024-07-18,2026-11-27,KPIGREEN,listed (trading),,,NSE bhavcopy
+INE220B01022,KALPATPOWR,2014-08-01,2023-06-05,KPIL,symbol change,2023-06-06,KPIL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE220B01022,KPIL,2023-06-06,2026-11-27,KPIL,listed (trading),,,NSE bhavcopy
+INE04I401011,KPITTECH,2019-04-22,2026-11-27,KPITTECH,listed (trading),,,NSE bhavcopy
+INE930H01015,KPRMILL,2014-08-01,2016-11-29,KPRMILL,ISIN change (same ticker continues),2016-11-29,KPRMILL,NSE bhavcopy ISIN continuity
+INE930H01023,KPRMILL,2016-11-30,2021-09-24,KPRMILL,ISIN change (same ticker continues),2021-09-24,KPRMILL,NSE bhavcopy ISIN continuity
+INE930H01031,KPRMILL,2021-09-27,2026-11-27,KPRMILL,listed (trading),,,NSE bhavcopy
+INE001B01026,KRBL,2014-08-01,2026-11-27,KRBL,listed (trading),,,NSE bhavcopy
+INE1JAR25012,KRT,,,KRT,listed (no bhavcopy history),,,official constituent list
+INE999A01015,KSBPUMPS,2014-08-01,2018-10-22,KSB,symbol change,2018-10-23,KSB,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE999A01015,KSB,2018-10-23,2024-07-24,KSB,ISIN change (same ticker continues),2024-07-24,KSB,NSE bhavcopy ISIN continuity
+INE999A01023,KSB,2024-07-25,2026-11-27,KSB,listed (trading),,,NSE bhavcopy
+INE455I01029,KSCL,2014-08-01,2026-11-27,KSCL,listed (trading),,,NSE bhavcopy
+INE143H01015,KSK,2014-08-01,2021-01-15,KSK,stopped trading (reason not stated in index notices),2021-01-15,,https://www.niftyindices.com/Press_Release/ind_prs12082016.pdf ; NSE bhavcopy last trade date
+INE614B01018,KTKBANK,2014-08-01,2026-11-27,KTKBANK,listed (trading),,,NSE bhavcopy
+INE775B01025,KWALITY,2014-08-01,2021-02-23,KWALITY,stopped trading (reason not stated in index notices),2021-02-23,,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf ; NSE bhavcopy last trade date
+,DUMMYHDLVR,,,KWIL,demerger dummy (zero-price placeholder),2026-02-16,KWIL,manual/dummies.csv
+INE2KCE01013,KWIL,2026-02-16,2026-11-27,KWIL,listed (trading),,,NSE bhavcopy
+INE694C01018,LAKSHVILAS,2014-08-01,2020-11-25,LAKSHVILAS,stopped trading (reason not stated in index notices),2020-11-25,,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf ; NSE bhavcopy last trade date
+INE600L01024,LALPATHLAB,2015-12-23,2026-11-27,LALPATHLAB,listed (trading),,,NSE bhavcopy
+INE059D01012,LAOPALA,2014-08-01,2014-09-24,LAOPALA,ISIN change (same ticker continues),2014-09-24,LAOPALA,NSE bhavcopy ISIN continuity
+INE059D01020,LAOPALA,2014-09-25,2026-11-27,LAOPALA,listed (trading),,,NSE bhavcopy
+INE0I7C01011,LATENTVIEW,2021-11-23,2026-11-27,LATENTVIEW,listed (trading),,,NSE bhavcopy
+INE947Q01010,LAURUSLABS,2016-12-19,2020-09-29,LAURUSLABS,ISIN change (same ticker continues),2020-09-29,LAURUSLABS,NSE bhavcopy ISIN continuity
+INE947Q01028,LAURUSLABS,2020-09-30,2026-11-27,LAURUSLABS,listed (trading),,,NSE bhavcopy
+INE970X01018,LEMONTREE,2018-04-09,2026-11-27,LEMONTREE,listed (trading),,,NSE bhavcopy
+INE956O01016,LENSKART,2025-11-10,2026-11-27,LENSKART,listed (trading),,,NSE bhavcopy
+INE337A01034,LGBBROSLTD,2014-08-01,2026-11-27,LGBBROSLTD,listed (trading),,,NSE bhavcopy
+INE324D01010,LGEINDIA,2025-10-14,2026-11-27,LGEINDIA,listed (trading),,,NSE bhavcopy
+INE115A01026,LICHSGFIN,2014-08-01,2026-11-27,LICHSGFIN,listed (trading),,,NSE bhavcopy
+INE0J1Y01017,LICI,2022-05-17,2026-11-27,LICI,listed (trading),,,NSE bhavcopy
+,IOL,,,LINDEINDIA,symbol change,2005-03-10,BOC,NSE symbolchange.csv / bhavcopy ISIN continuity
+,BOC,,,LINDEINDIA,symbol change,2013-04-10,LINDEINDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE473A01011,LINDEINDIA,2014-08-01,2026-11-27,LINDEINDIA,listed (trading),,,NSE bhavcopy
+INE785C01048,LITL,2014-08-01,2018-09-12,LITL,"delisted (Delisting - Liquidation, NSE date 17-Oct-19)",2018-09-12,,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf ; NSE bhavcopy last trade date
+INE281B01032,LLOYDSME,2023-07-17,2026-11-27,LLOYDSME,listed (trading),,,NSE bhavcopy
+INE269B01029,LAXMIMACH,2014-08-01,2024-10-09,LMW,symbol change,2024-10-10,LMW,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE269B01029,LMW,2024-10-10,2026-11-27,LMW,listed (trading),,,NSE bhavcopy
+INE670K01029,LODHA,2021-04-19,2026-11-27,LODHA,listed (trading),,,NSE bhavcopy
+INE597L01014,LOVABLE,2014-08-01,2026-11-27,LOVABLE,listed (trading),,,NSE bhavcopy
+INE018A01030,LT,2014-08-01,2026-11-27,LT,listed (trading),,,NSE bhavcopy
+INE498L01015,L&TFH,2014-08-01,2024-04-22,LTF,symbol change,2024-04-23,LTF,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE498L01015,LTF,2024-04-23,2026-11-27,LTF,listed (trading),,,NSE bhavcopy
+INE818H01012,DAAWAT,2014-08-01,2017-02-07,LTFOODS,ISIN change (same ticker continues),2017-02-07,DAAWAT,NSE bhavcopy ISIN continuity
+INE818H01020,DAAWAT,2017-02-08,2023-11-03,LTFOODS,symbol change,2023-11-06,LTFOODS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE818H01020,LTFOODS,2023-11-06,2026-11-27,LTFOODS,listed (trading),,,NSE bhavcopy
+INE214T01019,LTI,2016-07-21,2022-12-02,LTM,symbol change,2022-12-05,LTIM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE214T01019,LTIM,2022-12-05,2026-02-26,LTM,symbol change,2026-02-27,LTM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE214T01019,LTM,2026-02-27,2026-11-27,LTM,listed (trading),,,NSE bhavcopy
+INE010V01017,LTTS,2016-09-23,2026-11-27,LTTS,listed (trading),,,NSE bhavcopy
+INE326A01037,LUPIN,2014-08-01,2026-11-27,LUPIN,listed (trading),,,NSE bhavcopy
+INE150G01012,LUXIND,2015-12-01,2016-06-06,LUXIND,ISIN change (same ticker continues),2016-06-06,LUXIND,NSE bhavcopy ISIN continuity
+INE150G01020,LUXIND,2016-06-07,2026-11-27,LUXIND,listed (trading),,,NSE bhavcopy
+INE576O01020,LXCHEM,2021-03-25,2026-11-27,LXCHEM,listed (trading),,,NSE bhavcopy
+INE101A01026,M&M,2014-08-01,2026-11-27,M&M,listed (trading),,,NSE bhavcopy
+INE774D01024,M&MFIN,2014-08-01,2026-11-27,M&MFIN,listed (trading),,,NSE bhavcopy
+INE457A01014,MAHABANK,2014-08-01,2026-11-27,MAHABANK,listed (trading),,,NSE bhavcopy
+,GESCOCORP,,,MAHLIFE,symbol change,2007-11-23,MAHLIFE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE813A01018,MAHLIFE,2014-08-01,2026-11-27,MAHLIFE,listed (trading),,,NSE bhavcopy
+INE766P01016,MAHLOG,2017-11-10,2026-11-27,MAHLOG,listed (trading),,,NSE bhavcopy
+INE288A01013,MAHSCOOTER,2014-08-01,2026-11-27,MAHSCOOTER,listed (trading),,,NSE bhavcopy
+INE271B01025,MAHSEAMLES,2014-08-01,2026-11-27,MAHSEAMLES,listed (trading),,,NSE bhavcopy
+INE522D01027,MANAPPURAM,2014-08-01,2026-11-27,MANAPPURAM,listed (trading),,,NSE bhavcopy
+INE087J01010,MANDHANA,2014-08-01,2019-02-13,MANDHANA,demerger-related exclusion (stock continued to trade until last trade date),2019-02-13,,https://www.niftyindices.com/Press_Release/ind_prs07122015.pdf ; NSE bhavcopy last trade date
+INE558B01017,MANGCHEFER,2014-08-01,2025-10-30,MANGCHEFER,stopped trading (reason not stated in index notices),2025-10-30,,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf ; NSE bhavcopy last trade date
+INE634S01028,MANKIND,2023-05-09,2026-11-27,MANKIND,listed (trading),,,NSE bhavcopy
+INE122R01018,MANPASAND,2015-07-09,2020-06-29,MANPASAND,stopped trading (reason not stated in index notices),2020-06-29,,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf ; NSE bhavcopy last trade date
+INE825V01034,MANYAVAR,2022-02-16,2026-11-27,MANYAVAR,listed (trading),,,NSE bhavcopy
+INE0BV301023,MAPMYINDIA,2021-12-21,2026-11-27,MAPMYINDIA,listed (trading),,,NSE bhavcopy
+,MARICOIND,,,MARICO,symbol change,2005-06-14,MARICO,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE196A01026,MARICO,2014-08-01,2026-11-27,MARICO,listed (trading),,,NSE bhavcopy
+,TASCPHARMA,,,MARKSANS,symbol change,2005-11-14,MARKSANS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE750C01026,MARKSANS,2014-08-01,2026-11-27,MARKSANS,listed (trading),,,NSE bhavcopy
+INE585B01010,MARUTI,2014-08-01,2026-11-27,MARUTI,listed (trading),,,NSE bhavcopy
+INE348L01012,MASFIN,2017-10-18,2026-11-27,MASFIN,listed (trading),,,NSE bhavcopy
+INE759A01021,MASTEK,2014-08-01,2026-11-27,MASTEK,listed (trading),,,NSE bhavcopy
+INE027H01010,MAXHEALTH,2020-08-21,2026-11-27,MAXHEALTH,listed (trading),,,NSE bhavcopy
+INE153U01017,MAXINDIA,2016-07-14,2020-06-11,MAXINDIA,merged / amalgamated (per index exclusion notice; see source for the acquirer),2020-06-11,,https://www.niftyindices.com/Press_Release/ind_prs16122019.pdf ; NSE bhavcopy last trade date
+INE040D01038,MAYURUNIQ,2014-08-01,2026-11-27,MAYURUNIQ,listed (trading),,,NSE bhavcopy
+INE249Z01012,MAZDOCK,2020-10-12,2024-12-26,MAZDOCK,ISIN change (same ticker continues),2024-12-26,MAZDOCK,NSE bhavcopy ISIN continuity
+INE249Z01020,MAZDOCK,2024-12-27,2026-11-27,MAZDOCK,listed (trading),,,NSE bhavcopy
+INE912H01013,MBLINFRA,2014-08-01,2026-11-27,MBLINFRA,listed (trading),,,NSE bhavcopy
+INE942G01012,MCLEODRUSS,2014-08-01,2026-11-27,MCLEODRUSS,listed (trading),,,NSE bhavcopy
+INE745G01035,MCX,2014-08-01,2026-01-01,MCX,ISIN change (same ticker continues),2026-01-01,MCX,NSE bhavcopy ISIN continuity
+INE745G01043,MCX,2026-01-02,2026-11-27,MCX,listed (trading),,,NSE bhavcopy
+INE474Q01031,MEDANTA,2022-11-16,2026-11-27,MEDANTA,listed (trading),,,NSE bhavcopy
+INE804L01022,MEDPLUS,2021-12-23,2026-11-27,MEDPLUS,listed (trading),,,NSE bhavcopy
+INE0VDM01015,MEESHO,2025-12-10,2026-11-27,MEESHO,listed (trading),,,NSE bhavcopy
+,MLL,,,MERCATOR,symbol change,2011-12-08,MERCATOR,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE934B01028,MERCATOR,2014-08-01,2023-03-10,MERCATOR,stopped trading (reason not stated in index notices),2023-03-10,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf ; NSE bhavcopy last trade date
+INE425A01011,AHMEDFORGE,2014-08-01,2015-05-29,METALFORGE,symbol change,2015-06-01,METALFORGE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE425A01011,METALFORGE,2015-06-01,2024-05-17,METALFORGE,stopped trading (reason not stated in index notices),2024-05-17,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf ; NSE bhavcopy last trade date
+INE317I01021,METROBRAND,2021-12-22,2026-11-27,METROBRAND,listed (trading),,,NSE bhavcopy
+INE112L01020,METROPOLIS,2019-04-15,2026-11-27,METROPOLIS,listed (trading),,,NSE bhavcopy
+INE180A01020,MAX,2014-08-01,2016-02-25,MFSL,symbol change,2016-02-26,MFSL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE180A01020,MFSL,2016-02-26,2026-11-27,MFSL,listed (trading),,,NSE bhavcopy
+INE002S01010,MGL,2016-07-01,2026-11-27,MGL,listed (trading),,,NSE bhavcopy
+INE998I01010,MHRIL,2014-08-01,2026-11-27,MHRIL,listed (trading),,,NSE bhavcopy
+INE099Z01011,MIDHANI,2018-04-04,2026-11-27,MIDHANI,listed (trading),,,NSE bhavcopy
+INE842C01013,MINDACORP,2014-08-01,2015-01-05,MINDACORP,ISIN change (same ticker continues),2015-01-05,MINDACORP,NSE bhavcopy ISIN continuity
+INE842C01021,MINDACORP,2015-01-06,2026-11-27,MINDACORP,listed (trading),,,NSE bhavcopy
+INE0CCU25019,MINDSPACE,,,MINDSPACE,listed (no bhavcopy history),,,official constituent list
+INE018I01017,MINDTREE,2014-08-01,2022-11-22,MINDTREE,merged into LTM,2022-11-14,LTM,manual/mergers.csv (Mindtree amalgamated into Larsen & Toubro Infotech (LTIMindtree; ticker now LTM))
+INE123F01029,MMTC,2014-08-01,2026-11-27,MMTC,listed (trading),,,NSE bhavcopy
+INE490G01020,MOIL,2014-08-01,2026-11-27,MOIL,listed (trading),,,NSE bhavcopy
+INE743C01013,MONNETISPA,2014-08-01,2018-08-28,MONNETISPA,stopped trading (reason not stated in index notices),2018-08-28,,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf ; NSE bhavcopy last trade date
+INE274B01011,MONSANTO,2014-08-01,2019-09-26,MONSANTO,merged / amalgamated (per index exclusion notice; see source for the acquirer),2019-09-26,,https://www.niftyindices.com/Press_Release/ind_prs13062019.pdf ; NSE bhavcopy last trade date
+INE775A01035,MOTHERSUMI,2014-08-01,2022-06-08,MOTHERSON,symbol change,2022-06-09,MOTHERSON,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE775A01035,MOTHERSON,2022-06-09,2026-11-27,MOTHERSON,listed (trading),,,NSE bhavcopy
+INE338I01027,MOTILALOFS,2014-08-01,2026-11-27,MOTILALOFS,listed (trading),,,NSE bhavcopy
+,BFLSOFTWAR,,,MPHASIS,symbol change,2004-06-15,MPHASISBFL,NSE symbolchange.csv / bhavcopy ISIN continuity
+,MPHASISBFL,,,MPHASIS,symbol change,2006-12-26,MPHASIS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE356A01018,MPHASIS,2014-08-01,2026-11-27,MPHASIS,listed (trading),,,NSE bhavcopy
+,MACMILLAN,,,MPSLTD,symbol change,2009-09-11,MPSLTD,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE943D01017,MPSLTD,2014-08-01,2026-11-27,MPSLTD,listed (trading),,,NSE bhavcopy
+INE883A01011,MRF,2014-08-01,2026-11-27,MRF,listed (trading),,,NSE bhavcopy
+INE103A01014,MRPL,2014-08-01,2026-11-27,MRPL,listed (trading),,,NSE bhavcopy
+INE255X01014,MSTCLTD,2019-03-29,2026-11-27,MSTCLTD,listed (trading),,,NSE bhavcopy
+INE0FS801015,MSUMI,2022-03-28,2026-11-27,MSUMI,listed (trading),,,NSE bhavcopy
+INE864I01014,MTARTECH,2021-03-15,2026-11-27,MTARTECH,listed (trading),,,NSE bhavcopy
+INE472M01018,MTEDUCARE,2014-08-01,2026-11-27,MTEDUCARE,listed (trading),,,NSE bhavcopy
+INE153A01019,MTNL,2014-08-01,2026-11-27,MTNL,listed (trading),,,NSE bhavcopy
+INE577A01027,MUNJALSHOW,2014-08-01,2026-11-27,MUNJALSHOW,listed (trading),,,NSE bhavcopy
+INE414G01012,MUTHOOTFIN,2014-08-01,2026-11-27,MUTHOOTFIN,listed (trading),,,NSE bhavcopy
+INE651A01020,MYSOREBANK,2014-08-01,2017-03-15,MYSOREBANK,merged into SBIN,2017-04-01,SBIN,manual/mergers.csv (SBI associate bank merged into State Bank of India)
+INE298J01013,RNAM,2017-11-06,2020-01-22,NAM-INDIA,symbol change,2020-01-23,NAM-INDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE298J01013,NAM-INDIA,2020-01-23,2026-11-27,NAM-INDIA,listed (trading),,,NSE bhavcopy
+INE987B01018,NATCOPHARM,2014-08-01,2015-11-26,NATCOPHARM,ISIN change (same ticker continues),2015-11-26,NATCOPHARM,NSE bhavcopy ISIN continuity
+INE987B01026,NATCOPHARM,2015-11-27,2026-11-27,NATCOPHARM,listed (trading),,,NSE bhavcopy
+INE139A01034,NATIONALUM,2014-08-01,2026-11-27,NATIONALUM,listed (trading),,,NSE bhavcopy
+INE663F01024,NAUKRI,2014-08-01,2025-05-06,NAUKRI,ISIN change (same ticker continues),2025-05-06,NAUKRI,NSE bhavcopy ISIN continuity
+INE663F01032,NAUKRI,2025-05-07,2026-11-27,NAUKRI,listed (trading),,,NSE bhavcopy
+,NAVBARFERO,,,NAVA,symbol change,2006-07-31,NBVENTURES,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE725A01022,NBVENTURES,2014-08-01,2022-07-28,NAVA,symbol change,2022-07-29,NAVA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE725A01022,NAVA,2022-07-29,2025-01-17,NAVA,ISIN change (same ticker continues),2025-01-17,NAVA,NSE bhavcopy ISIN continuity
+INE725A01030,NAVA,2025-01-20,2026-11-27,NAVA,listed (trading),,,NSE bhavcopy
+INE048G01018,NAVINFLUOR,2014-08-01,2017-07-19,NAVINFLUOR,ISIN change (same ticker continues),2017-07-19,NAVINFLUOR,NSE bhavcopy ISIN continuity
+INE048G01026,NAVINFLUOR,2017-07-20,2026-11-27,NAVINFLUOR,listed (trading),,,NSE bhavcopy
+INE278M01019,NAVKARCORP,2015-09-09,2026-11-27,NAVKARCORP,listed (trading),,,NSE bhavcopy
+,NAVNETPUBL,,,NAVNETEDUL,symbol change,2013-09-19,NAVNETEDUL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE060A01024,NAVNETEDUL,2014-08-01,2026-11-27,NAVNETEDUL,listed (trading),,,NSE bhavcopy
+INE418L01021,NAZARA,2021-03-30,2025-09-25,NAZARA,ISIN change (same ticker continues),2025-09-25,NAZARA,NSE bhavcopy ISIN continuity
+INE418L01047,NAZARA,2025-09-26,2026-11-27,NAZARA,listed (trading),,,NSE bhavcopy
+INE095N01015,NBCC,2014-08-01,2016-06-02,NBCC,ISIN change (same ticker continues),2016-06-02,NBCC,NSE bhavcopy ISIN continuity
+INE095N01023,NBCC,2016-06-03,2018-04-25,NBCC,ISIN change (same ticker continues),2018-04-25,NBCC,NSE bhavcopy ISIN continuity
+INE095N01031,NBCC,2018-04-26,2026-11-27,NBCC,listed (trading),,,NSE bhavcopy
+,NAGARCONST,,,NCC,symbol change,2011-03-15,NCC,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE868B01028,NCC,2014-08-01,2026-11-27,NCC,listed (trading),,,NSE bhavcopy
+INE155G01029,NDTV,2014-08-01,2026-11-27,NDTV,listed (trading),,,NSE bhavcopy
+INE317F01027,NESCO,2014-08-01,2017-09-15,NESCO,ISIN change (same ticker continues),2017-09-15,NESCO,NSE bhavcopy ISIN continuity
+INE317F01035,NESCO,2017-09-18,2026-11-27,NESCO,listed (trading),,,NSE bhavcopy
+INE239A01016,NESTLEIND,2014-08-01,2024-01-04,NESTLEIND,ISIN change (same ticker continues),2024-01-04,NESTLEIND,NSE bhavcopy ISIN continuity
+INE239A01024,NESTLEIND,2024-01-05,2026-11-27,NESTLEIND,listed (trading),,,NSE bhavcopy
+INE0NT901020,NETWEB,2023-07-27,2026-11-27,NETWEB,listed (trading),,,NSE bhavcopy
+INE870H01013,NETWORK18,2014-08-01,2026-11-27,NETWORK18,listed (trading),,,NSE bhavcopy
+INE794A01010,NEULANDLAB,2014-08-01,2026-11-27,NEULANDLAB,listed (trading),,,NSE bhavcopy
+INE619B01017,NEWGEN,2018-01-29,2026-11-27,NEWGEN,listed (trading),,,NSE bhavcopy
+INE870D01012,NFL,2014-08-01,2026-11-27,NFL,listed (trading),,,NSE bhavcopy
+INE410P01011,NH,2016-01-06,2026-11-27,NH,listed (trading),,,NSE bhavcopy
+INE848E01016,NHPC,2014-08-01,2026-11-27,NHPC,listed (trading),,,NSE bhavcopy
+INE470Y01017,NIACL,2017-11-13,2026-11-27,NIACL,listed (trading),,,NSE bhavcopy
+INE161A01038,NIITLTD,2014-08-01,2026-11-27,NIITLTD,listed (trading),,,NSE bhavcopy
+,NILKAMPLST,,,NILKAMAL,symbol change,2007-01-05,NILKAMAL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE310A01015,NILKAMAL,2014-08-01,2026-11-27,NILKAMAL,listed (trading),,,NSE bhavcopy
+INE489H01020,NITINFIRE,2014-08-01,2022-02-10,NITINFIRE,stopped trading (reason not stated in index notices),2022-02-10,,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf ; NSE bhavcopy last trade date
+INE995S01015,NIVABUPA,2024-11-14,2026-11-27,NIVABUPA,listed (trading),,,NSE bhavcopy
+INE589A01014,NEYVELILIG,2014-08-01,2016-08-03,NLCINDIA,symbol change,2016-08-04,NLCINDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE589A01014,NLCINDIA,2016-08-04,2026-11-27,NLCINDIA,listed (trading),,,NSE bhavcopy
+INE584A01023,NMDC,2014-08-01,2026-11-27,NMDC,listed (trading),,,NSE bhavcopy
+INE163A01018,NOCIL,2014-08-01,2026-11-27,NOCIL,listed (trading),,,NSE bhavcopy
+INE781B01015,NOIDATOLL,2014-08-01,2026-11-27,NOIDATOLL,listed (trading),,,NSE bhavcopy
+INE850M01015,NORTHARC,2024-09-24,2026-11-27,NORTHARC,listed (trading),,,NSE bhavcopy
+INE0NNS01018,NSLNISP,2023-02-20,2026-11-27,NSLNISP,listed (trading),,,NSE bhavcopy
+INE733E01010,NTPC,2014-08-01,2026-11-27,NTPC,listed (trading),,,NSE bhavcopy
+INE0ONG01011,NTPCGREEN,2024-11-27,2026-11-27,NTPCGREEN,listed (trading),,,NSE bhavcopy
+INE531F01015,NUVAMA,2023-09-26,2025-12-24,NUVAMA,ISIN change (same ticker continues),2025-12-24,NUVAMA,NSE bhavcopy ISIN continuity
+INE531F01023,NUVAMA,2025-12-26,2026-11-27,NUVAMA,listed (trading),,,NSE bhavcopy
+INE118D01016,NUVOCO,2021-08-23,2026-11-27,NUVOCO,listed (trading),,,NSE bhavcopy
+INE0NDH25011,NXST,,,NXST,listed (no bhavcopy history),,,official constituent list
+INE388Y01029,NYKAA,2021-11-10,2026-11-27,NYKAA,listed (trading),,,NSE bhavcopy
+,OBEROIREAL,,,OBEROIRLTY,symbol change,2010-12-10,OBEROIRLTY,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE093I01010,OBEROIRLTY,2014-08-01,2026-11-27,OBEROIRLTY,listed (trading),,,NSE bhavcopy
+,ORISSACEM,,,OCL,symbol change,2004-09-15,OCL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE290B01025,OCL,2014-08-01,2018-10-24,OCL,merged / amalgamated (per index exclusion notice; see source for the acquirer),2018-10-24,,https://www.niftyindices.com/Press_Release/ind_prs16012017.pdf ; NSE bhavcopy last trade date
+,I-FLEX,,,OFSS,symbol change,2008-09-18,OFSS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE881D01027,OFSS,2014-08-01,2026-11-27,OFSS,listed (trading),,,NSE bhavcopy
+INE274J01014,OIL,2014-08-01,2026-11-27,OIL,listed (trading),,,NSE bhavcopy
+INE0LXG01040,OLAELEC,2024-08-09,2026-11-27,OLAELEC,listed (trading),,,NSE bhavcopy
+,GOLDTELE,,,OLECTRA,symbol change,2008-02-29,GOLDINFRA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE260D01016,GOLDINFRA,2014-08-01,2018-07-25,OLECTRA,symbol change,2018-07-26,OLECTRA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE260D01016,OLECTRA,2018-07-26,2026-11-27,OLECTRA,listed (trading),,,NSE bhavcopy
+INE800H01010,OMAXE,2014-08-01,2026-11-27,OMAXE,listed (trading),,,NSE bhavcopy
+INE013P01021,ONESOURCE,2025-01-24,2026-11-27,ONESOURCE,listed (trading),,,NSE bhavcopy
+INE213A01029,ONGC,2014-08-01,2026-11-27,ONGC,listed (trading),,,NSE bhavcopy
+INE350C01017,OPTIEMUS,2017-08-08,2026-11-27,OPTIEMUS,listed (trading),,,NSE bhavcopy
+INE808B01016,OPTOCIRCUI,2014-08-01,2022-05-23,OPTOCIRCUI,stopped trading (reason not stated in index notices),2022-05-23,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf ; NSE bhavcopy last trade date
+INE191A01019,ORCHIDCHEM,2014-08-01,2015-12-18,ORCHIDPHAR,symbol change,2015-12-21,ORCHIDPHAR,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE191A01019,ORCHIDPHAR,2015-12-21,2019-07-24,ORCHIDPHAR,stopped trading (reason not stated in index notices),2019-07-24,,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf ; NSE bhavcopy last trade date
+INE141A01014,ORIENTBANK,2014-08-01,2020-03-20,ORIENTBANK,merged into PNB,2020-04-01,PNB,manual/mergers.csv (amalgamated into Punjab National Bank)
+INE876N01018,ORIENTCEM,2014-08-01,2026-11-27,ORIENTCEM,listed (trading),,,NSE bhavcopy
+INE142Z01019,ORIENTELEC,2018-05-14,2026-11-27,ORIENTELEC,listed (trading),,,NSE bhavcopy
+INE725E01024,ORISSAMINE,2014-08-01,2026-11-27,ORISSAMINE,listed (trading),,,NSE bhavcopy
+INE143A01010,BINDALAGRO,2014-08-01,2023-05-18,OSWALGREEN,symbol change,2023-05-19,OSWALGREEN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE143A01010,OSWALGREEN,2023-05-19,2026-11-27,OSWALGREEN,listed (trading),,,NSE bhavcopy
+INE761H01022,PAGEIND,2014-08-01,2026-11-27,PAGEIND,listed (trading),,,NSE bhavcopy
+INE420C01042,SEINV,2014-08-01,2018-01-23,PAISALO,symbol change,2018-01-24,PAISALO,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE420C01042,PAISALO,2018-01-24,2022-06-30,PAISALO,ISIN change (same ticker continues),2022-06-30,PAISALO,NSE bhavcopy ISIN continuity
+INE420C01059,PAISALO,2022-07-01,2026-11-27,PAISALO,listed (trading),,,NSE bhavcopy
+INE088F01024,PARADEEP,2022-05-27,2026-11-27,PARADEEP,listed (trading),,,NSE bhavcopy
+INE883N01014,PARAGMILK,2016-05-19,2026-11-27,PARAGMILK,listed (trading),,,NSE bhavcopy
+INE119201023,PARKHOSPS,2025-12-17,2026-11-27,PARKHOSPS,listed (trading),,,NSE bhavcopy
+INE561H01026,PARSVNATH,2014-08-01,2026-11-27,PARSVNATH,listed (trading),,,NSE bhavcopy
+INE619A01035,RUCHI,2020-01-27,2022-07-12,PATANJALI,symbol change,2022-07-13,PATANJALI,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE619A01035,PATANJALI,2022-07-13,2026-11-27,PATANJALI,listed (trading),,,NSE bhavcopy
+INE244B01030,PATELENG,2014-08-01,2026-11-27,PATELENG,listed (trading),,,NSE bhavcopy
+INE982J01020,PAYTM,2021-11-18,2026-11-27,PAYTM,listed (trading),,,NSE bhavcopy
+INE602A01015,PHILIPCARB,2014-08-01,2018-04-19,PCBL,ISIN change (same ticker continues),2018-04-19,PHILIPCARB,NSE bhavcopy ISIN continuity
+INE602A01023,PHILIPCARB,2018-04-20,2022-01-12,PCBL,symbol change,2022-01-13,PCBL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE602A01023,PCBL,2022-01-13,2022-04-11,PCBL,ISIN change (same ticker continues),2022-04-11,PCBL,NSE bhavcopy ISIN continuity
+INE602A01031,PCBL,2022-04-12,2026-11-27,PCBL,listed (trading),,,NSE bhavcopy
+INE785M01013,PCJEWELLER,2014-08-01,2024-12-13,PCJEWELLER,ISIN change (same ticker continues),2024-12-13,PCJEWELLER,NSE bhavcopy ISIN continuity
+INE785M01021,PCJEWELLER,2024-12-16,2026-11-27,PCJEWELLER,listed (trading),,,NSE bhavcopy
+,NICOLASPIR,,,PEL,symbol change,2008-06-19,PIRHEALTH,NSE symbolchange.csv / bhavcopy ISIN continuity
+,PIRHEALTH,,,PEL,symbol change,2012-09-21,PEL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE140A01024,PEL,2014-08-01,2025-09-22,PEL,merged / amalgamated (per index exclusion notice; see source for the acquirer),2025-09-22,,https://www.niftyindices.com/Press_Release/ind_prs15092025_1.pdf ; NSE bhavcopy last trade date
+INE932A01024,PENIND,2014-08-01,2026-11-27,PENIND,listed (trading),,,NSE bhavcopy
+,MORARJESPG,,,PENINLAND,symbol change,2004-10-15,MORAREALTY,NSE symbolchange.csv / bhavcopy ISIN continuity
+,MORAREALTY,,,PENINLAND,symbol change,2006-06-09,PENINLAND,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE138A01028,PENINLAND,2014-08-01,2026-11-27,PENINLAND,listed (trading),,,NSE bhavcopy
+INE262H01013,PERSISTENT,2014-08-01,2024-03-27,PERSISTENT,ISIN change (same ticker continues),2024-03-27,PERSISTENT,NSE bhavcopy ISIN continuity
+INE262H01021,PERSISTENT,2024-03-28,2026-11-27,PERSISTENT,listed (trading),,,NSE bhavcopy
+INE347G01014,PETRONET,2014-08-01,2026-11-27,PETRONET,listed (trading),,,NSE bhavcopy
+INE134E01011,PFC,2014-08-01,2026-11-27,PFC,listed (trading),,,NSE bhavcopy
+INE182A01018,PFIZER,2014-08-01,2026-11-27,PFIZER,listed (trading),,,NSE bhavcopy
+INE367G01038,PFOCUS,2014-08-01,2026-11-27,PFOCUS,listed (trading),,,NSE bhavcopy
+INE560K01014,PFS,2014-08-01,2026-11-27,PFS,listed (trading),,,NSE bhavcopy
+INE457L01011,PGEL,2014-08-01,2024-07-09,PGEL,ISIN change (same ticker continues),2024-07-09,PGEL,NSE bhavcopy ISIN continuity
+INE457L01029,PGEL,2024-07-10,2026-11-27,PGEL,listed (trading),,,NSE bhavcopy
+,P&G,,,PGHH,symbol change,2004-07-07,PGHH,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE179A01014,PGHH,2014-08-01,2026-11-27,PGHH,listed (trading),,,NSE bhavcopy
+,EMERCK,,,PGHL,symbol change,2007-11-05,MERCK,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE199A01012,MERCK,2014-08-01,2019-06-10,PGHL,symbol change,2019-06-11,PGHL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE199A01012,PGHL,2019-06-11,2026-11-27,PGHL,listed (trading),,,NSE bhavcopy
+INE211B01039,PHOENIXLTD,2014-08-01,2026-11-27,PHOENIXLTD,listed (trading),,,NSE bhavcopy
+INE318A01026,PIDILITIND,2014-08-01,2026-11-27,PIDILITIND,listed (trading),,,NSE bhavcopy
+INE603J01030,PIIND,2014-08-01,2026-11-27,PIIND,listed (trading),,,NSE bhavcopy
+INE15B701018,PINELABS,2025-11-14,2026-11-27,PINELABS,listed (trading),,,NSE bhavcopy
+INE202B01038,PIRAMALFIN,2025-11-07,2026-11-27,PIRAMALFIN,listed (trading),,,NSE bhavcopy
+INE160A01014,PNB,2014-08-01,2014-12-18,PNB,ISIN change (same ticker continues),2014-12-18,PNB,NSE bhavcopy ISIN continuity
+INE160A01022,PNB,2014-12-19,2026-11-27,PNB,listed (trading),,,NSE bhavcopy
+INE572E01012,PNBHOUSING,2016-11-07,2026-11-27,PNBHOUSING,listed (trading),,,NSE bhavcopy
+INE195J01011,PNCINFRA,2015-05-26,2016-08-12,PNCINFRA,ISIN change (same ticker continues),2016-08-12,PNCINFRA,NSE bhavcopy ISIN continuity
+INE195J01029,PNCINFRA,2016-08-16,2026-11-27,PNCINFRA,listed (trading),,,NSE bhavcopy
+INE763A01023,POLARIS,2014-08-01,2018-07-24,POLARIS,delisted,2018-07-24,,https://www.niftyindices.com/Press_Release/ind_prs08012018.pdf ; NSE bhavcopy last trade date
+INE417T01026,POLICYBZR,2021-11-15,2026-11-27,POLICYBZR,listed (trading),,,NSE bhavcopy
+INE455K01017,POLYCAB,2019-04-16,2026-11-27,POLYCAB,listed (trading),,,NSE bhavcopy
+INE205C01013,POLYMED,2014-08-01,2015-02-02,POLYMED,ISIN change (same ticker continues),2015-02-02,POLYMED,NSE bhavcopy ISIN continuity
+INE205C01021,POLYMED,2015-02-03,2026-11-27,POLYMED,listed (trading),,,NSE bhavcopy
+INE633B01018,POLYPLEX,2014-08-01,2026-11-27,POLYPLEX,listed (trading),,,NSE bhavcopy
+INE511C01022,MAGMA,2014-08-01,2021-08-04,POONAWALLA,symbol change,2021-08-05,POONAWALLA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE511C01022,POONAWALLA,2021-08-05,2026-11-27,POONAWALLA,listed (trading),,,NSE bhavcopy
+INE752E01010,POWERGRID,2014-08-01,2026-11-27,POWERGRID,listed (trading),,,NSE bhavcopy
+INE07Y701011,POWERINDIA,2020-03-30,2026-11-27,POWERINDIA,listed (trading),,,NSE bhavcopy
+INE211R01019,POWERMECH,2015-08-26,2026-11-27,POWERMECH,listed (trading),,,NSE bhavcopy
+INE0DK501011,PPLPHARMA,2022-10-19,2026-11-27,PPLPHARMA,listed (trading),,,NSE bhavcopy
+INE074A01025,PRAJIND,2014-08-01,2026-11-27,PRAJIND,listed (trading),,,NSE bhavcopy
+INE603A01013,PRAKASH,2014-08-01,2026-11-27,PRAKASH,listed (trading),,,NSE bhavcopy
+INE0BS701011,PREMIERENE,2024-09-03,2026-11-27,PREMIERENE,listed (trading),,,NSE bhavcopy
+INE811K01011,PRESTIGE,2014-08-01,2026-11-27,PRESTIGE,listed (trading),,,NSE bhavcopy
+INE689W01016,PRINCEPIPE,2019-12-30,2026-11-27,PRINCEPIPE,listed (trading),,,NSE bhavcopy
+INE959A01019,ADI,2015-05-08,2017-01-18,PRIVISCL,symbol change,2017-01-19,FAIRCHEM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE959A01019,FAIRCHEM,2017-01-19,2020-10-13,PRIVISCL,symbol change,2020-10-14,PRIVISCL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE959A01019,PRIVISCL,2020-10-14,2026-11-27,PRIVISCL,listed (trading),,,NSE bhavcopy
+INE010A01011,PRISMCEM,2014-08-01,2018-05-03,PRSMJOHNSN,symbol change,2018-05-04,PRSMJOHNSN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE010A01011,PRSMJOHNSN,2018-05-04,2026-11-27,PRSMJOHNSN,listed (trading),,,NSE bhavcopy
+INE608A01012,PSB,2014-08-01,2026-11-27,PSB,listed (trading),,,NSE bhavcopy
+INE488V01015,PSPPROJECT,2017-05-29,2026-11-27,PSPPROJECT,listed (trading),,,NSE bhavcopy
+INE877F01012,PTC,2014-08-01,2026-11-27,PTC,listed (trading),,,NSE bhavcopy
+INE596F01018,PTCIL,2023-06-09,2026-11-27,PTCIL,listed (trading),,,NSE bhavcopy
+INE701B01021,PUNJLLOYD,2014-08-01,2022-10-06,PUNJLLOYD,stopped trading (reason not stated in index notices),2022-10-06,,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf ; NSE bhavcopy last trade date
+INE323I01011,PURVA,2014-08-01,2026-11-27,PURVA,listed (trading),,,NSE bhavcopy
+INE191H01014,PVR,2014-08-01,2023-05-11,PVRINOX,symbol change,2023-05-12,PVRINOX,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE191H01014,PVRINOX,2023-05-12,2026-11-27,PVRINOX,listed (trading),,,NSE bhavcopy
+INE0LP301011,PWL,2025-11-18,2026-11-27,PWL,listed (trading),,,NSE bhavcopy
+INE615P01015,QUESS,2016-07-12,2026-11-27,QUESS,listed (trading),,,NSE bhavcopy
+INE944F01028,RADICO,2014-08-01,2026-11-27,RADICO,listed (trading),,,NSE bhavcopy
+INE919I01016,RADIOCITY,2017-03-17,2019-02-20,RADIOCITY,ISIN change (same ticker continues),2019-02-20,RADIOCITY,NSE bhavcopy ISIN continuity
+INE919I01024,RADIOCITY,2019-02-21,2026-11-27,RADIOCITY,listed (trading),,,NSE bhavcopy
+INE0DD101019,RAILTEL,2021-02-26,2026-11-27,RAILTEL,listed (trading),,,NSE bhavcopy
+,PRIYADCEM,,,RAIN,symbol change,2008-03-03,RAINCOM,NSE symbolchange.csv / bhavcopy ISIN continuity
+,RAINCOM,,,RAIN,symbol change,2013-08-23,RAIN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE855B01025,RAIN,2014-08-01,2026-11-27,RAIN,listed (trading),,,NSE bhavcopy
+INE961O01016,RAINBOW,2022-05-10,2026-11-27,RAINBOW,listed (trading),,,NSE bhavcopy
+INE343B01030,RAJESHEXPO,2014-08-01,2026-11-27,RAJESHEXPO,listed (trading),,,NSE bhavcopy
+INE952H01027,RAJTV,2014-08-01,2026-11-27,RAJTV,listed (trading),,,NSE bhavcopy
+INE613A01020,RALLIS,2014-08-01,2026-11-27,RALLIS,listed (trading),,,NSE bhavcopy
+,MADRASCEM,,,RAMCOCEM,symbol change,2013-09-30,RAMCOCEM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE331A01037,RAMCOCEM,2014-08-01,2026-11-27,RAMCOCEM,listed (trading),,,NSE bhavcopy
+INE614A01028,RAMCOIND,2014-08-01,2026-11-27,RAMCOIND,listed (trading),,,NSE bhavcopy
+INE246B01019,RAMCOSYS,2014-08-01,2026-11-27,RAMCOSYS,listed (trading),,,NSE bhavcopy
+INE904G01038,RASOYPR,2014-08-01,2018-11-05,RASOYPR,"delisted (Delisting - Liquidation, NSE date 10-Jul-20)",2018-11-05,,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf ; NSE bhavcopy last trade date
+INE703B01027,RATNAMANI,2014-08-01,2026-11-27,RATNAMANI,listed (trading),,,NSE bhavcopy
+INE301A01014,RAYMOND,2014-08-01,2026-11-27,RAYMOND,listed (trading),,,NSE bhavcopy
+,DUMMYRAYMD,,,RAYMONDLSL,demerger dummy (zero-price placeholder),2024-09-05,RAYMONDLSL,manual/dummies.csv
+INE02ID01020,RAYMONDLSL,2024-09-05,2026-11-27,RAYMONDLSL,listed (trading),,,NSE bhavcopy
+,DUMMYRAYMN,,,RAYMONDREL,demerger dummy (zero-price placeholder),2025-07-01,RAYMONDREL,manual/dummies.csv
+INE1SY401010,RAYMONDREL,2025-07-01,2026-11-27,RAYMONDREL,listed (trading),,,NSE bhavcopy
+INE07T201019,BURGERKING,2020-12-14,2022-02-16,RBA,symbol change,2022-02-17,RBA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE07T201019,RBA,2022-02-17,2026-11-27,RBA,listed (trading),,,NSE bhavcopy
+INE976G01028,RBLBANK,2016-08-31,2026-11-27,RBLBANK,listed (trading),,,NSE bhavcopy
+INE027A01015,RCF,2014-08-01,2026-11-27,RCF,listed (trading),,,NSE bhavcopy
+,RCVL,,,RCOM,symbol change,2006-06-30,RCOM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE330H01018,RCOM,2014-08-01,2026-11-27,RCOM,listed (trading),,,NSE bhavcopy
+INE020B01018,RECLTD,2014-08-01,2026-11-27,RECLTD,listed (trading),,,NSE bhavcopy
+INE891D01026,REDINGTON,2014-08-01,2026-11-27,REDINGTON,listed (trading),,,NSE bhavcopy
+INE385B01031,REIAGROLTD,2014-08-01,2017-10-03,REIAGROLTD,"delisted (Delisting - Liquidation, NSE date 11-Sep-18)",2017-10-03,,https://www.niftyindices.com/Press_Release/ind_prs20022015.pdf ; NSE bhavcopy last trade date
+INE131B01039,RELAXO,2014-08-01,2026-11-27,RELAXO,listed (trading),,,NSE bhavcopy
+INE013A01015,RELCAPITAL,2014-08-01,2024-02-26,RELCAPITAL,stopped trading (reason not stated in index notices),2024-02-26,,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf ; NSE bhavcopy last trade date
+INE002A01018,RELIANCE,2014-08-01,2026-11-27,RELIANCE,listed (trading),,,NSE bhavcopy
+INE621H01010,RELIGARE,2014-08-01,2026-11-27,RELIGARE,listed (trading),,,NSE bhavcopy
+,BSES,,,RELINFRA,symbol change,2004-03-12,REL,NSE symbolchange.csv / bhavcopy ISIN continuity
+,REL,,,RELINFRA,symbol change,2008-05-16,RELINFRA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE036A01016,RELINFRA,2014-08-01,2026-11-27,RELINFRA,listed (trading),,,NSE bhavcopy
+INE087H01022,RENUKA,2014-08-01,2026-11-27,RENUKA,listed (trading),,,NSE bhavcopy
+INE612J01015,REPCOHOME,2014-08-01,2026-11-27,REPCOHOME,listed (trading),,,NSE bhavcopy
+INE688D01026,RESPONIND,2014-08-01,2026-11-27,RESPONIND,listed (trading),,,NSE bhavcopy
+INE217K01011,RHFL,2017-09-22,2026-11-27,RHFL,listed (trading),,,NSE bhavcopy
+INE743M01012,ORIENTREF,2014-08-01,2021-07-20,RHIM,symbol change,2021-07-22,RHIM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE743M01012,RHIM,2021-07-22,2026-11-27,RHIM,listed (trading),,,NSE bhavcopy
+INE209B01025,RICOAUTO,2014-08-01,2026-11-27,RICOAUTO,listed (trading),,,NSE bhavcopy
+INE046A01015,RIIL,2014-08-01,2026-11-27,RIIL,listed (trading),,,NSE bhavcopy
+INE320J01015,RITES,2018-07-02,2026-11-27,RITES,listed (trading),,,NSE bhavcopy
+INE399G01015,RKFORGE,2014-08-01,2022-03-14,RKFORGE,ISIN change (same ticker continues),2022-03-14,RKFORGE,NSE bhavcopy ISIN continuity
+INE399G01023,RKFORGE,2022-03-15,2026-11-27,RKFORGE,listed (trading),,,NSE bhavcopy
+,PIPAVAVYD,,,RNAVAL,symbol change,2011-09-29,PIPAVAVDOC,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE542F01012,PIPAVAVDOC,2014-08-01,2016-03-17,RNAVAL,symbol change,2016-03-18,RDEL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE542F01012,RDEL,2016-03-18,2017-09-15,RNAVAL,symbol change,2017-09-18,RNAVAL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE542F01012,RNAVAL,2017-09-18,2023-07-13,RNAVAL,stopped trading (reason not stated in index notices),2023-07-13,,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf ; NSE bhavcopy last trade date
+INE293A01013,ROLTA,2014-08-01,2025-12-17,ROLTA,stopped trading (reason not stated in index notices),2025-12-17,,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf ; NSE bhavcopy last trade date
+INE02A801020,ROSSARI,2020-07-23,2026-11-27,ROSSARI,listed (trading),,,NSE bhavcopy
+INE450U01017,ROUTE,2020-09-21,2026-11-27,ROUTE,listed (trading),,,NSE bhavcopy
+INE614G01033,RPOWER,2014-08-01,2026-11-27,RPOWER,listed (trading),,,NSE bhavcopy
+INE777K01022,RRKABEL,2023-09-20,2026-11-27,RRKABEL,listed (trading),,,NSE bhavcopy
+INE834M01019,IBIPL,2014-08-01,2014-11-19,RTNINDIA,symbol change,2014-11-20,RTNINFRA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE834M01019,RTNINFRA,2014-11-20,2021-04-06,RTNINDIA,symbol change,2021-04-07,RTNINDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE834M01019,RTNINDIA,2021-04-07,2026-11-27,RTNINDIA,listed (trading),,,NSE bhavcopy
+INE399K01017,IBPOW,2014-08-01,2014-11-19,RTNPOWER,symbol change,2014-11-20,RTNPOWER,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE399K01017,RTNPOWER,2014-11-20,2026-11-27,RTNPOWER,listed (trading),,,NSE bhavcopy
+INE506V01022,RUBICON,2025-10-16,2026-11-27,RUBICON,listed (trading),,,NSE bhavcopy
+INE619A01027,RUCHISOYA,2014-08-01,2019-11-13,RUCHISOYA,stopped trading (reason not stated in index notices),2019-11-13,,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf ; NSE bhavcopy last trade date
+INE895B01021,RUPA,2014-08-01,2026-11-27,RUPA,listed (trading),,,NSE bhavcopy
+INE263M01029,RUSTOMJEE,2022-11-24,2026-11-27,RUSTOMJEE,listed (trading),,,NSE bhavcopy
+INE415G01027,RVNL,2019-04-11,2026-11-27,RVNL,listed (trading),,,NSE bhavcopy
+INE226H01026,SADBHAV,2014-08-01,2026-11-27,SADBHAV,listed (trading),,,NSE bhavcopy
+INE764L01010,SADBHIN,2015-09-16,2026-11-27,SADBHIN,listed (trading),,,NSE bhavcopy
+INE429E01023,SAFARI,2019-09-12,2026-11-27,SAFARI,listed (trading),,,NSE bhavcopy
+INE0W2G01015,SAGILITY,2024-11-12,2026-11-27,SAGILITY,listed (trading),,,NSE bhavcopy
+INE114A01011,SAIL,2014-08-01,2026-11-27,SAIL,listed (trading),,,NSE bhavcopy
+INE570L01029,SAILIFE,2024-12-18,2026-11-27,SAILIFE,listed (trading),,,NSE bhavcopy
+INE08U801020,SAMHI,2023-09-22,2026-11-27,SAMHI,listed (trading),,,NSE bhavcopy
+INE148I01020,IBULHSGFIN,2014-08-01,2024-07-25,SAMMAANCAP,symbol change,2024-07-26,SAMMAANCAP,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE148I01020,SAMMAANCAP,2024-07-26,2026-11-27,SAMMAANCAP,listed (trading),,,NSE bhavcopy
+,HOECHST,,,SANOFI,symbol change,2003-05-19,AVENTIS,NSE symbolchange.csv / bhavcopy ISIN continuity
+,AVENTIS,,,SANOFI,symbol change,2012-07-11,SANOFI,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE058A01010,SANOFI,2014-08-01,2026-11-27,SANOFI,listed (trading),,,NSE bhavcopy
+,DUMMYSANOF,,,SANOFICONR,demerger dummy (zero-price placeholder),2024-09-13,SANOFICONR,manual/dummies.csv
+INE0UOS01011,SANOFICONR,2024-09-13,2026-11-27,SANOFICONR,listed (trading),,,NSE bhavcopy
+INE953O01021,SANSERA,2021-09-24,2026-11-27,SANSERA,listed (trading),,,NSE bhavcopy
+INE806T01012,SAPPHIRE,2021-11-18,2024-09-04,SAPPHIRE,ISIN change (same ticker continues),2024-09-04,SAPPHIRE,NSE bhavcopy ISIN continuity
+INE806T01020,SAPPHIRE,2024-09-05,2026-11-27,SAPPHIRE,listed (trading),,,NSE bhavcopy
+INE385C01013,SARDAEN,2014-08-01,2023-08-03,SARDAEN,ISIN change (same ticker continues),2023-08-03,SARDAEN,NSE bhavcopy ISIN continuity
+INE385C01021,SARDAEN,2023-08-04,2026-11-27,SARDAEN,listed (trading),,,NSE bhavcopy
+,GRAMOPHONE,,,SAREGAMA,symbol change,2001-08-20,SAREGAMA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE979A01017,SAREGAMA,2014-08-01,2022-04-26,SAREGAMA,ISIN change (same ticker continues),2022-04-26,SAREGAMA,NSE bhavcopy ISIN continuity
+INE979A01025,SAREGAMA,2022-04-27,2026-11-27,SAREGAMA,listed (trading),,,NSE bhavcopy
+INE648A01026,SBBJ,2014-08-01,2017-03-15,SBBJ,merged into SBIN,2017-04-01,SBIN,manual/mergers.csv (SBI associate bank merged into State Bank of India)
+INE423Y01016,SBFC,2023-08-16,2026-11-27,SBFC,listed (trading),,,NSE bhavcopy
+INE018E01016,SBICARD,2020-03-16,2026-11-27,SBICARD,listed (trading),,,NSE bhavcopy
+INE123W01016,SBILIFE,2017-10-03,2026-11-27,SBILIFE,listed (trading),,,NSE bhavcopy
+INE062A01012,SBIN,2014-08-01,2014-11-20,SBIN,ISIN change (same ticker continues),2014-11-20,SBIN,NSE bhavcopy ISIN continuity
+INE062A01020,SBIN,2014-11-21,2026-11-27,SBIN,listed (trading),,,NSE bhavcopy
+INE654A01024,SBT,2014-08-01,2017-03-15,SBT,merged into SBIN,2017-04-01,SBIN,manual/mergers.csv (SBI associate bank merged into State Bank of India)
+,FAGPRECISN,,,SCHAEFFLER,symbol change,2001-08-20,FAGBEARING,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE513A01014,FAGBEARING,2014-08-01,2017-07-31,SCHAEFFLER,symbol change,2017-08-01,SCHAEFFLER,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE513A01014,SCHAEFFLER,2017-08-01,2022-02-08,SCHAEFFLER,ISIN change (same ticker continues),2022-02-08,SCHAEFFLER,NSE bhavcopy ISIN continuity
+INE513A01022,SCHAEFFLER,2022-02-09,2026-11-27,SCHAEFFLER,listed (trading),,,NSE bhavcopy
+INE839M01018,SCHNEIDER,2014-08-01,2026-11-27,SCHNEIDER,listed (trading),,,NSE bhavcopy
+INE109A01011,SCI,2014-08-01,2026-11-27,SCI,listed (trading),,,NSE bhavcopy
+INE650K01013,8KMILES,2014-08-01,2016-10-10,SECURKLOUD,ISIN change (same ticker continues),2016-10-10,8KMILES,NSE bhavcopy ISIN continuity
+INE650K01021,8KMILES,2016-10-13,2021-01-19,SECURKLOUD,symbol change,2021-01-20,SECURKLOUD,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE650K01021,SECURKLOUD,2021-01-20,2026-11-27,SECURKLOUD,listed (trading),,,NSE bhavcopy
+INE935O01010,SFCL,2014-08-01,2017-03-30,SFCL,merged / amalgamated (per index exclusion notice; see source for the acquirer),2017-03-30,,https://www.niftyindices.com/Press_Release/ind_prs16012017.pdf ; NSE bhavcopy last trade date
+INE916U01025,SFL,2016-12-09,2026-11-27,SFL,listed (trading),,,NSE bhavcopy
+INE12UN01015,SHADOWFAX,2026-01-28,2026-11-27,SHADOWFAX,listed (trading),,,NSE bhavcopy
+INE274V01019,SHANKARA,2017-04-05,2026-11-27,SHANKARA,listed (trading),,,NSE bhavcopy
+INE631A01022,SHANTIGEAR,2014-08-01,2026-11-27,SHANTIGEAR,listed (trading),,,NSE bhavcopy
+INE221J01015,SHARDACROP,2014-09-23,2026-11-27,SHARDACROP,listed (trading),,,NSE bhavcopy
+,SHASUNCHEM,,,SHASUNPHAR,symbol change,2011-01-28,SHASUNPHAR,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE317A01028,SHASUNPHAR,2014-08-01,2015-11-17,SHASUNPHAR,stopped trading (reason not stated in index notices),2015-11-17,,https://www.niftyindices.com/Press_Release/ind_prs18032015_2.pdf ; NSE bhavcopy last trade date
+INE790G01023,SHILPAMED,2014-08-01,2015-11-06,SHILPAMED,ISIN change (same ticker continues),2015-11-06,SHILPAMED,NSE bhavcopy ISIN continuity
+INE790G01031,SHILPAMED,2015-11-09,2026-11-27,SHILPAMED,listed (trading),,,NSE bhavcopy
+INE510K01019,SHILPI,2014-08-01,2019-05-15,SHILPI,demerger-related exclusion (stock continued to trade until last trade date),2019-05-15,,https://www.niftyindices.com/Press_Release/ind_prs03112017.pdf ; NSE bhavcopy last trade date
+INE500L01026,SHK,2015-11-16,2026-11-27,SHK,listed (trading),,,NSE bhavcopy
+INE498B01024,SHOPERSTOP,2014-08-01,2026-11-27,SHOPERSTOP,listed (trading),,,NSE bhavcopy
+INE070A01015,SHREECEM,2014-08-01,2026-11-27,SHREECEM,listed (trading),,,NSE bhavcopy
+INE1B6101010,SHREEJISPG,2025-08-26,2026-11-27,SHREEJISPG,listed (trading),,,NSE bhavcopy
+INE633A01028,SHRENUJ,2014-08-01,2017-10-16,SHRENUJ,"delisted (Compulsory Delisting, NSE date 08-Aug-18)",2017-10-16,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf ; NSE bhavcopy last trade date
+INE526E01018,SHRIPISTON,2016-06-09,2026-11-27,SHRIPISTON,listed (trading),,,NSE bhavcopy
+INE722A01011,SHRIRAMCIT,2014-08-01,2022-11-28,SHRIRAMCIT,merged into SHRIRAMFIN,2022-12-19,SHRIRAMFIN,manual/mergers.csv (Shriram City Union Finance merged into Shriram Transport Finance (renamed Shriram Finance))
+INE721A01013,SRTRANSFIN,2014-08-01,2022-12-19,SHRIRAMFIN,symbol change,2022-12-20,SHRIRAMFIN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE721A01013,SHRIRAMFIN,2022-12-20,2025-01-09,SHRIRAMFIN,ISIN change (same ticker continues),2025-01-09,SHRIRAMFIN,NSE bhavcopy ISIN continuity
+INE721A01047,SHRIRAMFIN,2025-01-10,2026-11-27,SHRIRAMFIN,listed (trading),,,NSE bhavcopy
+INE810G01011,SHYAMMETL,2021-06-24,2026-11-27,SHYAMMETL,listed (trading),,,NSE bhavcopy
+INE003A01024,SIEMENS,2014-08-01,2026-11-27,SIEMENS,listed (trading),,,NSE bhavcopy
+INE903U01023,SIGNATURE,2023-09-27,2026-11-27,SIGNATURE,listed (trading),,,NSE bhavcopy
+,SIMPLEXCON,,,SIMPLEXINF,symbol change,2005-12-21,SIMPLEXINF,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE059B01024,SIMPLEXINF,2014-08-01,2026-11-27,SIMPLEXINF,listed (trading),,,NSE bhavcopy
+INE429C01035,SINTEX,2014-08-01,2023-02-10,SINTEX,stopped trading (reason not stated in index notices),2023-02-10,,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf ; NSE bhavcopy last trade date
+INE285J01010,SIS,2017-08-10,2020-01-15,SIS,ISIN change (same ticker continues),2020-01-15,SIS,NSE bhavcopy ISIN continuity
+INE285J01028,SIS,2020-01-16,2026-11-27,SIS,listed (trading),,,NSE bhavcopy
+,WWIL,,,SITINET,symbol change,2012-10-03,SITICABLE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE965H01011,SITICABLE,2014-08-01,2016-08-16,SITINET,symbol change,2016-08-17,SITINET,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE965H01011,SITINET,2016-08-17,2026-11-27,SITINET,listed (trading),,,NSE bhavcopy
+INE002L01015,SJVN,2014-08-01,2026-11-27,SJVN,listed (trading),,,NSE bhavcopy
+,SKFBEARING,,,SKFINDIA,symbol change,2004-10-20,SKFINDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE640A01023,SKFINDIA,2014-08-01,2026-11-27,SKFINDIA,listed (trading),,,NSE bhavcopy
+,DUMMYSKFIN,,,SKFINDUS,demerger dummy (zero-price placeholder),2025-12-05,SKFINDUS,manual/dummies.csv
+INE2J8701016,SKFINDUS,2025-12-05,2026-11-27,SKFINDUS,listed (trading),,,NSE bhavcopy
+INE0NAZ01010,SMARTWORKS,2025-07-17,2026-11-27,SMARTWORKS,listed (trading),,,NSE bhavcopy
+,SWARAJMAZD,,,SMLMAH,symbol change,2011-01-17,SMLISUZU,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE294B01019,SMLISUZU,2014-08-01,2025-11-07,SMLMAH,symbol change,2025-11-10,SMLMAH,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE294B01019,SMLMAH,2025-11-10,2026-11-27,SMLMAH,listed (trading),,,NSE bhavcopy
+INE734N01019,SNOWMAN,2014-09-12,2026-11-27,SNOWMAN,listed (trading),,,NSE bhavcopy
+INE671H01015,SOBHA,2014-08-01,2026-11-27,SOBHA,listed (trading),,,NSE bhavcopy
+INE624Z01016,SOLARA,2018-06-27,2026-11-27,SOLARA,listed (trading),,,NSE bhavcopy
+,SOLAREX,,,SOLARINDS,symbol change,2009-04-13,SOLARINDS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE343H01011,SOLARINDS,2014-08-01,2016-07-13,SOLARINDS,ISIN change (same ticker continues),2016-07-13,SOLARINDS,NSE bhavcopy ISIN continuity
+INE343H01029,SOLARINDS,2016-07-14,2026-11-27,SOLARINDS,listed (trading),,,NSE bhavcopy
+,SPLLTD,,,SOMANYCERA,symbol change,2007-03-21,SOMANYCERA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE355A01028,SOMANYCERA,2014-08-01,2026-11-27,SOMANYCERA,listed (trading),,,NSE bhavcopy
+INE073K01018,SONACOMS,2021-06-24,2026-11-27,SONACOMS,listed (trading),,,NSE bhavcopy
+INE269A01021,SONATSOFTW,2014-08-01,2026-11-27,SONATSOFTW,listed (trading),,,NSE bhavcopy
+INE683A01023,SOUTHBANK,2014-08-01,2026-11-27,SOUTHBANK,listed (trading),,,NSE bhavcopy
+INE572J01011,SPANDANA,2019-08-19,2026-11-27,SPANDANA,listed (trading),,,NSE bhavcopy
+INE232I01014,SPARC,2014-08-01,2026-11-27,SPARC,listed (trading),,,NSE bhavcopy
+,MODILUFT,,,SPICEJET,symbol change,2019-08-19,SPICEJET,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE285B01017,SPICEJET,2019-08-19,2023-04-28,SPICEJET,merged / amalgamated (per index exclusion notice; see source for the acquirer),2023-04-28,,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf ; NSE bhavcopy last trade date
+INE663A01025,SPLPETRO,2022-05-24,2023-01-05,SPLPETRO,ISIN change (same ticker continues),2023-01-05,SPLPETRO,NSE bhavcopy ISIN continuity
+INE663A01033,SPLPETRO,2023-01-06,2026-11-27,SPLPETRO,listed (trading),,,NSE bhavcopy
+INE501W01021,SPTL,2017-08-08,2024-06-13,SPTL,merged / amalgamated (per index exclusion notice; see source for the acquirer),2024-06-13,,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf ; NSE bhavcopy last trade date
+,SREINTFIN,,,SREINFRA,symbol change,2010-07-21,SREINFRA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE872A01014,SREINFRA,2014-08-01,2023-08-11,SREINFRA,merged / amalgamated (per index exclusion notice; see source for the acquirer),2023-08-11,,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf ; NSE bhavcopy last trade date
+INE647A01010,SRF,2014-08-01,2026-11-27,SRF,listed (trading),,,NSE bhavcopy
+,LANCOIND,,,SRIPIPES,symbol change,2007-08-28,LANCOIN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE943C01027,LANCOIN,2014-08-01,2014-12-16,SRIPIPES,symbol change,2014-12-17,SRIPIPES,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE943C01027,SRIPIPES,2014-12-17,2022-01-12,SRIPIPES,stopped trading (reason not stated in index notices),2022-01-12,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf ; NSE bhavcopy last trade date
+INE939A01011,STAR,2014-08-01,2026-11-27,STAR,listed (trading),,,NSE bhavcopy
+INE460H01021,STARCEMENT,2017-06-16,2026-11-27,STARCEMENT,listed (trading),,,NSE bhavcopy
+INE575P01011,STARHEALTH,2021-12-10,2026-11-27,STARHEALTH,listed (trading),,,NSE bhavcopy
+INE655A01013,STCINDIA,2014-08-01,2026-11-27,STCINDIA,listed (trading),,,NSE bhavcopy
+,STROPTICAL,,,STLTECH,symbol change,2007-12-17,STRTECH,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE089C01029,STRTECH,2014-08-01,2020-10-28,STLTECH,symbol change,2020-10-29,STLTECH,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE089C01029,STLTECH,2020-10-29,2026-11-27,STLTECH,listed (trading),,,NSE bhavcopy
+,ABSIND,,,STYRENIX,symbol change,2005-06-14,LANABS,NSE symbolchange.csv / bhavcopy ISIN continuity
+,LANABS,,,STYRENIX,symbol change,2008-07-21,INEABS,NSE symbolchange.csv / bhavcopy ISIN continuity
+,INEABS,,,STYRENIX,symbol change,2012-06-20,STYABS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE189B01011,STYABS,2014-08-01,2016-04-01,STYRENIX,symbol change,2016-04-04,INEOSSTYRO,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE189B01011,INEOSSTYRO,2016-04-04,2023-01-19,STYRENIX,symbol change,2023-01-20,STYRENIX,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE189B01011,STYRENIX,2023-01-20,2026-11-27,STYRENIX,listed (trading),,,NSE bhavcopy
+,COLORCHEM,,,SUDARCOLOR,symbol change,2006-06-05,CLNINDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE492A01029,CLNINDIA,2014-08-01,2023-03-09,SUDARCOLOR,symbol change,2023-03-10,HEUBACHIND,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE492A01029,HEUBACHIND,2023-03-10,2026-01-19,SUDARCOLOR,symbol change,2026-01-20,SUDARCOLOR,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE492A01029,SUDARCOLOR,2026-01-20,2026-11-27,SUDARCOLOR,listed (trading),,,NSE bhavcopy
+INE659A01015,SUDARSCHEM,2014-08-01,2014-10-01,SUDARSCHEM,ISIN change (same ticker continues),2014-10-01,SUDARSCHEM,NSE bhavcopy ISIN continuity
+INE659A01023,SUDARSCHEM,2014-10-07,2026-11-27,SUDARSCHEM,listed (trading),,,NSE bhavcopy
+INE258G01013,SUMICHEM,2020-01-27,2026-11-27,SUMICHEM,listed (trading),,,NSE bhavcopy
+INE660A01013,SUNDARMFIN,2014-08-01,2026-11-27,SUNDARMFIN,listed (trading),,,NSE bhavcopy
+INE387A01021,SUNDRMFAST,2014-08-01,2026-11-27,SUNDRMFAST,listed (trading),,,NSE bhavcopy
+,ITCAGRO,,,SUNDROP,symbol change,2002-12-31,ATFL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE209A01019,ATFL,2014-08-01,2025-03-27,SUNDROP,symbol change,2025-03-28,SUNDROP,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE209A01019,SUNDROP,2025-03-28,2026-11-27,SUNDROP,listed (trading),,,NSE bhavcopy
+INE044A01036,SUNPHARMA,2014-08-01,2026-11-27,SUNPHARMA,listed (trading),,,NSE bhavcopy
+INE805D01026,SUNTECK,2014-08-01,2017-07-25,SUNTECK,ISIN change (same ticker continues),2017-07-25,SUNTECK,NSE bhavcopy ISIN continuity
+INE805D01034,SUNTECK,2017-07-26,2026-11-27,SUNTECK,listed (trading),,,NSE bhavcopy
+INE424H01027,SUNTV,2014-08-01,2026-11-27,SUNTV,listed (trading),,,NSE bhavcopy
+INE663A01017,SUPPETRO,2014-08-01,2022-04-06,SUPPETRO,suspended,2022-04-06,,https://www.niftyindices.com/Press_Release/ind_prs06042022.pdf ; NSE bhavcopy last trade date
+INE399C01030,SUPRAJIT,2014-08-01,2026-11-27,SUPRAJIT,listed (trading),,,NSE bhavcopy
+INE195A01028,SUPREMEIND,2014-08-01,2026-11-27,SUPREMEIND,listed (trading),,,NSE bhavcopy
+INE550H01011,SUPREMEINF,2014-08-01,2026-11-27,SUPREMEINF,listed (trading),,,NSE bhavcopy
+INE495B01038,SUVEN,2014-08-01,2026-11-27,SUVEN,listed (trading),,,NSE bhavcopy
+INE040H01021,SUZLON,2014-08-01,2026-11-27,SUZLON,listed (trading),,,NSE bhavcopy
+INE665A01038,SWANENERGY,2014-08-01,2025-09-03,SWANCORP,symbol change,2025-09-04,SWANCORP,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE665A01038,SWANCORP,2025-09-04,2026-11-27,SWANCORP,listed (trading),,,NSE bhavcopy
+INE277A01016,SWARAJENG,2014-08-01,2026-11-27,SWARAJENG,listed (trading),,,NSE bhavcopy
+INE00H001014,SWIGGY,2024-11-13,2026-11-27,SWIGGY,listed (trading),,,NSE bhavcopy
+INE00M201021,SWSOLAR,2019-08-20,2026-11-27,SWSOLAR,listed (trading),,,NSE bhavcopy
+INE225D01027,SYMPHONY,2014-08-01,2026-11-27,SYMPHONY,listed (trading),,,NSE bhavcopy
+INE667A01018,SYNDIBANK,2014-08-01,2020-03-19,SYNDIBANK,merged into CANBK,2020-04-01,CANBK,manual/mergers.csv (amalgamated into Canara Bank)
+INE398R01022,SYNGENE,2015-08-11,2026-11-27,SYNGENE,listed (trading),,,NSE bhavcopy
+INE0DYJ01015,SYRMA,2022-08-26,2026-11-27,SYRMA,listed (trading),,,NSE bhavcopy
+INE142I01023,TAKE,2014-08-01,2026-11-27,TAKE,listed (trading),,,NSE bhavcopy
+INE483C01032,TANLA,2014-08-01,2026-11-27,TANLA,listed (trading),,,NSE bhavcopy
+INE763I01018,TRIL,2014-08-01,2017-09-28,TARIL,ISIN change (same ticker continues),2017-09-28,TRIL,NSE bhavcopy ISIN continuity
+INE763I01026,TRIL,2017-09-29,2024-08-23,TARIL,symbol change,2024-08-26,TARIL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE763I01026,TARIL,2024-08-26,2026-11-27,TARIL,listed (trading),,,NSE bhavcopy
+INE488B01017,TASTYBITE,2017-03-23,2026-11-27,TASTYBITE,listed (trading),,,NSE bhavcopy
+INE976I01016,TATACAP,2025-10-13,2026-11-27,TATACAP,listed (trading),,,NSE bhavcopy
+INE092A01019,TATACHEM,2014-08-01,2026-11-27,TATACHEM,listed (trading),,,NSE bhavcopy
+,CONSCOFFEE,,,TATACOFFEE,symbol change,2006-04-04,TATACOFFEE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE493A01019,TATACOFFEE,2014-08-01,2015-01-23,TATACOFFEE,ISIN change (same ticker continues),2015-01-23,TATACOFFEE,NSE bhavcopy ISIN continuity
+INE493A01027,TATACOFFEE,2015-01-27,2024-01-12,TATACOFFEE,merged into TATACONSUM,2024-01-12,TATACONSUM,manual/mergers.csv (Tata Coffee amalgamated into Tata Consumer Products (plantation business demerged))
+,VSNL,,,TATACOMM,symbol change,2008-02-25,TATACOMM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE151A01013,TATACOMM,2014-08-01,2026-11-27,TATACOMM,listed (trading),,,NSE bhavcopy
+,TATATEA,,,TATACONSUM,symbol change,2010-07-21,TATAGLOBAL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE192A01025,TATAGLOBAL,2014-08-01,2020-02-26,TATACONSUM,symbol change,2020-02-27,TATACONSUM,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE192A01025,TATACONSUM,2020-02-27,2026-11-27,TATACONSUM,listed (trading),,,NSE bhavcopy
+INE670A01012,TATAELXSI,2014-08-01,2026-11-27,TATAELXSI,listed (trading),,,NSE bhavcopy
+,INVESTCORP,,,TATAINVEST,symbol change,2005-07-07,TATAINVEST,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE672A01018,TATAINVEST,2014-08-01,2025-10-13,TATAINVEST,ISIN change (same ticker continues),2025-10-13,TATAINVEST,NSE bhavcopy ISIN continuity
+INE672A01026,TATAINVEST,2025-10-14,2026-11-27,TATAINVEST,listed (trading),,,NSE bhavcopy
+IN9155A01020,TATAMTRDVR,2014-08-01,2024-08-29,TATAMTRDVR,merged into TMPV,2024-09-01,TMPV,manual/mergers.csv (Tata Motors DVR shares cancelled and exchanged for Tata Motors ordinary shares (ticker now TMPV))
+INE245A01021,TATAPOWER,2014-08-01,2026-11-27,TATAPOWER,listed (trading),,,NSE bhavcopy
+,TISCO,,,TATASTEEL,symbol change,2005-10-17,TATASTEEL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE081A01012,TATASTEEL,2014-08-01,2022-07-28,TATASTEEL,ISIN change (same ticker continues),2022-07-28,TATASTEEL,NSE bhavcopy ISIN continuity
+INE081A01020,TATASTEEL,2022-07-29,2026-11-27,TATASTEEL,listed (trading),,,NSE bhavcopy
+INE824B01021,BHUSANSTL,2014-08-01,2018-12-07,TATASTLBSL,symbol change,2018-12-10,TATASTLBSL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE824B01021,TATASTLBSL,2018-12-10,2021-11-12,TATASTLBSL,merged into TATASTEEL,2021-11-12,TATASTEEL,manual/mergers.csv (Tata Steel BSL amalgamated into Tata Steel)
+,IPITATASPO,,,TATASTLLP,symbol change,2004-02-11,TATASPONGE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE674A01014,TATASPONGE,2014-08-01,2019-08-30,TATASTLLP,symbol change,2019-09-03,TATASTLLP,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE674A01014,TATASTLLP,2019-09-03,2023-11-16,TATASTLLP,merged into TATASTEEL,2023-11-16,TATASTEEL,manual/mergers.csv (Tata Steel Long Products amalgamated into Tata Steel)
+INE142M01025,TATATECH,2023-11-30,2026-11-27,TATATECH,listed (trading),,,NSE bhavcopy
+INE673O01025,TBOTEK,2024-05-15,2026-11-27,TBOTEK,listed (trading),,,NSE bhavcopy
+INE760L01018,TBZ,2014-08-01,2026-11-27,TBZ,listed (trading),,,NSE bhavcopy
+INE688A01022,TCI,2014-08-01,2026-11-27,TCI,listed (trading),,,NSE bhavcopy
+INE586V01016,TCIEXP,2016-12-15,2026-11-27,TCIEXP,listed (trading),,,NSE bhavcopy
+INE778U01029,TCNSBRANDS,2018-07-30,2024-09-02,TCNSBRANDS,stopped trading (reason not stated in index notices),2024-09-02,,https://www.niftyindices.com/Press_Release/ind_prs17082023.pdf ; NSE bhavcopy last trade date
+INE467B01029,TCS,2014-08-01,2026-11-27,TCS,listed (trading),,,NSE bhavcopy
+INE419M01019,TDPOWERSYS,2014-08-01,2022-10-31,TDPOWERSYS,ISIN change (same ticker continues),2022-10-31,TDPOWERSYS,NSE bhavcopy ISIN continuity
+INE419M01027,TDPOWERSYS,2022-11-01,2026-08-21,TDPOWERSYS,ISIN change (same ticker continues),2026-08-21,TDPOWERSYS,NSE bhavcopy ISIN continuity
+INE419M01035,TDPOWERSYS,2026-08-24,2026-11-27,TDPOWERSYS,listed (trading),,,NSE bhavcopy
+INE985S01024,TEAMLEASE,2016-02-12,2026-11-27,TEAMLEASE,listed (trading),,,NSE bhavcopy
+INE669C01028,TECHM,2014-08-01,2015-03-19,TECHM,ISIN change (same ticker continues),2015-03-19,TECHM,NSE bhavcopy ISIN continuity
+INE669C01036,TECHM,2015-03-20,2026-11-27,TECHM,listed (trading),,,NSE bhavcopy
+INE286K01024,TECHNO,2014-08-01,2018-08-07,TECHNO,merged / amalgamated (per index exclusion notice; see source for the acquirer),2018-08-07,,https://www.niftyindices.com/Press_Release/ind_prs01082018.pdf ; NSE bhavcopy last trade date
+INE285K01026,TECHNOE,2018-12-04,2026-11-27,TECHNOE,listed (trading),,,NSE bhavcopy
+INE011K01018,TEGA,2021-12-13,2026-11-27,TEGA,listed (trading),,,NSE bhavcopy
+INE010J01012,TEJASNET,2017-06-27,2026-11-27,TEJASNET,listed (trading),,,NSE bhavcopy
+INE19RI01016,TENNIND,2025-11-19,2026-11-27,TENNIND,listed (trading),,,NSE bhavcopy
+INE621L01012,TEXRAIL,2014-08-01,2026-11-27,TEXRAIL,listed (trading),,,NSE bhavcopy
+INE085J01014,THANGAMAYL,2014-08-01,2026-11-27,THANGAMAYL,listed (trading),,,NSE bhavcopy
+INE0AQ201015,THELEELA,2025-06-02,2026-11-27,THELEELA,listed (trading),,,NSE bhavcopy
+INE152A01029,THERMAX,2014-08-01,2026-11-27,THERMAX,listed (trading),,,NSE bhavcopy
+INE332A01027,THOMASCOOK,2014-08-01,2026-11-27,THOMASCOOK,listed (trading),,,NSE bhavcopy
+INE594H01019,THYROCARE,2016-05-09,2026-11-27,THYROCARE,listed (trading),,,NSE bhavcopy
+INE133E01013,TI,2014-08-01,2026-11-27,TI,listed (trading),,,NSE bhavcopy
+INE974X01010,TIINDIA,2017-11-02,2026-11-27,TIINDIA,listed (trading),,,NSE bhavcopy
+INE508G01029,TIMETECHNO,2014-08-01,2026-11-27,TIMETECHNO,listed (trading),,,NSE bhavcopy
+,TATATIMKEN,,,TIMKEN,symbol change,2007-02-06,TIMKEN,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE325A01013,TIMKEN,2014-08-01,2026-11-27,TIMKEN,listed (trading),,,NSE bhavcopy
+INE716B01011,TIPSINDLTD,2014-08-01,2023-04-20,TIPSMUSIC,ISIN change (same ticker continues),2023-04-20,TIPSINDLTD,NSE bhavcopy ISIN continuity
+INE716B01029,TIPSINDLTD,2023-04-21,2024-09-27,TIPSMUSIC,symbol change,2024-09-30,TIPSMUSIC,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE716B01029,TIPSMUSIC,2024-09-30,2026-11-27,TIPSMUSIC,listed (trading),,,NSE bhavcopy
+INE615H01012,TWL,2014-08-01,2015-04-23,TITAGARH,ISIN change (same ticker continues),2015-04-23,TWL,NSE bhavcopy ISIN continuity
+INE615H01020,TWL,2015-04-24,2023-06-16,TITAGARH,symbol change,2023-06-19,TITAGARH,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE615H01020,TITAGARH,2023-06-19,2026-11-27,TITAGARH,listed (trading),,,NSE bhavcopy
+INE280A01028,TITAN,2014-08-01,2026-11-27,TITAN,listed (trading),,,NSE bhavcopy
+INE668A01016,TMB,2022-09-15,2026-11-27,TMB,listed (trading),,,NSE bhavcopy
+,DUMMYTATAM,,,TMCV,demerger dummy (zero-price placeholder),2025-11-12,TMCV,manual/dummies.csv
+INE1TAE01010,TMCV,2025-11-12,2026-11-27,TMCV,listed (trading),,,NSE bhavcopy
+,TELCO,,,TMPV,symbol change,2003-12-26,TATAMOTORS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE155A01022,TATAMOTORS,2014-08-01,2025-10-23,TMPV,symbol change,2025-10-24,TMPV,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE155A01022,TMPV,2025-10-24,2026-11-27,TMPV,listed (trading),,,NSE bhavcopy
+INE107A01015,TNPL,2014-08-01,2026-11-27,TNPL,listed (trading),,,NSE bhavcopy
+INE685A01028,TORNTPHARM,2014-08-01,2026-11-27,TORNTPHARM,listed (trading),,,NSE bhavcopy
+INE813H01021,TORNTPOWER,2014-08-01,2026-11-27,TORNTPOWER,listed (trading),,,NSE bhavcopy
+INE103V01028,TRAVELFOOD,2025-07-14,2026-11-27,TRAVELFOOD,listed (trading),,,NSE bhavcopy
+INE040M01013,TREEHOUSE,2014-08-01,2026-11-27,TREEHOUSE,listed (trading),,,NSE bhavcopy
+,LAKME,,,TRENT,symbol change,2004-06-07,TRENT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE849A01012,TRENT,2014-08-01,2016-09-12,TRENT,ISIN change (same ticker continues),2016-09-12,TRENT,NSE bhavcopy ISIN continuity
+INE849A01020,TRENT,2016-09-14,2026-11-27,TRENT,listed (trading),,,NSE bhavcopy
+,ABSHEKINDS,,,TRIDENT,symbol change,2011-05-03,TRIDENT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE064C01014,TRIDENT,2014-08-01,2019-12-13,TRIDENT,ISIN change (same ticker continues),2019-12-13,TRIDENT,NSE bhavcopy ISIN continuity
+INE064C01022,TRIDENT,2019-12-16,2026-11-27,TRIDENT,listed (trading),,,NSE bhavcopy
+INE152M01016,TRITURBINE,2014-08-01,2026-11-27,TRITURBINE,listed (trading),,,NSE bhavcopy
+INE256C01024,TRIVENI,2014-08-01,2026-11-27,TRIVENI,listed (trading),,,NSE bhavcopy
+INE690A01010,TTKPRESTIG,2014-08-01,2021-12-14,TTKPRESTIG,ISIN change (same ticker continues),2021-12-14,TTKPRESTIG,NSE bhavcopy ISIN continuity
+INE690A01028,TTKPRESTIG,2021-12-15,2026-11-27,TTKPRESTIG,listed (trading),,,NSE bhavcopy
+,HUGHESTELE,,,TTML,symbol change,2003-06-25,TATATELSER,NSE symbolchange.csv / bhavcopy ISIN continuity
+,TATATELSER,,,TTML,symbol change,2005-01-14,TTML,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE517B01013,TTML,2014-08-01,2026-11-27,TTML,listed (trading),,,NSE bhavcopy
+INE149A01025,TUBEINVEST,2014-08-01,2017-08-23,TUBEINVEST,demerger-related exclusion (stock continued to trade until last trade date),2017-08-23,,https://www.niftyindices.com/Press_Release/ind_prs27042017.pdf ; NSE bhavcopy last trade date
+,GBN,,,TV18BRDCST,symbol change,2008-05-15,IBN18,NSE symbolchange.csv / bhavcopy ISIN continuity
+,IBN18,,,TV18BRDCST,symbol change,2011-07-19,TV18BRDCST,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE886H01027,TV18BRDCST,2014-08-01,2024-10-15,TV18BRDCST,merged into NETWORK18,2024-10-15,NETWORK18,manual/mergers.csv (TV18 Broadcast amalgamated into Network18 Media & Investments)
+INE105A01035,SUNCLAYLTD,2014-08-01,2023-08-09,TVSHLTD,symbol change,2023-08-10,TVSHLTD,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE105A01035,TVSHLTD,2023-08-10,2026-11-27,TVSHLTD,listed (trading),,,NSE bhavcopy
+,TVS-SUZUKI,,,TVSMOTOR,symbol change,2001-12-03,TVSMOTOR,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE494B01023,TVSMOTOR,2014-08-01,2026-11-27,TVSMOTOR,listed (trading),,,NSE bhavcopy
+INE395N01027,TVSSCS,2023-08-23,2026-11-27,TVSSCS,listed (trading),,,NSE bhavcopy
+,SRICHAKTYR,,,TVSSRICHAK,symbol change,2007-02-13,TVSSRICHAK,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE421C01016,TVSSRICHAK,2014-08-01,2026-11-27,TVSSRICHAK,listed (trading),,,NSE bhavcopy
+INE038F01029,TVTODAY,2014-08-01,2026-11-27,TVTODAY,listed (trading),,,NSE bhavcopy
+INE686F01025,UBL,2014-08-01,2026-11-27,UBL,listed (trading),,,NSE bhavcopy
+INE691A01018,UCOBANK,2014-08-01,2026-11-27,UCOBANK,listed (trading),,,NSE bhavcopy
+,FLEX,,,UFLEX,symbol change,2007-04-17,UFLEX,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE516A01017,UFLEX,2014-08-01,2026-11-27,UFLEX,listed (trading),,,NSE bhavcopy
+INE527H01019,UFO,2015-05-14,2026-11-27,UFO,listed (trading),,,NSE bhavcopy
+INE334L01012,UJJIVAN,2016-05-10,2024-05-02,UJJIVAN,merged into UJJIVANSFB,2024-05-02,UJJIVANSFB,manual/mergers.csv (Ujjivan Financial Services amalgamated into Ujjivan Small Finance Bank)
+INE551W01018,UJJIVANSFB,2019-12-12,2026-11-27,UJJIVANSFB,listed (trading),,,NSE bhavcopy
+INE481G01011,ULTRACEMCO,2014-08-01,2026-11-27,ULTRACEMCO,listed (trading),,,NSE bhavcopy
+INE351A01035,UNICHEMLAB,2014-08-01,2026-11-27,UNICHEMLAB,listed (trading),,,NSE bhavcopy
+INE692A01016,UNIONBANK,2014-08-01,2026-11-27,UNIONBANK,listed (trading),,,NSE bhavcopy
+INE854D01016,MCDOWELL-N,2014-08-01,2018-06-15,UNITDSPR,ISIN change (same ticker continues),2018-06-15,MCDOWELL-N,NSE bhavcopy ISIN continuity
+INE854D01024,MCDOWELL-N,2018-06-18,2024-06-06,UNITDSPR,symbol change,2024-06-07,UNITDSPR,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE854D01024,UNITDSPR,2024-06-07,2026-11-27,UNITDSPR,listed (trading),,,NSE bhavcopy
+INE694A01020,UNITECH,2014-08-01,2026-11-27,UNITECH,listed (trading),,,NSE bhavcopy
+INE695A01019,UNITEDBNK,2014-08-01,2020-03-20,UNITEDBNK,merged into PNB,2020-04-01,PNB,manual/mergers.csv (amalgamated into Punjab National Bank)
+INE405E01015,MINDAIND,2014-08-01,2016-09-12,UNOMINDA,ISIN change (same ticker continues),2016-09-12,MINDAIND,NSE bhavcopy ISIN continuity
+INE405E01023,MINDAIND,2016-09-14,2022-08-04,UNOMINDA,symbol change,2022-08-05,UNOMINDA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE405E01023,UNOMINDA,2022-08-05,2026-11-27,UNOMINDA,listed (trading),,,NSE bhavcopy
+,UNIPHOS,,,UPL,symbol change,2013-10-23,UPL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE628A01036,UPL,2014-08-01,2026-11-27,UPL,listed (trading),,,NSE bhavcopy
+INE0CAZ01013,URBANCO,2025-09-17,2026-11-27,URBANCO,listed (trading),,,NSE bhavcopy
+,USHABEL,,,USHAMART,symbol change,2004-10-20,USHAMART,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE228A01035,USHAMART,2014-08-01,2026-11-27,USHAMART,listed (trading),,,NSE bhavcopy
+INE094J01016,UTIAMC,2020-10-12,2026-11-27,UTIAMC,listed (trading),,,NSE bhavcopy
+INE699A01011,UTTAMSTL,2014-08-01,2022-10-17,UTTAMSTL,stopped trading (reason not stated in index notices),2022-10-17,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf ; NSE bhavcopy last trade date
+,VISHALRET,,,V2RETAIL,symbol change,2012-02-24,V2RETAIL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE945H01013,V2RETAIL,2014-08-01,2026-03-24,V2RETAIL,ISIN change (same ticker continues),2026-03-24,V2RETAIL,NSE bhavcopy ISIN continuity
+INE945H01021,V2RETAIL,2026-03-25,2026-11-27,V2RETAIL,listed (trading),,,NSE bhavcopy
+,VAIBHAVGEM,,,VAIBHAVGBL,symbol change,2012-12-24,VAIBHAVGBL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE884A01019,VAIBHAVGBL,2014-08-01,2021-05-07,VAIBHAVGBL,ISIN change (same ticker continues),2021-05-07,VAIBHAVGBL,NSE bhavcopy ISIN continuity
+INE884A01027,VAIBHAVGBL,2021-05-10,2026-11-27,VAIBHAVGBL,listed (trading),,,NSE bhavcopy
+,VAKRANSOFT,,,VAKRANGEE,symbol change,2013-11-27,VAKRANGEE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE051B01021,VAKRANGEE,2014-08-01,2026-11-27,VAKRANGEE,listed (trading),,,NSE bhavcopy
+INE565V01010,VALIANTORG,2020-10-05,2026-11-27,VALIANTORG,listed (trading),,,NSE bhavcopy
+,DUMMYVEDL1,,,VAML,demerger dummy (zero-price placeholder),2026-06-15,VAML,manual/dummies.csv
+INE1CDF01017,VAML,2026-06-15,2026-11-27,VAML,listed (trading),,,NSE bhavcopy
+INE665L01035,VARROC,2018-07-06,2026-11-27,VARROC,listed (trading),,,NSE bhavcopy
+INE200M01013,VBL,2016-11-08,2023-06-14,VBL,ISIN change (same ticker continues),2023-06-14,VBL,NSE bhavcopy ISIN continuity
+INE200M01021,VBL,2023-06-15,2024-09-11,VBL,ISIN change (same ticker continues),2024-09-11,VBL,NSE bhavcopy ISIN continuity
+INE200M01039,VBL,2024-09-12,2026-11-27,VBL,listed (trading),,,NSE bhavcopy
+,SESAGOA,,,VEDL,symbol change,2013-10-04,SSLT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE205A01025,SSLT,2014-08-01,2015-05-06,VEDL,symbol change,2015-05-07,VEDL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE205A01025,VEDL,2015-05-07,2026-11-27,VEDL,listed (trading),,,NSE bhavcopy
+,DUMMYVEDL2,,,VEDPOWER,demerger dummy (zero-price placeholder),2026-06-15,VEDPOWER,manual/dummies.csv
+INE694L01019,VEDPOWER,2026-06-15,2026-11-27,VEDPOWER,listed (trading),,,NSE bhavcopy
+INE484C01014,TIDEWATER,2014-08-01,2016-03-16,VEEDOL,ISIN change (same ticker continues),2016-03-16,TIDEWATER,NSE bhavcopy ISIN continuity
+INE484C01022,TIDEWATER,2016-03-17,2021-07-26,VEEDOL,ISIN change (same ticker continues),2021-07-26,TIDEWATER,NSE bhavcopy ISIN continuity
+INE484C01030,TIDEWATER,2021-07-27,2024-10-08,VEEDOL,symbol change,2024-10-09,VEEDOL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE484C01030,VEEDOL,2024-10-09,2026-11-27,VEEDOL,listed (trading),,,NSE bhavcopy
+,WESTHATCH,,,VENKEYS,symbol change,2003-09-17,VENKEYS,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE398A01010,VENKEYS,2014-08-01,2026-11-27,VENKEYS,listed (trading),,,NSE bhavcopy
+INE781S01027,VENTIVE,2024-12-30,2026-11-27,VENTIVE,listed (trading),,,NSE bhavcopy
+INE386A01015,VESUVIUS,2014-08-01,2025-06-09,VESUVIUS,ISIN change (same ticker continues),2025-06-09,VESUVIUS,NSE bhavcopy ISIN continuity
+INE386A01023,VESUVIUS,2025-06-10,2026-11-27,VESUVIUS,listed (trading),,,NSE bhavcopy
+INE951I01019,VGUARD,2014-08-01,2016-08-30,VGUARD,ISIN change (same ticker continues),2016-08-30,VGUARD,NSE bhavcopy ISIN continuity
+INE951I01027,VGUARD,2016-08-31,2026-11-27,VGUARD,listed (trading),,,NSE bhavcopy
+,VDOLEASE,,,VIDEOIND,symbol change,2004-09-21,VIDEOIND,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE703A01011,VIDEOIND,2014-08-01,2021-06-15,VIDEOIND,stopped trading (reason not stated in index notices),2021-06-15,,https://www.niftyindices.com/Press_Release/ind_prs06032018.pdf ; NSE bhavcopy last trade date
+INE043W01024,VIJAYA,2021-09-14,2026-11-27,VIJAYA,listed (trading),,,NSE bhavcopy
+INE705A01016,VIJAYABANK,2014-08-01,2019-03-07,VIJAYABANK,merged into BANKBARODA,2019-04-01,BANKBARODA,manual/mergers.csv (amalgamated into Bank of Baroda)
+INE410B01029,VINATIORGA,2014-08-01,2020-02-05,VINATIORGA,ISIN change (same ticker continues),2020-02-05,VINATIORGA,NSE bhavcopy ISIN continuity
+INE410B01037,VINATIORGA,2020-02-06,2026-11-27,VINATIORGA,listed (trading),,,NSE bhavcopy
+INE054A01027,VIPIND,2014-08-01,2026-11-27,VIPIND,listed (trading),,,NSE bhavcopy
+,DUMMYVEDL4,,,VISL,demerger dummy (zero-price placeholder),2026-06-15,VISL,manual/dummies.csv
+INE1CLE01013,VISL,2026-06-15,2026-11-27,VISL,listed (trading),,,NSE bhavcopy
+INE370E01029,VIVIDHA,2014-08-01,2026-11-27,VIVIDHA,listed (trading),,,NSE bhavcopy
+INE807F01027,SEQUENT,2016-03-10,2026-01-22,VIYASH,symbol change,2026-01-23,VIYASH,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE807F01027,VIYASH,2026-01-23,2026-11-27,VIYASH,listed (trading),,,NSE bhavcopy
+INE665J01013,VMART,2014-08-01,2026-11-27,VMART,listed (trading),,,NSE bhavcopy
+INE01EA01019,VMM,2024-12-18,2026-11-27,VMM,listed (trading),,,NSE bhavcopy
+,DUMMYVEDL3,,,VOGL,demerger dummy (zero-price placeholder),2026-06-15,VOGL,manual/dummies.csv
+INE704J01044,VOGL,2026-06-15,2026-11-27,VOGL,listed (trading),,,NSE bhavcopy
+INE540H01012,VOLTAMP,2014-08-01,2026-11-27,VOLTAMP,listed (trading),,,NSE bhavcopy
+INE226A01021,VOLTAS,2014-08-01,2026-11-27,VOLTAS,listed (trading),,,NSE bhavcopy
+INE366I01010,VRLLOG,2015-04-30,2026-11-27,VRLLOG,listed (trading),,,NSE bhavcopy
+INE710A01016,VSTIND,2014-08-01,2026-11-27,VSTIND,listed (trading),,,NSE bhavcopy
+,MAHAVIRSPG,,,VTL,symbol change,2006-10-11,VTL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE825A01012,VTL,2014-08-01,2022-03-24,VTL,ISIN change (same ticker continues),2022-03-24,VTL,NSE bhavcopy ISIN continuity
+INE825A01020,VTL,2022-03-25,2026-11-27,VTL,listed (trading),,,NSE bhavcopy
+INE377N01017,WAAREEENER,2024-10-28,2026-11-27,WAAREEENER,listed (trading),,,NSE bhavcopy
+,VATECH,,,WABAG,symbol change,2010-12-15,WABAG,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE956G01038,WABAG,2014-08-01,2026-11-27,WABAG,listed (trading),,,NSE bhavcopy
+,WELGUJ,,,WELCORP,symbol change,2010-05-17,WELCORP,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE191B01025,WELCORP,2014-08-01,2026-11-27,WELCORP,listed (trading),,,NSE bhavcopy
+,MSKPROJ,,,WELENT,symbol change,2011-01-04,WELPROJ,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE625G01013,WELPROJ,2014-08-01,2015-06-23,WELENT,symbol change,2015-06-24,WELENT,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE625G01013,WELENT,2015-06-24,2026-11-27,WELENT,listed (trading),,,NSE bhavcopy
+INE192B01023,WELSPUNIND,2014-08-01,2016-03-21,WELSPUNLIV,ISIN change (same ticker continues),2016-03-21,WELSPUNIND,NSE bhavcopy ISIN continuity
+INE192B01031,WELSPUNIND,2016-03-22,2023-12-13,WELSPUNLIV,symbol change,2023-12-14,WELSPUNLIV,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE192B01031,WELSPUNLIV,2023-12-14,2026-11-27,WELSPUNLIV,listed (trading),,,NSE bhavcopy
+INE274F01020,WESTLIFE,2019-08-19,2026-11-27,WESTLIFE,listed (trading),,,NSE bhavcopy
+INE085001019,WEWORK,2025-10-10,2026-11-27,WEWORK,listed (trading),,,NSE bhavcopy
+INE715A01015,WHEELS,2014-08-01,2026-11-27,WHEELS,listed (trading),,,NSE bhavcopy
+INE716A01013,WHIRLPOOL,2014-08-01,2026-11-27,WHIRLPOOL,listed (trading),,,NSE bhavcopy
+INE974C01022,JUMPNET,2019-08-19,2021-12-21,WINPRO,symbol change,2021-12-22,WINPRO,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE974C01022,WINPRO,2021-12-22,2023-04-28,WINPRO,stopped trading (reason not stated in index notices),2023-04-28,,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf ; NSE bhavcopy last trade date
+INE075A01022,WIPRO,2014-08-01,2026-11-27,WIPRO,listed (trading),,,NSE bhavcopy
+INE049B01025,WOCKPHARMA,2014-08-01,2026-11-27,WOCKPHARMA,listed (trading),,,NSE bhavcopy
+INE066O01014,WONDERLA,2014-08-01,2026-11-27,WONDERLA,listed (trading),,,NSE bhavcopy
+INE0JO301016,YATHARTH,2023-08-07,2026-11-27,YATHARTH,listed (trading),,,NSE bhavcopy
+INE528G01019,YESBANK,2014-08-01,2017-09-21,YESBANK,ISIN change (same ticker continues),2017-09-21,YESBANK,NSE bhavcopy ISIN continuity
+INE528G01027,YESBANK,2017-09-22,2020-03-13,YESBANK,ISIN change (same ticker continues),2020-03-13,YESBANK,NSE bhavcopy ISIN continuity
+INE528G01035,YESBANK,2020-03-16,2026-11-27,YESBANK,listed (trading),,,NSE bhavcopy
+,ZEETELE,,,ZEEL,symbol change,2007-02-28,ZEEL,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE256A01028,ZEEL,2014-08-01,2026-11-27,ZEEL,listed (trading),,,NSE bhavcopy
+INE565L01011,ZEELEARN,2014-08-01,2026-11-27,ZEELEARN,listed (trading),,,NSE bhavcopy
+,ZEENEWS,,,ZEEMEDIA,symbol change,2013-07-30,ZEEMEDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE966H01019,ZEEMEDIA,2014-08-01,2026-11-27,ZEEMEDIA,listed (trading),,,NSE bhavcopy
+,FUJITSICIM,,,ZENSARTECH,symbol change,2004-03-04,ZENSARTECH,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE520A01019,ZENSARTECH,2014-08-01,2018-09-07,ZENSARTECH,ISIN change (same ticker continues),2018-09-07,ZENSARTECH,NSE bhavcopy ISIN continuity
+INE520A01027,ZENSARTECH,2018-09-10,2026-11-27,ZENSARTECH,listed (trading),,,NSE bhavcopy
+INE251B01027,ZENTEC,2015-03-30,2026-11-27,ZENTEC,listed (trading),,,NSE bhavcopy
+,WABCO-TVS,,,ZFCVINDIA,symbol change,2011-09-06,WABCOINDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE342J01019,WABCOINDIA,2014-08-01,2022-03-31,ZFCVINDIA,symbol change,2022-04-01,ZFCVINDIA,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE342J01019,ZFCVINDIA,2022-04-01,2026-11-27,ZFCVINDIA,listed (trading),,,NSE bhavcopy
+INE010B01019,CADILAHC,2014-08-01,2015-10-06,ZYDUSLIFE,ISIN change (same ticker continues),2015-10-06,CADILAHC,NSE bhavcopy ISIN continuity
+INE010B01027,CADILAHC,2015-10-07,2022-03-04,ZYDUSLIFE,symbol change,2022-03-07,ZYDUSLIFE,NSE symbolchange.csv / bhavcopy ISIN continuity
+INE010B01027,ZYDUSLIFE,2022-03-07,2026-11-27,ZYDUSLIFE,listed (trading),,,NSE bhavcopy
+INE768C01010,ZYDUSWELL,2014-08-01,2025-09-17,ZYDUSWELL,ISIN change (same ticker continues),2025-09-17,ZYDUSWELL,NSE bhavcopy ISIN continuity
+INE768C01028,ZYDUSWELL,2025-09-18,2026-11-27,ZYDUSWELL,listed (trading),,,NSE bhavcopy

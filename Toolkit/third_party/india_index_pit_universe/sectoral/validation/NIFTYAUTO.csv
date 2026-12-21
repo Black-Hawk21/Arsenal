@@ -1,0 +1,11 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYAUTO,2014-07-09 14:57,2014-07-09,http://nseindia.com/content/indices/ind_cnxautolist.csv,15,15,MATCH,0,,,
+NIFTYAUTO,2018-01-28 14:12,2018-01-28,http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv,16,16,MATCH,0,,,
+NIFTYAUTO,2018-01-29 03:30,2018-01-29,http://niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv,16,16,MATCH,0,,,
+NIFTYAUTO,2018-04-01 03:49,2018-04-01,http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv,16,16,MATCH,0,,,
+NIFTYAUTO,2018-06-02 09:58,2018-06-02,http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv,16,16,MATCH,0,,,
+NIFTYAUTO,2018-06-03 21:33,2018-06-03,http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv,16,16,MATCH,0,,,
+NIFTYAUTO,2018-08-03 20:31,2018-08-03,http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv,16,16,MATCH,0,,,
+NIFTYAUTO,2018-10-03 20:52,2018-10-03,http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv,16,16,MATCH,0,,,
+NIFTYAUTO,2023-08-13 04:19,2023-08-13,https://www.niftyindices.com/IndexConstituent/ind_niftyautolist.csv,15,15,MATCH,0,,,
+NIFTYAUTO,2024-05-24 16:55,2024-05-24,https://niftyindices.com/IndexConstituent/ind_niftyautolist.csv,16,16,MATCH,0,,,

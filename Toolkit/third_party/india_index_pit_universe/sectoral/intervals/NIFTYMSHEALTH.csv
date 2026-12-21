@@ -1,0 +1,50 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+ABBOTINDIA,ABBOTINDIA,2022-08-03,,Abbott India Ltd.,True
+AJANTPHARM,AJANTPHARM,2022-08-03,,Ajanta Pharmaceuticals Ltd.,True
+ALKEM,ALKEM,2022-08-03,,Alkem Laboratories Ltd.,True
+APLLTD,APLLTD,2022-08-03,2025-09-30,Alembic Pharmaceuticals Ltd.,True
+AUROPHARMA,AUROPHARMA,2022-08-03,,Aurobindo Pharma Ltd.,True
+COHANCE,SUVENPHAR,2022-08-03,,Cohance Lifesciences Ltd.,True
+ERIS,ERIS,2022-08-03,2022-09-30,Eris Lifesciences Ltd.,True
+FORTIS,FORTIS,2022-08-03,,Fortis Healthcare Ltd.,True
+GLAXO,GLAXO,2022-08-03,,Glaxosmithkline Pharmaceuticals Ltd.,True
+GLENMARK,GLENMARK,2022-08-03,,Glenmark Pharmaceuticals Ltd.,True
+GRANULES,GRANULES,2022-08-03,,Granules India Ltd.,True
+IPCALAB,IPCALAB,2022-08-03,,Ipca Laboratories Ltd.,True
+JBCHEPHARM,JBCHEPHARM,2022-08-03,2026-07-17,J.B. Chemicals & Pharmaceuticals Ltd.,True
+JUBLPHARMA,JUBLPHARMA,2022-08-03,2023-09-29,Jubilant Pharmova Ltd.,True
+KIMS,KIMS,2022-08-03,,Krishna Institute of Medical Sciences Ltd.,True
+LALPATHLAB,LALPATHLAB,2022-08-03,,Dr. Lal Path Labs Ltd.,True
+LAURUSLABS,LAURUSLABS,2022-08-03,,Laurus Labs Ltd.,True
+MAXHEALTH,MAXHEALTH,2022-08-03,2025-09-30,Max Healthcare Institute Ltd.,True
+MEDPLUS,MEDPLUS,2022-08-03,2023-03-31,Medplus Health Services Ltd.,True
+METROPOLIS,METROPOLIS,2022-08-03,2025-03-28,Metropolis Healthcare Ltd.,True
+NATCOPHARM,NATCOPHARM,2022-08-03,,NATCO Pharma Ltd.,True
+NH,NH,2022-08-03,,Narayana Hrudayalaya Ltd.,True
+PFIZER,PFIZER,2022-08-03,2024-03-28,Pfizer Ltd.,True
+PGHL,PGHL,2022-08-03,2023-03-31,Procter & Gamble Health Ltd.,True
+POLYMED,POLYMED,2022-08-03,,Poly Medicure Ltd.,True
+SANOFI,SANOFI,2022-08-03,2025-03-28,Sanofi India Ltd.,True
+SOLARA,SOLARA,2022-08-03,2022-09-30,Solara Active Pharma Sciences Ltd.,True
+STAR,STAR,2022-08-03,2022-09-30,Strides Pharma Science Ltd.,True
+SYNGENE,SYNGENE,2022-08-03,,Syngene International Ltd.,True
+VIYASH,SEQUENT,2022-08-03,2022-09-30,Sequent Scientific Ltd.,True
+ASTERDM,ASTERDM,2022-09-30,2023-09-29,Aster DM Quality Care Ltd.,False
+LUPIN,LUPIN,2022-09-30,,Lupin Ltd.,False
+VIJAYA,VIJAYA,2022-09-30,2023-03-31,Vijaya Diagnostic Centre Ltd.,False
+ZYDUSLIFE,ZYDUSLIFE,2022-09-30,2023-09-29,Zydus Lifesciences Ltd.,False
+BIOCON,BIOCON,2023-03-31,,Biocon Ltd.,False
+GLAND,GLAND,2023-03-31,,Gland Pharma Ltd.,False
+PPLPHARMA,PPLPHARMA,2023-03-31,,Piramal Pharma Ltd.,False
+MANKIND,MANKIND,2023-09-29,,Mankind Pharma Ltd.,False
+MEDANTA,MEDANTA,2023-09-29,,Global Health Ltd.,False
+RAINBOW,RAINBOW,2023-09-29,2026-03-30,Rainbow Childrens Medicare Ltd.,False
+ASTERDM,ASTERDM,2024-03-28,,Aster DM Quality Care Ltd.,False
+SANOFICONR,DUMMYSANOF,2024-06-13,2024-09-23,Sanofi Consumer Healthcare spun off from Sanofi India,False
+NEULANDLAB,NEULANDLAB,2025-03-28,,Neuland Laboratories Ltd.,False
+PFIZER,PFIZER,2025-03-28,2026-09-30,Pfizer Ltd.,False
+ONESOURCE,ONESOURCE,2025-09-30,,Onesource Specialty Pharma Ltd.,False
+WOCKPHARMA,WOCKPHARMA,2025-09-30,,Wockhardt Ltd.,False
+SAILIFE,SAILIFE,2026-03-30,,Sai Life Sciences Ltd.,False
+ACUTAAS,ACUTAAS,2026-07-17,,Acutaas Chemicals Ltd.,False
+ANTHEM,ANTHEM,2026-09-30,,Anthem Biosciences Ltd.,False

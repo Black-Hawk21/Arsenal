@@ -1,0 +1,42 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+AXISBANK,AXISBANK,2015-01-01,,Axis Bank Ltd.,True
+BAJAJFINSV,BAJAJFINSV,2015-01-01,,Bajaj Finserv Ltd.,True
+HDFC,HDFC,2015-01-01,2023-07-13,Housing Development Finance Corporation Ltd.,True
+HDFCBANK,HDFCBANK,2015-01-01,,HDFC Bank Ltd.,True
+ICICIBANK,ICICIBANK,2015-01-01,,ICICI Bank Ltd.,True
+IDFC,IDFC,2015-01-01,2015-05-29,IDFC Ltd.,True
+KOTAKBANK,KOTAKBANK,2015-01-01,,Kotak Mahindra Bank Ltd.,True
+LICHSGFIN,LICHSGFIN,2015-01-01,2018-04-02,LIC Housing Finance Ltd.,True
+M&MFIN,M&MFIN,2015-01-01,2022-03-31,Mahindra & Mahindra Financial Services Ltd.,True
+PFC,PFC,2015-01-01,,Power Finance Corporation Ltd.,True
+PNB,PNB,2015-01-01,2015-09-28,Punjab National Bank,True
+RECLTD,RECLTD,2015-01-01,,REC Ltd.,True
+RELCAPITAL,RELCAPITAL,2015-01-01,2016-04-01,Reliance Capital Ltd.,True
+SBIN,SBIN,2015-01-01,,State Bank of India,True
+SHRIRAMFIN,SRTRANSFIN,2015-01-01,,Shriram Finance Ltd.,True
+SUNDARMFIN,SUNDARMFIN,2015-05-29,2017-11-13,Sundaram Finance Ltd.,False
+BAJFINANCE,BAJFINANCE,2015-09-28,,Bajaj Finance Ltd.,False
+BAJAJHLDNG,BAJAJHLDNG,2016-04-01,2021-03-31,Bajaj Holdings & Investment Ltd.,False
+BHARATFIN,BHARATFIN,2017-11-13,2018-12-28,Bharat Financial Inclusion Ltd.,False
+EDELWEISS,EDELWEISS,2018-04-02,2020-06-26,Edelweiss Financial Services Ltd.,False
+GICRE,GICRE,2018-04-02,2018-09-28,General Insurance Corporation of India,False
+ICICILIFE,ICICIPRULI,2018-04-02,2026-03-30,ICICI Prudential Life Insurance Company Ltd.,False
+IIFL,IIFL,2018-04-02,2018-12-28,IIFL Holdings Ltd.,False
+MFSL,MFSL,2018-04-02,2019-03-29,Max Financial Services Ltd.,False
+SAMMAANCAP,IBULHSGFIN,2018-04-02,2020-06-26,Indiabulls Housing Finance Ltd.,False
+HDFCLIFE,HDFCLIFE,2018-09-28,,HDFC Life Insurance Company Ltd.,False
+CHOLAFIN,CHOLAFIN,2018-12-28,,Cholamandalam Investment and Finance Company Ltd.,False
+DHANI,IBVENTURES,2018-12-28,2019-09-27,Indiabulls Ventures Ltd.,False
+ICICIGI,ICICIGI,2019-03-29,,ICICI Lombard General Insurance Company Ltd.,False
+SBILIFE,SBILIFE,2019-09-27,,SBI Life Insurance Company Ltd.,False
+HDFCAMC,HDFCAMC,2020-06-26,2025-09-30,HDFC Asset Management Company Ltd.,False
+PEL,PEL,2020-06-26,2022-08-08,Piramal Enterprises Ltd.,False
+MUTHOOTFIN,MUTHOOTFIN,2021-03-31,,Muthoot Finance Ltd.,False
+SBICARD,SBICARD,2022-03-31,,SBI Cards and Payment Services Ltd.,False
+IEX,IEX,2022-08-08,2024-03-28,Indian Energy Exchange Ltd.,False
+LICHSGFIN,LICHSGFIN,2023-07-13,,LIC Housing Finance Ltd.,False
+IDFC,IDFC,2024-03-28,2024-10-10,IDFC Ltd.,False
+MCX,MCX,2024-10-10,2025-03-28,Multi Commodity Exchange of India Ltd.,False
+JIOFIN,JIOFIN,2025-03-28,,Jio Financial Services Ltd.,False
+BSE,BSE,2025-09-30,,BSE Ltd.,False
+MFSL,MFSL,2026-03-30,,Max Financial Services Ltd.,False

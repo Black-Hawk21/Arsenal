@@ -1,0 +1,11 @@
+raw/
+__pycache__/
+*.py[cod]
+*$py.class
+*.bak
+*.part
+.python-version
+.env
+.venv/
+venv/
+.DS_Store

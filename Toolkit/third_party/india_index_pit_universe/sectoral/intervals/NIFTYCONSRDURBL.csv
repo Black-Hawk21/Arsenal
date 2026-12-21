@@ -1,0 +1,25 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+BAJAJELEC,BAJAJELEC,2020-01-15,2020-06-26,Bajaj Electricals Ltd,True
+BATAINDIA,BATAINDIA,2020-01-15,,Bata India Ltd.,True
+BLUESTARCO,BLUESTARCO,2020-01-15,,Blue Star Ltd.,True
+CROMPTON,CROMPTON,2020-01-15,,Crompton Greaves Consumer Electricals Ltd.,True
+HAVELLS,HAVELLS,2020-01-15,,Havells India Ltd.,True
+ORIENTELEC,ORIENTELEC,2020-01-15,2024-03-28,Orient Electric Ltd.,True
+RAJESHEXPO,RAJESHEXPO,2020-01-15,2025-03-28,Rajesh Exports Ltd.,True
+RELAXO,RELAXO,2020-01-15,2024-03-28,Relaxo Footwears Ltd.,True
+SYMPHONY,SYMPHONY,2020-01-15,2021-03-31,Symphony Ltd.,True
+TITAN,TITAN,2020-01-15,,Titan Company Ltd.,True
+TTKPRESTIG,TTKPRESTIG,2020-01-15,2024-03-28,TTK Prestige Ltd.,True
+VGUARD,VGUARD,2020-01-15,2026-03-30,V-Guard Industries Ltd.,True
+VIPIND,VIPIND,2020-01-15,2021-03-31,V.I.P. Industries Ltd.,True
+VOLTAS,VOLTAS,2020-01-15,,Voltas Ltd.,True
+WHIRLPOOL,WHIRLPOOL,2020-01-15,,Whirlpool of India Ltd.,True
+DIXON,DIXON,2020-06-26,,Dixon Technologies (India) Ltd.,False
+AMBER,AMBER,2021-03-31,,Amber Enterprises India Ltd.,False
+KAJARIACER,KAJARIACER,2021-03-31,,Kajaria Ceramics Ltd.,False
+CENTURYPLY,CENTURYPLY,2024-03-28,2026-03-30,Century Plyboards (India) Ltd.,False
+CERA,CERA,2024-03-28,2026-03-30,Cera Sanitaryware Ltd,False
+KALYANKJIL,KALYANKJIL,2024-03-28,,Kalyan Jewellers India Ltd.,False
+PGEL,PGEL,2025-03-28,,PG Electroplast Ltd.,False
+LGEINDIA,LGEINDIA,2026-03-30,,LG Electronics India Ltd.,False
+THANGAMAYL,THANGAMAYL,2026-09-30,,Thangamayil Jewellery Ltd.,False

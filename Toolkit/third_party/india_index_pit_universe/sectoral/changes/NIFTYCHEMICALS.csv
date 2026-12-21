@@ -1,0 +1,7 @@
+effective_date,action,symbol,current_symbol,isin,company,source_url_or_file,notes,event_kind,bse_code
+2025-09-30,remove,EIDPARRY,EIDPARRY,INE126A01031,E.I.D. Parry (India) Ltd.,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,"Replacements in indices w.e.f. September 30, 2025",review/replacement,
+2025-09-30,remove,GNFC,GNFC,INE113A01013,Gujarat Narmada Valley Fertilizers and Chemicals Ltd.,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,"Replacements in indices w.e.f. September 30, 2025",review/replacement,
+2025-09-30,add,DEEPAKFERT,DEEPAKFERT,INE501A01019,Deepak Fertilisers & Petrochemicals Corp. Ltd.,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,"Replacements in indices w.e.f. September 30, 2025",review/replacement,
+2025-09-30,add,SWANENERGY,SWANCORP,INE665A01038,Swan Energy Ltd.,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,"Replacements in indices w.e.f. September 30, 2025",review/replacement,
+2026-09-30,remove,BAYERCROP,BAYERCROP,INE462A01022,Bayer Cropscience Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,add,JUBLINGREA,JUBLINGREA,INE0BY001018,Jubilant Ingrevia Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,

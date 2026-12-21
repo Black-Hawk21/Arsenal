@@ -1,0 +1,4343 @@
+{
+ "NIFTY50": {
+  "group": "broad",
+  "name": "NIFTY 50",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTY50_2026-12-02.csv",
+  "anchor_count": 50,
+  "start_count": 50,
+  "events": 80,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 31,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    50,
+    0
+   ],
+   [
+    "2016-04-01",
+    51,
+    1
+   ],
+   [
+    "2017-09-29",
+    50,
+    0
+   ],
+   [
+    "2023-07-20",
+    51,
+    1
+   ],
+   [
+    "2023-09-07",
+    50,
+    0
+   ],
+   [
+    "2025-01-06",
+    51,
+    1
+   ],
+   [
+    "2025-02-10",
+    50,
+    0
+   ],
+   [
+    "2025-10-14",
+    51,
+    1
+   ],
+   [
+    "2025-11-17",
+    50,
+    0
+   ],
+   [
+    "2025-12-05",
+    51,
+    1
+   ],
+   [
+    "2026-02-24",
+    50,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 33,
+   "STALE_FILE_MATCH": 2
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2014-07-09 15:00",
+    "date": "2014-07-09",
+    "url": "http://nseindia.com/content/indices/ind_niftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2014-08-04 08:38",
+    "date": "2014-08-04",
+    "url": "http://www.nseindia.com/content/indices/ind_niftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2014-11-05 13:19",
+    "date": "2014-11-05",
+    "url": "http://www.nseindia.com/content/indices/ind_niftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2015-01-18 05:21",
+    "date": "2015-01-18",
+    "url": "http://www.nseindia.com/content/indices/ind_niftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2015-03-25 13:21",
+    "date": "2015-03-25",
+    "url": "http://nseindia.com/content/indices/ind_niftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2015-05-19 13:26",
+    "date": "2015-05-19",
+    "url": "http://www.nseindia.com/content/indices/ind_niftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2015-10-01 12:13",
+    "date": "2015-10-01",
+    "url": "http://www.nseindia.com/content/indices/ind_niftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2016-01-16 15:01",
+    "date": "2016-01-16",
+    "url": "http://www.nseindia.com/content/indices/ind_niftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2016-03-04 14:28",
+    "date": "2016-03-04",
+    "url": "http://www.nseindia.com/content/indices/ind_niftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2016-03-10 10:33",
+    "date": "2016-03-10",
+    "url": "http://www.nseindia.com/content/indices/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2017-03-16 05:07",
+    "date": "2017-03-16",
+    "url": "https://www.nseindia.com/content/indices/ind_niftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 51,
+    "result": "STALE_FILE_MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "CAIRN PNB VEDL",
+    "in_reconstructed_not_snapshot": "AUROPHARMA EICHERMOT INDUSTOWER TATAMTRDVR",
+    "stale_matches_state_from": "2015-09-28"
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2017-10-16 14:01",
+    "date": "2017-10-16",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2017-10-17 19:20",
+    "date": "2017-10-17",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2017-10-25 05:27",
+    "date": "2017-10-25",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2018-01-28 08:30",
+    "date": "2018-01-28",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2018-03-29 20:57",
+    "date": "2018-03-29",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2018-05-30 15:47",
+    "date": "2018-05-30",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2018-07-30 17:29",
+    "date": "2018-07-30",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2018-09-29 16:06",
+    "date": "2018-09-29",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2018-10-28 06:51",
+    "date": "2018-10-28",
+    "url": "https://www.nseindia.com/content/indices/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2018-12-15 23:15",
+    "date": "2018-12-15",
+    "url": "https://www.nseindia.com/content/indices/ind_niftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "STALE_FILE_MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "ACC AMBUJACEM BANKBARODA BHEL BOSCHLTD CAIRN IDEA LUPIN PNB TATAPOWER",
+    "in_reconstructed_not_snapshot": "BAJAJFINSV BAJFINANCE EICHERMOT HINDPETRO INDUSTOWER IOC JSWSTEEL SAMMAANCAP TITAN UPL",
+    "stale_matches_state_from": "2015-09-28"
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2019-02-01 23:20",
+    "date": "2019-02-01",
+    "url": "http://niftyindices.com/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2019-12-18 23:13",
+    "date": "2019-12-18",
+    "url": "https://nseindia.com/content/indices/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2020-09-11 01:42",
+    "date": "2020-09-11",
+    "url": "https://www1.nseindia.com/content/indices/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2020-11-08 01:20",
+    "date": "2020-11-08",
+    "url": "https://www1.nseindia.com/content/indices/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2021-06-16 00:05",
+    "date": "2021-06-16",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2021-09-03 17:01",
+    "date": "2021-09-03",
+    "url": "https://archives.nseindia.com/content/indices/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2021-09-03 18:08",
+    "date": "2021-09-03",
+    "url": "https://archives.nseindia.com/content/indices/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2022-07-28 09:11",
+    "date": "2022-07-28",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2023-01-26 11:32",
+    "date": "2023-01-26",
+    "url": "https://archives.nseindia.com/content/indices/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2024-02-06 03:58",
+    "date": "2024-02-06",
+    "url": "https://archives.nseindia.com/content/indices/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2024-05-24 13:08",
+    "date": "2024-05-24",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2024-07-01 23:31",
+    "date": "2024-07-01",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2024-11-10 07:07",
+    "date": "2024-11-10",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY50",
+    "capture_ist": "2024-12-03 09:26",
+    "date": "2024-12-03",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "SENSEX": {
+  "group": "broad",
+  "name": "S&P BSE SENSEX / BSE SENSEX",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "manual/sensex_current.csv",
+  "anchor_count": 30,
+  "start_count": 30,
+  "events": 60,
+  "upcoming": 2,
+  "upcoming_events": [
+   {
+    "effective_date": "2026-12-21",
+    "action": "add",
+    "symbol": "SHRIRAMFIN",
+    "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261120-18/20261120-18.pdf"
+   },
+   {
+    "effective_date": "2026-12-21",
+    "action": "remove",
+    "symbol": "TRENT",
+    "source": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261120-18/20261120-18.pdf"
+   }
+  ],
+  "event_dates": 27,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    30,
+    0
+   ],
+   [
+    "2017-06-19",
+    31,
+    1
+   ],
+   [
+    "2019-12-23",
+    30,
+    0
+   ],
+   [
+    "2023-07-20",
+    31,
+    1
+   ],
+   [
+    "2023-09-01",
+    30,
+    0
+   ],
+   [
+    "2025-01-06",
+    31,
+    1
+   ],
+   [
+    "2025-02-05",
+    30,
+    0
+   ],
+   [
+    "2025-10-14",
+    31,
+    1
+   ],
+   [
+    "2025-11-17",
+    30,
+    0
+   ],
+   [
+    "2025-12-05",
+    31,
+    1
+   ],
+   [
+    "2026-02-24",
+    30,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYBANK": {
+  "group": "broad",
+  "name": "NIFTY BANK",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYBANK_2026-12-02.csv",
+  "anchor_count": 14,
+  "start_count": 12,
+  "events": 14,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 7,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    12,
+    0
+   ],
+   [
+    "2025-12-31",
+    14,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 15,
+   "MATCH_TIMING": 2
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2014-07-09 14:58",
+    "date": "2014-07-09",
+    "url": "http://nseindia.com/content/indices/ind_cnxbanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2015-03-25 07:35",
+    "date": "2015-03-25",
+    "url": "http://nseindia.com/content/indices/ind_cnxbanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2017-10-22 06:17",
+    "date": "2017-10-22",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2018-02-13 09:05",
+    "date": "2018-02-13",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2018-02-14 19:48",
+    "date": "2018-02-14",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2018-03-02 14:39",
+    "date": "2018-03-02",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2018-05-19 15:57",
+    "date": "2018-05-19",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2018-07-19 04:31",
+    "date": "2018-07-19",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2018-09-18 01:09",
+    "date": "2018-09-18",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2018-10-04 09:32",
+    "date": "2018-10-04",
+    "url": "https://www.nseindia.com/content/indices/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2018-10-09 19:19",
+    "date": "2018-10-09",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2018-11-17 23:02",
+    "date": "2018-11-17",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2023-08-12 21:57",
+    "date": "2023-08-12",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2023-08-13 00:22",
+    "date": "2023-08-13",
+    "url": "http://www.niftyindices.com/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2024-09-28 19:04",
+    "date": "2024-09-28",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH_TIMING",
+    "date_shift_days": 2,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2024-09-28 19:24",
+    "date": "2024-09-28",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH_TIMING",
+    "date_shift_days": 2,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYBANK",
+    "capture_ist": "2025-07-31 20:23",
+    "date": "2025-07-31",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftybanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYNEXT50": {
+  "group": "broad",
+  "name": "NIFTY NEXT 50",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYNEXT50_2026-12-02.csv",
+  "anchor_count": 50,
+  "start_count": 50,
+  "events": 306,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 40,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    50,
+    0
+   ],
+   [
+    "2025-04-07",
+    51,
+    1
+   ],
+   [
+    "2025-06-27",
+    50,
+    0
+   ],
+   [
+    "2026-04-30",
+    54,
+    4
+   ],
+   [
+    "2026-06-19",
+    52,
+    2
+   ],
+   [
+    "2026-06-23",
+    51,
+    1
+   ],
+   [
+    "2026-06-24",
+    50,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 15
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2015-03-17 16:03",
+    "date": "2015-03-17",
+    "url": "http://www.nseindia.com/content/indices/ind_jrniftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2015-11-19 16:17",
+    "date": "2015-11-19",
+    "url": "http://www.nseindia.com/content/indices/ind_jrniftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2016-03-04 08:44",
+    "date": "2016-03-04",
+    "url": "http://www.nseindia.com/content/indices/ind_jrniftylist.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2018-02-28 17:01",
+    "date": "2018-02-28",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2018-05-01 17:39",
+    "date": "2018-05-01",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2018-07-03 00:21",
+    "date": "2018-07-03",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2018-07-04 08:02",
+    "date": "2018-07-04",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2018-09-08 21:14",
+    "date": "2018-09-08",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2019-02-02 02:31",
+    "date": "2019-02-02",
+    "url": "http://niftyindices.com/IndexConstituent/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2021-11-14 01:48",
+    "date": "2021-11-14",
+    "url": "https://archives.nseindia.com/content/indices/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2023-08-13 02:31",
+    "date": "2023-08-13",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2025-01-19 11:19",
+    "date": "2025-01-19",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2025-07-15 19:30",
+    "date": "2025-07-15",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2025-09-15 04:25",
+    "date": "2025-09-15",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYNEXT50",
+    "capture_ist": "2025-10-23 03:58",
+    "date": "2025-10-23",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftynext50list.csv",
+    "snapshot_count": 50,
+    "reconstructed_count": 50,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTY100": {
+  "group": "broad",
+  "name": "NIFTY 100",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTY100_2026-12-02.csv",
+  "anchor_count": 100,
+  "start_count": 100,
+  "events": 278,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 49,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    100,
+    0
+   ],
+   [
+    "2016-04-01",
+    101,
+    1
+   ],
+   [
+    "2020-06-26",
+    100,
+    0
+   ],
+   [
+    "2023-07-20",
+    101,
+    1
+   ],
+   [
+    "2023-09-07",
+    100,
+    0
+   ],
+   [
+    "2023-09-29",
+    101,
+    1
+   ],
+   [
+    "2024-08-30",
+    100,
+    0
+   ],
+   [
+    "2025-01-06",
+    101,
+    1
+   ],
+   [
+    "2025-02-10",
+    100,
+    0
+   ],
+   [
+    "2025-04-07",
+    101,
+    1
+   ],
+   [
+    "2025-06-27",
+    100,
+    0
+   ],
+   [
+    "2025-10-14",
+    101,
+    1
+   ],
+   [
+    "2025-11-17",
+    100,
+    0
+   ],
+   [
+    "2025-12-05",
+    101,
+    1
+   ],
+   [
+    "2026-02-24",
+    100,
+    0
+   ],
+   [
+    "2026-04-30",
+    104,
+    4
+   ],
+   [
+    "2026-06-19",
+    102,
+    2
+   ],
+   [
+    "2026-06-23",
+    101,
+    1
+   ],
+   [
+    "2026-06-24",
+    100,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 10
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTY100",
+    "capture_ist": "2015-03-17 15:05",
+    "date": "2015-03-17",
+    "url": "http://www.nseindia.com/content/indices/ind_cnx100list.csv",
+    "snapshot_count": 100,
+    "reconstructed_count": 100,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY100",
+    "capture_ist": "2017-11-02 08:47",
+    "date": "2017-11-02",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty100list.csv",
+    "snapshot_count": 101,
+    "reconstructed_count": 101,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY100",
+    "capture_ist": "2018-06-03 21:38",
+    "date": "2018-06-03",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_nifty100list.csv",
+    "snapshot_count": 101,
+    "reconstructed_count": 101,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY100",
+    "capture_ist": "2018-08-03 20:23",
+    "date": "2018-08-03",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_nifty100list.csv",
+    "snapshot_count": 101,
+    "reconstructed_count": 101,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY100",
+    "capture_ist": "2018-10-09 21:41",
+    "date": "2018-10-09",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty100list.csv",
+    "snapshot_count": 101,
+    "reconstructed_count": 101,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY100",
+    "capture_ist": "2018-12-10 09:34",
+    "date": "2018-12-10",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty100list.csv",
+    "snapshot_count": 101,
+    "reconstructed_count": 101,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY100",
+    "capture_ist": "2019-02-01 22:15",
+    "date": "2019-02-01",
+    "url": "http://niftyindices.com/IndexConstituent/ind_nifty100list.csv",
+    "snapshot_count": 101,
+    "reconstructed_count": 101,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY100",
+    "capture_ist": "2019-05-17 11:34",
+    "date": "2019-05-17",
+    "url": "https://www.nseindia.com/content/indices/ind_nifty100list.csv",
+    "snapshot_count": 101,
+    "reconstructed_count": 101,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY100",
+    "capture_ist": "2023-08-03 13:05",
+    "date": "2023-08-03",
+    "url": "https://archives.nseindia.com/content/indices/ind_nifty100list.csv",
+    "snapshot_count": 101,
+    "reconstructed_count": 101,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY100",
+    "capture_ist": "2023-08-08 10:07",
+    "date": "2023-08-08",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty100list.csv",
+    "snapshot_count": 101,
+    "reconstructed_count": 101,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTY500": {
+  "group": "broad",
+  "name": "NIFTY 500",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTY500_2026-12-02.csv",
+  "anchor_count": 501,
+  "start_count": 500,
+  "events": 1471,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 104,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    500,
+    0
+   ],
+   [
+    "2016-04-01",
+    501,
+    1
+   ],
+   [
+    "2023-07-20",
+    502,
+    2
+   ],
+   [
+    "2023-09-07",
+    501,
+    1
+   ],
+   [
+    "2024-06-13",
+    502,
+    2
+   ],
+   [
+    "2024-07-11",
+    503,
+    3
+   ],
+   [
+    "2024-08-30",
+    502,
+    2
+   ],
+   [
+    "2024-09-17",
+    501,
+    1
+   ],
+   [
+    "2024-09-23",
+    500,
+    0
+   ],
+   [
+    "2025-01-06",
+    501,
+    1
+   ],
+   [
+    "2025-02-10",
+    500,
+    0
+   ],
+   [
+    "2025-04-07",
+    501,
+    1
+   ],
+   [
+    "2025-05-14",
+    502,
+    2
+   ],
+   [
+    "2025-05-22",
+    503,
+    3
+   ],
+   [
+    "2025-06-27",
+    501,
+    1
+   ],
+   [
+    "2025-07-10",
+    500,
+    0
+   ],
+   [
+    "2025-07-18",
+    501,
+    1
+   ],
+   [
+    "2025-10-14",
+    502,
+    2
+   ],
+   [
+    "2025-10-15",
+    503,
+    3
+   ],
+   [
+    "2025-11-17",
+    502,
+    2
+   ],
+   [
+    "2025-11-28",
+    501,
+    1
+   ],
+   [
+    "2025-12-05",
+    502,
+    2
+   ],
+   [
+    "2025-12-15",
+    501,
+    1
+   ],
+   [
+    "2026-02-24",
+    500,
+    0
+   ],
+   [
+    "2026-04-30",
+    504,
+    4
+   ],
+   [
+    "2026-06-19",
+    502,
+    2
+   ],
+   [
+    "2026-06-23",
+    501,
+    1
+   ],
+   [
+    "2026-06-24",
+    500,
+    0
+   ],
+   [
+    "2026-09-07",
+    501,
+    1
+   ]
+  ],
+  "validation": {
+   "MATCH": 11,
+   "STALE_FILE_MATCH": 1
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2014-07-09 19:48",
+    "date": "2014-07-09",
+    "url": "http://nseindia.com/content/indices/ind_cnx500list.csv",
+    "snapshot_count": 500,
+    "reconstructed_count": 500,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2015-03-25 16:51",
+    "date": "2015-03-25",
+    "url": "http://nseindia.com/content/indices/ind_cnx500list.csv",
+    "snapshot_count": 500,
+    "reconstructed_count": 500,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2018-10-04 16:26",
+    "date": "2018-10-04",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty500list.csv",
+    "snapshot_count": 501,
+    "reconstructed_count": 501,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2019-02-01 23:21",
+    "date": "2019-02-01",
+    "url": "http://niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+    "snapshot_count": 501,
+    "reconstructed_count": 501,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2020-07-25 19:50",
+    "date": "2020-07-25",
+    "url": "https://www1.nseindia.com/content/indices/ind_nifty500list.csv",
+    "snapshot_count": 501,
+    "reconstructed_count": 501,
+    "result": "STALE_FILE_MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "VEDL",
+    "in_reconstructed_not_snapshot": "SBICARD",
+    "stale_matches_state_from": "2020-06-26"
+   },
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2022-10-09 21:39",
+    "date": "2022-10-09",
+    "url": "https://archives.nseindia.com/content/indices/ind_nifty500list.csv",
+    "snapshot_count": 501,
+    "reconstructed_count": 501,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2024-02-08 05:09",
+    "date": "2024-02-08",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+    "snapshot_count": 501,
+    "reconstructed_count": 501,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2025-06-16 17:06",
+    "date": "2025-06-16",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+    "snapshot_count": 503,
+    "reconstructed_count": 503,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2025-08-16 05:23",
+    "date": "2025-08-16",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+    "snapshot_count": 501,
+    "reconstructed_count": 501,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2025-08-21 10:14",
+    "date": "2025-08-21",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+    "snapshot_count": 501,
+    "reconstructed_count": 501,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2026-01-07 10:31",
+    "date": "2026-01-07",
+    "url": "https://niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+    "snapshot_count": 501,
+    "reconstructed_count": 501,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTY500",
+    "capture_ist": "2026-05-02 17:10",
+    "date": "2026-05-02",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+    "snapshot_count": 504,
+    "reconstructed_count": 504,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYMIDCAP150": {
+  "group": "broad",
+  "name": "NIFTY MIDCAP 150",
+  "start": "2016-04-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYMIDCAP150_2026-12-02.csv",
+  "anchor_count": 150,
+  "start_count": 150,
+  "events": 638,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 40,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2016-04-01",
+    150,
+    0
+   ],
+   [
+    "2025-05-22",
+    151,
+    1
+   ],
+   [
+    "2025-06-27",
+    150,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 6
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYMIDCAP150",
+    "capture_ist": "2019-02-01 21:46",
+    "date": "2019-02-01",
+    "url": "http://niftyindices.com/IndexConstituent/ind_niftymidcap150list.csv",
+    "snapshot_count": 150,
+    "reconstructed_count": 150,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMIDCAP150",
+    "capture_ist": "2023-08-03 19:53",
+    "date": "2023-08-03",
+    "url": "https://archives.nseindia.com/content/indices/ind_niftymidcap150list.csv",
+    "snapshot_count": 150,
+    "reconstructed_count": 150,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMIDCAP150",
+    "capture_ist": "2023-08-08 12:37",
+    "date": "2023-08-08",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftymidcap150list.csv",
+    "snapshot_count": 150,
+    "reconstructed_count": 150,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMIDCAP150",
+    "capture_ist": "2023-08-12 22:04",
+    "date": "2023-08-12",
+    "url": "http://www.niftyindices.com/IndexConstituent/ind_niftymidcap150list.csv",
+    "snapshot_count": 150,
+    "reconstructed_count": 150,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMIDCAP150",
+    "capture_ist": "2026-09-15 20:36",
+    "date": "2026-09-15",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftymidcap150list.csv",
+    "snapshot_count": 150,
+    "reconstructed_count": 150,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMIDCAP150",
+    "capture_ist": "2026-10-25 20:42",
+    "date": "2026-10-25",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftymidcap150list.csv",
+    "snapshot_count": 150,
+    "reconstructed_count": 150,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYSMALLCAP250": {
+  "group": "broad",
+  "name": "NIFTY SMALLCAP 250",
+  "start": "2016-04-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYSMALLCAP250_2026-12-02.csv",
+  "anchor_count": 251,
+  "start_count": 250,
+  "events": 1381,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 70,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2016-04-01",
+    250,
+    0
+   ],
+   [
+    "2024-06-13",
+    251,
+    1
+   ],
+   [
+    "2024-07-11",
+    252,
+    2
+   ],
+   [
+    "2024-09-17",
+    251,
+    1
+   ],
+   [
+    "2024-09-23",
+    250,
+    0
+   ],
+   [
+    "2025-05-14",
+    251,
+    1
+   ],
+   [
+    "2025-07-10",
+    250,
+    0
+   ],
+   [
+    "2025-07-18",
+    251,
+    1
+   ],
+   [
+    "2025-10-15",
+    252,
+    2
+   ],
+   [
+    "2025-11-28",
+    251,
+    1
+   ],
+   [
+    "2025-12-15",
+    250,
+    0
+   ],
+   [
+    "2026-09-07",
+    251,
+    1
+   ]
+  ],
+  "validation": {
+   "MATCH": 5
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYSMALLCAP250",
+    "capture_ist": "2018-03-09 12:17",
+    "date": "2018-03-09",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftysmallcap250list.csv",
+    "snapshot_count": 250,
+    "reconstructed_count": 250,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYSMALLCAP250",
+    "capture_ist": "2019-02-02 05:56",
+    "date": "2019-02-02",
+    "url": "http://niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "snapshot_count": 250,
+    "reconstructed_count": 250,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYSMALLCAP250",
+    "capture_ist": "2024-07-08 06:26",
+    "date": "2024-07-08",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "snapshot_count": 251,
+    "reconstructed_count": 251,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYSMALLCAP250",
+    "capture_ist": "2026-09-08 22:10",
+    "date": "2026-09-08",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "snapshot_count": 251,
+    "reconstructed_count": 251,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYSMALLCAP250",
+    "capture_ist": "2026-10-12 20:46",
+    "date": "2026-10-12",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "snapshot_count": 251,
+    "reconstructed_count": 251,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYFINSERV": {
+  "group": "broad",
+  "name": "NIFTY FINANCIAL SERVICES",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYFINSERV_2026-12-02.csv",
+  "anchor_count": 20,
+  "start_count": 15,
+  "events": 47,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 19,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    15,
+    0
+   ],
+   [
+    "2018-04-02",
+    20,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 7,
+   "MATCH_TIMING": 1
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYFINSERV",
+    "capture_ist": "2014-07-09 14:57",
+    "date": "2014-07-09",
+    "url": "http://nseindia.com/content/indices/ind_cnxfinancelist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFINSERV",
+    "capture_ist": "2015-03-25 12:31",
+    "date": "2015-03-25",
+    "url": "http://nseindia.com/content/indices/ind_cnxfinancelist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFINSERV",
+    "capture_ist": "2017-11-13 15:31",
+    "date": "2017-11-13",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyfinancelist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH_TIMING",
+    "date_shift_days": -1,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFINSERV",
+    "capture_ist": "2018-01-29 03:39",
+    "date": "2018-01-29",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_niftyfinancelist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFINSERV",
+    "capture_ist": "2018-04-28 19:36",
+    "date": "2018-04-28",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyfinancelist.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFINSERV",
+    "capture_ist": "2019-02-02 10:46",
+    "date": "2019-02-02",
+    "url": "http://niftyindices.com/IndexConstituent/ind_niftyfinancelist.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFINSERV",
+    "capture_ist": "2019-04-23 23:45",
+    "date": "2019-04-23",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_niftyfinancelist.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFINSERV",
+    "capture_ist": "2023-07-31 14:25",
+    "date": "2023-07-31",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyfinancelist.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYIT": {
+  "group": "broad",
+  "name": "NIFTY IT",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYIT_2026-12-02.csv",
+  "anchor_count": 10,
+  "start_count": 20,
+  "events": 40,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 11,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    20,
+    0
+   ],
+   [
+    "2015-05-29",
+    10,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 11
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYIT",
+    "capture_ist": "2014-07-09 14:57",
+    "date": "2014-07-09",
+    "url": "http://nseindia.com/content/indices/ind_cnxitlist.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYIT",
+    "capture_ist": "2015-03-25 12:29",
+    "date": "2015-03-25",
+    "url": "http://nseindia.com/content/indices/ind_cnxitlist.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYIT",
+    "capture_ist": "2017-10-22 06:21",
+    "date": "2017-10-22",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyitlist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYIT",
+    "capture_ist": "2018-03-09 12:26",
+    "date": "2018-03-09",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyitlist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYIT",
+    "capture_ist": "2018-07-18 07:35",
+    "date": "2018-07-18",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyitlist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYIT",
+    "capture_ist": "2018-09-17 03:52",
+    "date": "2018-09-17",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyitlist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYIT",
+    "capture_ist": "2018-11-17 13:48",
+    "date": "2018-11-17",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyitlist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYIT",
+    "capture_ist": "2019-02-01 23:51",
+    "date": "2019-02-01",
+    "url": "http://niftyindices.com/IndexConstituent/ind_niftyitlist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYIT",
+    "capture_ist": "2023-08-12 16:39",
+    "date": "2023-08-12",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyitlist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYIT",
+    "capture_ist": "2025-11-28 22:04",
+    "date": "2025-11-28",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftyitlist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYIT",
+    "capture_ist": "2026-09-04 22:51",
+    "date": "2026-09-04",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyitlist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYAUTO": {
+  "group": "sectoral",
+  "name": "NIFTY AUTO",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYAUTO_2026-12-02.csv",
+  "anchor_count": 15,
+  "start_count": 15,
+  "events": 30,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 14,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    15,
+    0
+   ],
+   [
+    "2016-04-01",
+    16,
+    1
+   ],
+   [
+    "2019-03-29",
+    15,
+    0
+   ],
+   [
+    "2024-03-28",
+    16,
+    1
+   ],
+   [
+    "2024-08-30",
+    15,
+    0
+   ],
+   [
+    "2025-10-14",
+    16,
+    1
+   ],
+   [
+    "2025-11-17",
+    15,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 10
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYAUTO",
+    "capture_ist": "2014-07-09 14:57",
+    "date": "2014-07-09",
+    "url": "http://nseindia.com/content/indices/ind_cnxautolist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYAUTO",
+    "capture_ist": "2018-01-28 14:12",
+    "date": "2018-01-28",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv",
+    "snapshot_count": 16,
+    "reconstructed_count": 16,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYAUTO",
+    "capture_ist": "2018-01-29 03:30",
+    "date": "2018-01-29",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv",
+    "snapshot_count": 16,
+    "reconstructed_count": 16,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYAUTO",
+    "capture_ist": "2018-04-01 03:49",
+    "date": "2018-04-01",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv",
+    "snapshot_count": 16,
+    "reconstructed_count": 16,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYAUTO",
+    "capture_ist": "2018-06-02 09:58",
+    "date": "2018-06-02",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv",
+    "snapshot_count": 16,
+    "reconstructed_count": 16,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYAUTO",
+    "capture_ist": "2018-06-03 21:33",
+    "date": "2018-06-03",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv",
+    "snapshot_count": 16,
+    "reconstructed_count": 16,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYAUTO",
+    "capture_ist": "2018-08-03 20:31",
+    "date": "2018-08-03",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv",
+    "snapshot_count": 16,
+    "reconstructed_count": 16,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYAUTO",
+    "capture_ist": "2018-10-03 20:52",
+    "date": "2018-10-03",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyautolist.csv",
+    "snapshot_count": 16,
+    "reconstructed_count": 16,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYAUTO",
+    "capture_ist": "2023-08-13 04:19",
+    "date": "2023-08-13",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyautolist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYAUTO",
+    "capture_ist": "2024-05-24 16:55",
+    "date": "2024-05-24",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftyautolist.csv",
+    "snapshot_count": 16,
+    "reconstructed_count": 16,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYFMCG": {
+  "group": "sectoral",
+  "name": "NIFTY FMCG",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYFMCG_2026-12-02.csv",
+  "anchor_count": 15,
+  "start_count": 15,
+  "events": 22,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 11,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    15,
+    0
+   ],
+   [
+    "2025-01-06",
+    16,
+    1
+   ],
+   [
+    "2025-02-10",
+    15,
+    0
+   ],
+   [
+    "2025-12-05",
+    16,
+    1
+   ],
+   [
+    "2026-02-24",
+    15,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 7
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYFMCG",
+    "capture_ist": "2014-07-09 14:56",
+    "date": "2014-07-09",
+    "url": "http://nseindia.com/content/indices/ind_cnxfmcglist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFMCG",
+    "capture_ist": "2015-03-25 06:33",
+    "date": "2015-03-25",
+    "url": "http://nseindia.com/content/indices/ind_cnxfmcglist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFMCG",
+    "capture_ist": "2017-11-13 15:44",
+    "date": "2017-11-13",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyfmcglist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFMCG",
+    "capture_ist": "2018-03-02 14:21",
+    "date": "2018-03-02",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyfmcglist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFMCG",
+    "capture_ist": "2018-10-07 19:02",
+    "date": "2018-10-07",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyfmcglist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFMCG",
+    "capture_ist": "2019-02-01 19:31",
+    "date": "2019-02-01",
+    "url": "http://niftyindices.com/IndexConstituent/ind_niftyfmcglist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFMCG",
+    "capture_ist": "2023-08-13 02:58",
+    "date": "2023-08-13",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyfmcglist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYMEDIA": {
+  "group": "sectoral",
+  "name": "NIFTY MEDIA",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYMEDIA_2026-12-02.csv",
+  "anchor_count": 10,
+  "start_count": 11,
+  "events": 63,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 21,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    11,
+    0
+   ],
+   [
+    "2016-04-01",
+    15,
+    0
+   ],
+   [
+    "2019-12-27",
+    14,
+    0
+   ],
+   [
+    "2020-06-26",
+    10,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 8
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYMEDIA",
+    "capture_ist": "2014-07-09 09:41",
+    "date": "2014-07-09",
+    "url": "http://nseindia.com/content/indices/ind_cnxmedialist.csv",
+    "snapshot_count": 13,
+    "reconstructed_count": 13,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMEDIA",
+    "capture_ist": "2015-03-25 12:32",
+    "date": "2015-03-25",
+    "url": "http://nseindia.com/content/indices/ind_cnxmedialist.csv",
+    "snapshot_count": 11,
+    "reconstructed_count": 11,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMEDIA",
+    "capture_ist": "2017-11-13 15:45",
+    "date": "2017-11-13",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftymedialist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMEDIA",
+    "capture_ist": "2018-04-28 19:00",
+    "date": "2018-04-28",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftymedialist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMEDIA",
+    "capture_ist": "2018-09-03 04:31",
+    "date": "2018-09-03",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftymedialist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMEDIA",
+    "capture_ist": "2018-11-03 04:04",
+    "date": "2018-11-03",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftymedialist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMEDIA",
+    "capture_ist": "2019-02-02 14:48",
+    "date": "2019-02-02",
+    "url": "http://niftyindices.com/IndexConstituent/ind_niftymedialist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMEDIA",
+    "capture_ist": "2023-08-11 23:03",
+    "date": "2023-08-11",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftymedialist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYMETAL": {
+  "group": "sectoral",
+  "name": "NIFTY METAL",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYMETAL_2026-12-02.csv",
+  "anchor_count": 15,
+  "start_count": 15,
+  "events": 52,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 21,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    15,
+    0
+   ],
+   [
+    "2015-03-27",
+    14,
+    0
+   ],
+   [
+    "2015-09-28",
+    13,
+    0
+   ],
+   [
+    "2016-04-01",
+    15,
+    0
+   ],
+   [
+    "2026-04-30",
+    19,
+    4
+   ],
+   [
+    "2026-06-19",
+    17,
+    2
+   ],
+   [
+    "2026-06-23",
+    16,
+    1
+   ],
+   [
+    "2026-06-24",
+    15,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 8
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYMETAL",
+    "capture_ist": "2014-07-09 14:58",
+    "date": "2014-07-09",
+    "url": "http://nseindia.com/content/indices/ind_cnxmetallist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMETAL",
+    "capture_ist": "2015-03-25 07:32",
+    "date": "2015-03-25",
+    "url": "http://nseindia.com/content/indices/ind_cnxmetallist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMETAL",
+    "capture_ist": "2017-10-26 20:55",
+    "date": "2017-10-26",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftymetallist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMETAL",
+    "capture_ist": "2018-02-15 19:31",
+    "date": "2018-02-15",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftymetallist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMETAL",
+    "capture_ist": "2019-01-11 00:45",
+    "date": "2019-01-11",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_niftymetallist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMETAL",
+    "capture_ist": "2023-08-11 23:34",
+    "date": "2023-08-11",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftymetallist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMETAL",
+    "capture_ist": "2023-08-13 07:53",
+    "date": "2023-08-13",
+    "url": "http://www.niftyindices.com/IndexConstituent/ind_niftymetallist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYMETAL",
+    "capture_ist": "2026-03-12 12:42",
+    "date": "2026-03-12",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftymetallist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYPHARMA": {
+  "group": "sectoral",
+  "name": "NIFTY PHARMA",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYPHARMA_2026-12-02.csv",
+  "anchor_count": 20,
+  "start_count": 10,
+  "events": 34,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 10,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    10,
+    0
+   ],
+   [
+    "2021-09-30",
+    20,
+    0
+   ],
+   [
+    "2024-06-13",
+    21,
+    1
+   ],
+   [
+    "2024-09-23",
+    20,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 7
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYPHARMA",
+    "capture_ist": "2014-07-09 09:26",
+    "date": "2014-07-09",
+    "url": "http://nseindia.com/content/indices/ind_cnxpharmalist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPHARMA",
+    "capture_ist": "2015-03-25 08:04",
+    "date": "2015-03-25",
+    "url": "http://nseindia.com/content/indices/ind_cnxpharmalist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPHARMA",
+    "capture_ist": "2018-02-15 19:34",
+    "date": "2018-02-15",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftypharmalist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPHARMA",
+    "capture_ist": "2018-04-28 02:29",
+    "date": "2018-04-28",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftypharmalist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPHARMA",
+    "capture_ist": "2018-07-23 06:00",
+    "date": "2018-07-23",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftypharmalist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPHARMA",
+    "capture_ist": "2018-09-22 07:28",
+    "date": "2018-09-22",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftypharmalist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPHARMA",
+    "capture_ist": "2023-08-13 12:45",
+    "date": "2023-08-13",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftypharmalist.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYPSUBANK": {
+  "group": "sectoral",
+  "name": "NIFTY PSU BANK",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYPSUBANK_2026-12-02.csv",
+  "anchor_count": 12,
+  "start_count": 12,
+  "events": 20,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 9,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    12,
+    0
+   ],
+   [
+    "2016-09-30",
+    11,
+    0
+   ],
+   [
+    "2017-09-29",
+    12,
+    0
+   ],
+   [
+    "2019-12-27",
+    13,
+    0
+   ],
+   [
+    "2020-06-26",
+    12,
+    0
+   ],
+   [
+    "2021-03-31",
+    13,
+    0
+   ],
+   [
+    "2022-03-31",
+    12,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 7
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYPSUBANK",
+    "capture_ist": "2017-11-13 16:19",
+    "date": "2017-11-13",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftypsubanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPSUBANK",
+    "capture_ist": "2018-02-13 09:06",
+    "date": "2018-02-13",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftypsubanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPSUBANK",
+    "capture_ist": "2018-02-14 19:48",
+    "date": "2018-02-14",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftypsubanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPSUBANK",
+    "capture_ist": "2019-02-02 03:48",
+    "date": "2019-02-02",
+    "url": "http://niftyindices.com/IndexConstituent/ind_niftypsubanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPSUBANK",
+    "capture_ist": "2019-03-12 19:40",
+    "date": "2019-03-12",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_niftypsubanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPSUBANK",
+    "capture_ist": "2023-08-09 04:44",
+    "date": "2023-08-09",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftypsubanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPSUBANK",
+    "capture_ist": "2023-08-12 22:03",
+    "date": "2023-08-12",
+    "url": "http://www.niftyindices.com/IndexConstituent/ind_niftypsubanklist.csv",
+    "snapshot_count": 12,
+    "reconstructed_count": 12,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYPVTBANK": {
+  "group": "sectoral",
+  "name": "NIFTY PRIVATE BANK",
+  "start": "2016-01-05",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYPVTBANK_2026-12-02.csv",
+  "anchor_count": 10,
+  "start_count": 10,
+  "events": 20,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 9,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2016-01-05",
+    10,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 5
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYPVTBANK",
+    "capture_ist": "2017-11-13 15:46",
+    "date": "2017-11-13",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty_privatebanklist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPVTBANK",
+    "capture_ist": "2018-02-15 19:34",
+    "date": "2018-02-15",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty_privatebanklist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPVTBANK",
+    "capture_ist": "2018-09-03 04:33",
+    "date": "2018-09-03",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty_privatebanklist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPVTBANK",
+    "capture_ist": "2019-02-02 02:34",
+    "date": "2019-02-02",
+    "url": "http://niftyindices.com/IndexConstituent/ind_nifty_privatebanklist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYPVTBANK",
+    "capture_ist": "2023-08-09 06:53",
+    "date": "2023-08-09",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty_privatebanklist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYREALTY": {
+  "group": "sectoral",
+  "name": "NIFTY REALTY",
+  "start": "2015-01-01",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYREALTY_2026-12-02.csv",
+  "anchor_count": 10,
+  "start_count": 10,
+  "events": 28,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 15,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2015-01-01",
+    10,
+    0
+   ],
+   [
+    "2025-05-14",
+    11,
+    1
+   ],
+   [
+    "2025-07-10",
+    10,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 9
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYREALTY",
+    "capture_ist": "2014-07-09 09:35",
+    "date": "2014-07-09",
+    "url": "http://nseindia.com/content/indices/ind_cnxrealtylist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYREALTY",
+    "capture_ist": "2015-03-25 08:09",
+    "date": "2015-03-25",
+    "url": "http://nseindia.com/content/indices/ind_cnxrealtylist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYREALTY",
+    "capture_ist": "2017-11-13 15:56",
+    "date": "2017-11-13",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyrealtylist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYREALTY",
+    "capture_ist": "2018-09-04 03:19",
+    "date": "2018-09-04",
+    "url": "http://www.niftyindices.com:80/IndexConstituent/ind_niftyrealtylist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYREALTY",
+    "capture_ist": "2019-02-01 22:33",
+    "date": "2019-02-01",
+    "url": "http://niftyindices.com/IndexConstituent/ind_niftyrealtylist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYREALTY",
+    "capture_ist": "2019-03-26 05:55",
+    "date": "2019-03-26",
+    "url": "http://niftyindices.com:80/IndexConstituent/ind_niftyrealtylist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYREALTY",
+    "capture_ist": "2023-08-11 18:33",
+    "date": "2023-08-11",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyrealtylist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYREALTY",
+    "capture_ist": "2023-08-12 22:05",
+    "date": "2023-08-12",
+    "url": "http://www.niftyindices.com/IndexConstituent/ind_niftyrealtylist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYREALTY",
+    "capture_ist": "2024-04-14 02:17",
+    "date": "2024-04-14",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftyrealtylist.csv",
+    "snapshot_count": 10,
+    "reconstructed_count": 10,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYHEALTHCARE": {
+  "group": "sectoral",
+  "name": "NIFTY HEALTHCARE",
+  "start": "2020-11-18",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYHEALTHCARE_2026-12-02.csv",
+  "anchor_count": 20,
+  "start_count": 20,
+  "events": 28,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 8,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2020-11-18",
+    20,
+    0
+   ]
+  ],
+  "validation": {
+   "STALE_FILE_MATCH": 1,
+   "MATCH": 2
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYHEALTHCARE",
+    "capture_ist": "2021-05-25 13:02",
+    "date": "2021-05-25",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyhealthcarelist.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "STALE_FILE_MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "GLAXO",
+    "in_reconstructed_not_snapshot": "LAURUSLABS",
+    "stale_matches_state_from": "2020-11-18"
+   },
+   {
+    "index": "NIFTYHEALTHCARE",
+    "capture_ist": "2023-08-13 09:02",
+    "date": "2023-08-13",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyhealthcarelist.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYHEALTHCARE",
+    "capture_ist": "2025-01-05 05:43",
+    "date": "2025-01-05",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftyhealthcarelist.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYCONSRDURBL": {
+  "group": "sectoral",
+  "name": "NIFTY CONSUMER DURABLES",
+  "start": "2020-01-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYCONSRDURBL_2026-12-02.csv",
+  "anchor_count": 14,
+  "start_count": 15,
+  "events": 19,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 6,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2020-01-15",
+    15,
+    0
+   ],
+   [
+    "2026-03-30",
+    13,
+    0
+   ],
+   [
+    "2026-09-30",
+    14,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 2
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYCONSRDURBL",
+    "capture_ist": "2023-08-10 05:59",
+    "date": "2023-08-10",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyconsumerdurableslist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYCONSRDURBL",
+    "capture_ist": "2025-02-18 13:15",
+    "date": "2025-02-18",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftyconsumerdurableslist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYOILGAS": {
+  "group": "sectoral",
+  "name": "NIFTY OIL & GAS",
+  "start": "2020-01-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYOILGAS_2026-12-02.csv",
+  "anchor_count": 15,
+  "start_count": 15,
+  "events": 12,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 7,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2020-01-15",
+    15,
+    0
+   ],
+   [
+    "2023-07-20",
+    16,
+    1
+   ],
+   [
+    "2023-09-07",
+    15,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 2
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYOILGAS",
+    "capture_ist": "2023-08-09 03:24",
+    "date": "2023-08-09",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyoilgaslist.csv",
+    "snapshot_count": 16,
+    "reconstructed_count": 16,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYOILGAS",
+    "capture_ist": "2025-04-07 11:58",
+    "date": "2025-04-07",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftyoilgaslist.csv",
+    "snapshot_count": 15,
+    "reconstructed_count": 15,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYFINSRV2550": {
+  "group": "sectoral",
+  "name": "NIFTY FINANCIAL SERVICES 25/50",
+  "start": "2020-05-20",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYFINSRV2550_2026-12-02.csv",
+  "anchor_count": 20,
+  "start_count": 20,
+  "events": 22,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 10,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2020-05-20",
+    20,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 2
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYFINSRV2550",
+    "capture_ist": "2023-08-12 04:31",
+    "date": "2023-08-12",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyfinancialservices25-50list.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYFINSRV2550",
+    "capture_ist": "2025-02-20 15:49",
+    "date": "2025-02-20",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftyfinancialservices25-50list.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYFINEXBANK": {
+  "group": "sectoral",
+  "name": "NIFTY FINANCIAL SERVICES EX-BANK",
+  "start": "2022-02-02",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYFINEXBANK_2026-12-02.csv",
+  "anchor_count": 30,
+  "start_count": 30,
+  "events": 40,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 12,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2022-02-02",
+    30,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 1
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYFINEXBANK",
+    "capture_ist": "2026-03-11 19:12",
+    "date": "2026-03-11",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyfinancialservicesexbank_list.csv",
+    "snapshot_count": 30,
+    "reconstructed_count": 30,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYMSFINSERV": {
+  "group": "sectoral",
+  "name": "NIFTY MIDSMALL FINANCIAL SERVICES",
+  "start": "2022-08-03",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYMSFINSERV_2026-12-02.csv",
+  "anchor_count": 30,
+  "start_count": 30,
+  "events": 58,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 11,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2022-08-03",
+    30,
+    0
+   ]
+  ],
+  "validation": {
+   "STALE_FILE_MATCH": 1
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYMSFINSERV",
+    "capture_ist": "2023-08-12 07:16",
+    "date": "2023-08-12",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftymidsmallfinancailservice_list.csv",
+    "snapshot_count": 30,
+    "reconstructed_count": 30,
+    "result": "STALE_FILE_MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "BSE CANBK CANFINHOME NAM-INDIA SAMMAANCAP SRTRANSFIN",
+    "in_reconstructed_not_snapshot": "BANDHANBNK PAYTM PEL PNB POONAWALLA SHRIRAMFIN",
+    "stale_matches_state_from": "2022-08-03"
+   }
+  ]
+ },
+ "NIFTYMSITTELE": {
+  "group": "sectoral",
+  "name": "NIFTY MIDSMALL IT & TELECOM",
+  "start": "2022-08-03",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYMSITTELE_2026-12-02.csv",
+  "anchor_count": 20,
+  "start_count": 20,
+  "events": 26,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 9,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2022-08-03",
+    20,
+    0
+   ]
+  ],
+  "validation": {
+   "STALE_FILE_MATCH": 1
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYMSITTELE",
+    "capture_ist": "2023-08-10 21:00",
+    "date": "2023-08-10",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftymidsmallitAndtelecom_list.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "STALE_FILE_MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "FSL MASTEK STLTECH ZENSARTECH",
+    "in_reconstructed_not_snapshot": "AFFLE TANLA TEJASNET TTML",
+    "stale_matches_state_from": "2022-08-03"
+   }
+  ]
+ },
+ "NIFTYMSHEALTH": {
+  "group": "sectoral",
+  "name": "NIFTY MIDSMALL HEALTHCARE",
+  "start": "2022-08-03",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYMSHEALTH_2026-12-02.csv",
+  "anchor_count": 30,
+  "start_count": 30,
+  "events": 38,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 11,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2022-08-03",
+    30,
+    0
+   ],
+   [
+    "2024-06-13",
+    31,
+    1
+   ],
+   [
+    "2024-09-23",
+    30,
+    0
+   ]
+  ],
+  "validation": {
+   "STALE_FILE_MATCH": 1,
+   "MATCH": 1
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYMSHEALTH",
+    "capture_ist": "2023-08-11 20:46",
+    "date": "2023-08-11",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftymidsmallhealthcare_list.csv",
+    "snapshot_count": 30,
+    "reconstructed_count": 30,
+    "result": "STALE_FILE_MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "ERIS MEDPLUS PGHL SOLARA STAR VIYASH",
+    "in_reconstructed_not_snapshot": "ASTERDM BIOCON GLAND LUPIN PPLPHARMA ZYDUSLIFE",
+    "stale_matches_state_from": "2022-08-03"
+   },
+   {
+    "index": "NIFTYMSHEALTH",
+    "capture_ist": "2026-05-05 00:31",
+    "date": "2026-05-05",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftymidsmallhealthcare_list.csv",
+    "snapshot_count": 30,
+    "reconstructed_count": 30,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTY500HEALTH": {
+  "group": "sectoral",
+  "name": "NIFTY500 HEALTHCARE",
+  "start": "2025-06-25",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTY500HEALTH_2026-12-02.csv",
+  "anchor_count": 44,
+  "start_count": 48,
+  "events": 18,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 4,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2025-06-25",
+    48,
+    0
+   ],
+   [
+    "2025-09-30",
+    50,
+    0
+   ],
+   [
+    "2026-03-30",
+    49,
+    0
+   ],
+   [
+    "2026-07-17",
+    48,
+    0
+   ],
+   [
+    "2026-09-30",
+    44,
+    0
+   ]
+  ],
+  "validation": {
+   "STALE_FILE_MATCH": 1
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTY500HEALTH",
+    "capture_ist": "2026-03-11 18:48",
+    "date": "2026-03-11",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_nifty500Healthcare_list.csv",
+    "snapshot_count": 48,
+    "reconstructed_count": 50,
+    "result": "STALE_FILE_MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "ALIVUS",
+    "in_reconstructed_not_snapshot": "AGARWALEYE ONESOURCE WOCKPHARMA",
+    "stale_matches_state_from": "2025-06-25"
+   }
+  ]
+ },
+ "NIFTYCAPGOODS": {
+  "group": "sectoral",
+  "name": "NIFTY CAPITAL GOODS",
+  "start": "2026-06-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYCAPGOODS_2026-12-02.csv",
+  "anchor_count": 50,
+  "start_count": 50,
+  "events": 4,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 1,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-06-15",
+    50,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYCEMENT": {
+  "group": "sectoral",
+  "name": "NIFTY CEMENT",
+  "start": "2026-02-16",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYCEMENT_2026-12-02.csv",
+  "anchor_count": 12,
+  "start_count": 16,
+  "events": 4,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 1,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-02-16",
+    16,
+    0
+   ],
+   [
+    "2026-09-30",
+    12,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYCHEMICALS": {
+  "group": "sectoral",
+  "name": "NIFTY CHEMICALS",
+  "start": "2025-03-11",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYCHEMICALS_2026-12-02.csv",
+  "anchor_count": 20,
+  "start_count": 20,
+  "events": 6,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 2,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2025-03-11",
+    20,
+    0
+   ]
+  ],
+  "validation": {
+   "MATCH": 2
+  },
+  "validation_rows": [
+   {
+    "index": "NIFTYCHEMICALS",
+    "capture_ist": "2025-03-17 08:48",
+    "date": "2025-03-17",
+    "url": "https://www.niftyindices.com/IndexConstituent/ind_niftyChemicals_list.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   },
+   {
+    "index": "NIFTYCHEMICALS",
+    "capture_ist": "2025-03-22 16:10",
+    "date": "2025-03-22",
+    "url": "https://niftyindices.com/IndexConstituent/ind_niftyChemicals_list.csv",
+    "snapshot_count": 20,
+    "reconstructed_count": 20,
+    "result": "MATCH",
+    "date_shift_days": 0,
+    "in_snapshot_not_reconstructed": "",
+    "in_reconstructed_not_snapshot": "",
+    "stale_matches_state_from": ""
+   }
+  ]
+ },
+ "NIFTYCOMMTRANS": {
+  "group": "sectoral",
+  "name": "NIFTY COMMERCIAL & TRANSPORT SERVICES",
+  "start": "2026-06-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYCOMMTRANS_2026-12-02.csv",
+  "anchor_count": 25,
+  "start_count": 26,
+  "events": 11,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 2,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-06-15",
+    26,
+    0
+   ],
+   [
+    "2026-07-31",
+    27,
+    1
+   ],
+   [
+    "2026-09-30",
+    25,
+    1
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYCONSTRUCT": {
+  "group": "sectoral",
+  "name": "NIFTY CONSTRUCTION",
+  "start": "2026-06-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYCONSTRUCT_2026-12-02.csv",
+  "anchor_count": 23,
+  "start_count": 23,
+  "events": 2,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 1,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-06-15",
+    23,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYCONSSERV": {
+  "group": "sectoral",
+  "name": "NIFTY CONSUMER SERVICES",
+  "start": "2026-06-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYCONSSERV_2026-12-02.csv",
+  "anchor_count": 43,
+  "start_count": 46,
+  "events": 3,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 1,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-06-15",
+    46,
+    0
+   ],
+   [
+    "2026-09-30",
+    43,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYHOSPITALS": {
+  "group": "sectoral",
+  "name": "NIFTY HOSPITALS",
+  "start": "2026-06-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYHOSPITALS_2026-12-02.csv",
+  "anchor_count": 11,
+  "start_count": 13,
+  "events": 2,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 1,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-06-15",
+    13,
+    0
+   ],
+   [
+    "2026-09-30",
+    11,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYHOUSINGFIN": {
+  "group": "sectoral",
+  "name": "NIFTY HOUSING FINANCE",
+  "start": "2026-06-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYHOUSINGFIN_2026-12-02.csv",
+  "anchor_count": 10,
+  "start_count": 10,
+  "events": 0,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 0,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-06-15",
+    10,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYINSURANCE": {
+  "group": "sectoral",
+  "name": "NIFTY INSURANCE",
+  "start": "2026-06-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYINSURANCE_2026-12-02.csv",
+  "anchor_count": 11,
+  "start_count": 12,
+  "events": 1,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 1,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-06-15",
+    12,
+    0
+   ],
+   [
+    "2026-09-30",
+    11,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYNBFC": {
+  "group": "sectoral",
+  "name": "NIFTY NBFC",
+  "start": "2026-06-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYNBFC_2026-12-02.csv",
+  "anchor_count": 21,
+  "start_count": 19,
+  "events": 2,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 1,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-06-15",
+    19,
+    0
+   ],
+   [
+    "2026-09-30",
+    21,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYPOWER": {
+  "group": "sectoral",
+  "name": "NIFTY POWER",
+  "start": "2026-06-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYPOWER_2026-12-02.csv",
+  "anchor_count": 23,
+  "start_count": 21,
+  "events": 2,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 1,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-06-15",
+    21,
+    0
+   ],
+   [
+    "2026-09-30",
+    23,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYREITSREALTY": {
+  "group": "sectoral",
+  "name": "NIFTY REITS & REALTY",
+  "start": "2026-03-02",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYREITSREALTY_2026-12-02.csv",
+  "anchor_count": 15,
+  "start_count": 15,
+  "events": 2,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 1,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-03-02",
+    15,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYRETAIL": {
+  "group": "sectoral",
+  "name": "NIFTY RETAIL",
+  "start": "2026-06-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYRETAIL_2026-12-02.csv",
+  "anchor_count": 24,
+  "start_count": 26,
+  "events": 2,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 1,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-06-15",
+    26,
+    0
+   ],
+   [
+    "2026-09-30",
+    24,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "NIFTYTELECOM": {
+  "group": "sectoral",
+  "name": "NIFTY TELECOMMUNICATIONS",
+  "start": "2026-06-15",
+  "end": "2026-12-02",
+  "anchor_file": "raw/current/NIFTYTELECOM_2026-12-02.csv",
+  "anchor_count": 12,
+  "start_count": 13,
+  "events": 1,
+  "upcoming": 0,
+  "upcoming_events": [],
+  "event_dates": 1,
+  "issues": [],
+  "count_fail": [],
+  "count_changes": [
+   [
+    "2026-06-15",
+    13,
+    0
+   ],
+   [
+    "2026-09-30",
+    12,
+    0
+   ]
+  ],
+  "validation": {},
+  "validation_rows": []
+ },
+ "_partition": []
+}

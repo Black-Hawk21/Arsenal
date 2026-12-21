@@ -1,0 +1,5 @@
+effective_date,action,symbol,current_symbol,isin,company,source_url_or_file,notes,event_kind,bse_code
+2026-09-30,remove,FINPIPE,FINPIPE,INE183A01024,Finolex Industries Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,PRAJIND,PRAJIND,INE074A01025,Praj Industries Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,add,GRINDWELL,GRINDWELL,INE536A01023,Grindwell Norton Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,add,MTARTECH,MTARTECH,INE864I01014,MTAR Technologies Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,

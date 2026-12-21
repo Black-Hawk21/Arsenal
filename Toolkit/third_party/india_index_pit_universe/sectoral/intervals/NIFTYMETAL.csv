@@ -1,0 +1,42 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+COALINDIA,COALINDIA,2015-01-01,2022-03-31,Coal India Ltd.,True
+GMDCLTD,GMDCLTD,2015-01-01,2015-09-28,Gujarat Mineral Development Corp. Ltd.,True
+HINDALCO,HINDALCO,2015-01-01,,Hindalco Industries Ltd.,True
+HINDCOPPER,HINDCOPPER,2015-01-01,2015-03-27,Hindustan Copper Ltd.,True
+JINDALSAW,JINDALSAW,2015-01-01,2016-04-29,Jindal Saw Ltd.,True
+JINDALSTEL,JINDALSTEL,2015-01-01,,Jindal Steel Ltd.,True
+JSWSTEEL,JSWSTEEL,2015-01-01,,JSW Steel Ltd.,True
+MOIL,MOIL,2015-01-01,2015-03-27,MOIL Ltd.,True
+NATIONALUM,NATIONALUM,2015-01-01,,National Aluminium Co. Ltd.,True
+NMDC,NMDC,2015-01-01,2022-08-08,NMDC Ltd.,True
+ORISSAMINE,ORISSAMINE,2015-01-01,2015-03-27,Orissa Min Dev Co Ltd.,True
+SAIL,SAIL,2015-01-01,,Steel Authority of India Ltd.,True
+TATASTEEL,TATASTEEL,2015-01-01,,Tata Steel Ltd.,True
+TATASTLBSL,BHUSANSTL,2015-01-01,2017-03-31,Bhushan Steel Ltd.,True
+VEDL,SSLT,2015-01-01,2020-07-09,Vedanta Ltd.,True
+MAHSEAMLES,MAHSEAMLES,2015-03-27,2015-09-28,Maharashtra Seamless Ltd.,False
+TATASTLLP,TATASPONGE,2015-03-27,2015-09-28,Tata Sponge Iron Ltd.,False
+ORISSAMINE,ORISSAMINE,2015-09-28,2017-09-29,Orissa Min Dev Co Ltd.,False
+WELCORP,WELCORP,2015-09-28,2026-09-30,Welspun Corp Ltd.,False
+HINDZINC,HINDZINC,2016-04-01,,Hindustan Zinc Ltd.,False
+RATNAMANI,RATNAMANI,2016-04-01,2016-09-30,Ratnamani Metals & Tubes Ltd.,False
+APLAPOLLO,APLAPOLLO,2016-04-29,,APL Apollo Tubes Ltd.,False
+MOIL,MOIL,2016-09-30,2021-09-30,MOIL Ltd.,False
+RATNAMANI,RATNAMANI,2017-03-31,2017-09-29,Ratnamani Metals & Tubes Ltd.,False
+HINDCOPPER,HINDCOPPER,2017-09-29,2021-03-31,Hindustan Copper Ltd.,False
+JSLHISAR,JSLHISAR,2017-09-29,2019-09-27,Jindal Stainless (Hisar) Ltd.,False
+RATNAMANI,RATNAMANI,2019-09-27,2025-03-28,Ratnamani Metals & Tubes Ltd.,False
+MIDHANI,MIDHANI,2020-07-09,2021-03-31,Mishra Dhatu Nigam Ltd.,False
+ADANIENT,ADANIENT,2021-03-31,,Adani Enterprises Ltd.,False
+VEDL,VEDL,2021-03-31,,Vedanta Ltd.,False
+HINDCOPPER,HINDCOPPER,2021-09-30,,Hindustan Copper Ltd.,False
+JSLHISAR,JSLHISAR,2022-03-31,2022-05-31,Jindal Stainless (Hisar) Ltd.,False
+JSL,JSL,2022-05-31,,Jindal Stainless Ltd.,False
+MOIL,MOIL,2022-08-08,2023-03-31,MOIL Ltd.,False
+NMDC,NMDC,2023-03-31,,NMDC Ltd.,False
+LLOYDSME,LLOYDSME,2025-03-28,,Lloyds Metals And Energy Ltd.,False
+VAML,DUMMYVEDL1,2026-04-30,2026-06-23,Vedanta Aluminium Metal Ltd.,False
+VEDPOWER,DUMMYVEDL2,2026-04-30,2026-06-19,Talwandi Sabo Power (Vedanta Power) spun off from Vedanta,False
+VISL,DUMMYVEDL4,2026-04-30,2026-06-19,Vedanta Iron and Steel spun off from Vedanta,False
+VOGL,DUMMYVEDL3,2026-04-30,2026-06-24,Malco Energy (Vedanta Oil and Gas) spun off from Vedanta,False
+VAML,VAML,2026-09-30,,Vedanta Aluminium Metal Ltd.,False

@@ -1,0 +1,2 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYMSFINSERV,2023-08-12 07:16,2023-08-12,https://www.niftyindices.com/IndexConstituent/ind_niftymidsmallfinancailservice_list.csv,30,30,STALE_FILE_MATCH,0,BSE CANBK CANFINHOME NAM-INDIA SAMMAANCAP SRTRANSFIN,BANDHANBNK PAYTM PEL PNB POONAWALLA SHRIRAMFIN,2022-08-03

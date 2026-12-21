@@ -1,0 +1,13 @@
+effective_date,action,symbol,current_symbol,isin,company,source_url_or_file,notes,event_kind,bse_code
+2021-03-31,remove,AEGISCHEM,AEGISLOG,INE208C01025,Aegis Logistics Ltd.,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,"Replacements in Indices w.e.f. March 31, 2021",review/replacement,
+2021-03-31,add,GULFOILLUB,GULFOILLUB,INE635Q01029,Gulf Oil Lubricants India Ltd.,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,"Replacements in Indices w.e.f. March 31, 2021",review/replacement,
+2021-09-30,remove,GULFOILLUB,GULFOILLUB,INE635Q01029,,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,image-only PDF; read manually from page images,manual,
+2021-09-30,add,MRPL,MRPL,INE103A01014,,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,image-only PDF; read manually from page images,manual,
+2022-03-31,remove,MRPL,MRPL,INE103A01014,Mangalore Refinery & Petrochemicals Ltd.,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,Revision in criteria and replacements in indices,review/replacement,
+2022-03-31,add,AEGISCHEM,AEGISLOG,INE208C01025,Aegis Logistics Ltd.,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,Revision in criteria and replacements in indices,review/replacement,
+2023-07-20,add,DUMMYREL,JIOFIN,INE758E01017,Jio Financial Services spun off from Reliance Industries,https://www.niftyindices.com/Press_Release/ind_prs17072023.pdf,demerger dummy DUMMYREL included at zero price,dummy-add,
+2023-09-07,remove,JIOFIN,JIOFIN,INE758E01017,Jio Financial Services spun off from Reliance Industries,https://www.niftyindices.com/Press_Release/ind_prs05092023.pdf,spun-off entity excluded after listing,dummy-remove,
+2026-03-30,remove,GUJGASLTD,GUJENERGY,INE844O01030,Gujarat Gas Ltd.,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,"Replacements in indices w.e.f. March 30, 2026",review/replacement,
+2026-03-30,add,CHENNPETRO,CHENNPETRO,INE178A01016,Chennai Petroleum Corporation Ltd.,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,"Replacements in indices w.e.f. March 30, 2026",review/replacement,
+2026-05-12,remove,GSPL,GSPL,INE246F01010,Gujarat State Petronet Ltd.,https://www.niftyindices.com/Press_Release/ind_prs04052026.pdf,"Replacement in indices w.e.f. May 12, 2026",review/replacement,
+2026-05-12,add,AEGISVOPAK,AEGISVOPAK,INE0INX01018,Aegis Vopak Terminals Ltd.,https://www.niftyindices.com/Press_Release/ind_prs04052026.pdf,"Replacement in indices w.e.f. May 12, 2026",review/replacement,

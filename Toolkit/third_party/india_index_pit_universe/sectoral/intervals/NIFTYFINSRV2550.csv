@@ -1,0 +1,32 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+AXISBANK,AXISBANK,2020-05-20,,Axis Bank Ltd.,True
+BAJAJFINSV,BAJAJFINSV,2020-05-20,,Bajaj Finserv Ltd.,True
+BAJAJHLDNG,BAJAJHLDNG,2020-05-20,2021-03-31,Bajaj Holdings & Investment Ltd.,True
+BAJFINANCE,BAJFINANCE,2020-05-20,,Bajaj Finance Ltd.,True
+CHOLAFIN,CHOLAFIN,2020-05-20,,Cholamandalam Investment and Finance Company Ltd.,True
+EDELWEISS,EDELWEISS,2020-05-20,2020-06-26,Edelweiss Financial Services Ltd.,True
+HDFC,HDFC,2020-05-20,2023-07-13,Housing Development Finance Corporation Ltd.,True
+HDFCBANK,HDFCBANK,2020-05-20,,HDFC Bank Ltd.,True
+HDFCLIFE,HDFCLIFE,2020-05-20,,HDFC Life Insurance Company Ltd.,True
+ICICIBANK,ICICIBANK,2020-05-20,,ICICI Bank Ltd.,True
+ICICIGI,ICICIGI,2020-05-20,,ICICI Lombard General Insurance Company Ltd.,True
+ICICILIFE,ICICIPRULI,2020-05-20,2026-03-30,ICICI Prudential Life Insurance Company Ltd.,True
+KOTAKBANK,KOTAKBANK,2020-05-20,,Kotak Mahindra Bank Ltd.,True
+M&MFIN,M&MFIN,2020-05-20,2022-03-31,Mahindra & Mahindra Financial Services Ltd.,True
+PFC,PFC,2020-05-20,,Power Finance Corporation Ltd.,True
+RECLTD,RECLTD,2020-05-20,,REC Ltd.,True
+SAMMAANCAP,IBULHSGFIN,2020-05-20,2020-06-26,Indiabulls Housing Finance Ltd.,True
+SBILIFE,SBILIFE,2020-05-20,,SBI Life Insurance Company Ltd.,True
+SBIN,SBIN,2020-05-20,,State Bank of India,True
+SHRIRAMFIN,SRTRANSFIN,2020-05-20,,Shriram Finance Ltd.,True
+HDFCAMC,HDFCAMC,2020-06-26,2025-09-30,HDFC Asset Management Company Ltd.,False
+PEL,PEL,2020-06-26,2022-08-08,Piramal Enterprises Ltd.,False
+MUTHOOTFIN,MUTHOOTFIN,2021-03-31,,Muthoot Finance Ltd.,False
+SBICARD,SBICARD,2022-03-31,,SBI Cards and Payment Services Ltd.,False
+IEX,IEX,2022-08-08,2024-03-28,Indian Energy Exchange Ltd.,False
+LICHSGFIN,LICHSGFIN,2023-07-13,,LIC Housing Finance Ltd.,False
+IDFC,IDFC,2024-03-28,2024-10-10,IDFC Ltd.,False
+MCX,MCX,2024-10-10,2025-03-28,Multi Commodity Exchange of India Ltd.,False
+JIOFIN,JIOFIN,2025-03-28,,Jio Financial Services Ltd.,False
+BSE,BSE,2025-09-30,,BSE Ltd.,False
+MFSL,MFSL,2026-03-30,,Max Financial Services Ltd.,False

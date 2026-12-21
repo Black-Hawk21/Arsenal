@@ -1,0 +1,3 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYCONSRDURBL,2023-08-10 05:59,2023-08-10,https://www.niftyindices.com/IndexConstituent/ind_niftyconsumerdurableslist.csv,15,15,MATCH,0,,,
+NIFTYCONSRDURBL,2025-02-18 13:15,2025-02-18,https://niftyindices.com/IndexConstituent/ind_niftyconsumerdurableslist.csv,15,15,MATCH,0,,,

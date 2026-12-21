@@ -1,0 +1,9 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYMEDIA,2014-07-09 09:41,2014-07-09,http://nseindia.com/content/indices/ind_cnxmedialist.csv,13,13,MATCH,0,,,
+NIFTYMEDIA,2015-03-25 12:32,2015-03-25,http://nseindia.com/content/indices/ind_cnxmedialist.csv,11,11,MATCH,0,,,
+NIFTYMEDIA,2017-11-13 15:45,2017-11-13,http://www.niftyindices.com:80/IndexConstituent/ind_niftymedialist.csv,15,15,MATCH,0,,,
+NIFTYMEDIA,2018-04-28 19:00,2018-04-28,http://www.niftyindices.com:80/IndexConstituent/ind_niftymedialist.csv,15,15,MATCH,0,,,
+NIFTYMEDIA,2018-09-03 04:31,2018-09-03,http://www.niftyindices.com:80/IndexConstituent/ind_niftymedialist.csv,15,15,MATCH,0,,,
+NIFTYMEDIA,2018-11-03 04:04,2018-11-03,http://www.niftyindices.com:80/IndexConstituent/ind_niftymedialist.csv,15,15,MATCH,0,,,
+NIFTYMEDIA,2019-02-02 14:48,2019-02-02,http://niftyindices.com/IndexConstituent/ind_niftymedialist.csv,15,15,MATCH,0,,,
+NIFTYMEDIA,2023-08-11 23:03,2023-08-11,https://www.niftyindices.com/IndexConstituent/ind_niftymedialist.csv,10,10,MATCH,0,,,

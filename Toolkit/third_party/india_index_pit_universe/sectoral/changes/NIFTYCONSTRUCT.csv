@@ -1,0 +1,3 @@
+effective_date,action,symbol,current_symbol,isin,company,source_url_or_file,notes,event_kind,bse_code
+2026-09-30,remove,AHLUCONT,AHLUCONT,INE758C01029,Ahluwalia Contracts (India) Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,add,CEIGALL,CEIGALL,INE0AG901020,Ceigall India Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,

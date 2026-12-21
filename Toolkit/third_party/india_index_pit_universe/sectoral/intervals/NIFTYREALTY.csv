@@ -1,0 +1,25 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+DELTACORP,DELTACORP,2015-01-01,2017-09-29,Delta Corp Ltd.,True
+DLF,DLF,2015-01-01,,DLF Ltd.,True
+EMBDL,IBREALEST,2015-01-01,2023-09-29,Indiabulls Real Estate Ltd.,True
+GODREJPROP,GODREJPROP,2015-01-01,,Godrej Properties Ltd.,True
+HDIL,HDIL,2015-01-01,2018-09-28,Housing Development and Infrastructure Ltd.,True
+OBEROIRLTY,OBEROIRLTY,2015-01-01,,Oberoi Realty Ltd.,True
+PHOENIXLTD,PHOENIXLTD,2015-01-01,,Phoenix Mills Ltd.,True
+PRESTIGE,PRESTIGE,2015-01-01,,Prestige Estates Projects Ltd.,True
+SOBHA,SOBHA,2015-01-01,,Sobha Ltd.,True
+UNITECH,UNITECH,2015-01-01,2019-02-26,Unitech Ltd.,True
+BRIGADE,BRIGADE,2017-09-29,,Brigade Enterprises Ltd.,False
+SUNTECK,SUNTECK,2018-09-28,2023-03-31,Sunteck Realty Ltd.,False
+MAHLIFE,MAHLIFE,2019-02-26,2020-06-26,Mahindra Lifespace Developers Ltd.,False
+OMAXE,OMAXE,2020-06-26,2021-03-31,Omaxe Ltd.,False
+HEMIPROP,HEMIPROP,2021-03-31,2021-09-30,Hemisphere Properties India Ltd.,False
+LODHA,LODHA,2021-09-30,,Lodha Developers Ltd.,False
+MAHLIFE,MAHLIFE,2023-03-31,2025-03-28,Mahindra Lifespace Developers Ltd.,False
+SWANCORP,SWANENERGY,2023-09-29,2024-03-28,Swan Energy Ltd.,False
+SUNTECK,SUNTECK,2024-03-28,2024-09-30,Sunteck Realty Ltd.,False
+RAYMOND,RAYMOND,2024-09-30,2025-09-30,Raymond Ltd.,False
+ANANTRAJ,ANANTRAJ,2025-03-28,,Anant Raj Ltd.,False
+RAYMONDREL,DUMMYRAYMN,2025-05-14,2025-07-10,Raymond Realty spun off from Raymond,False
+SIGNATURE,SIGNATURE,2025-09-30,2026-03-30,Signatureglobal (India) Ltd.,False
+ABREL,ABREL,2026-03-30,,Aditya Birla Real Estate Ltd.,False

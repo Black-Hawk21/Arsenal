@@ -1,0 +1,8 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYFMCG,2014-07-09 14:56,2014-07-09,http://nseindia.com/content/indices/ind_cnxfmcglist.csv,15,15,MATCH,0,,,
+NIFTYFMCG,2015-03-25 06:33,2015-03-25,http://nseindia.com/content/indices/ind_cnxfmcglist.csv,15,15,MATCH,0,,,
+NIFTYFMCG,2017-11-13 15:44,2017-11-13,http://www.niftyindices.com:80/IndexConstituent/ind_niftyfmcglist.csv,15,15,MATCH,0,,,
+NIFTYFMCG,2018-03-02 14:21,2018-03-02,http://www.niftyindices.com:80/IndexConstituent/ind_niftyfmcglist.csv,15,15,MATCH,0,,,
+NIFTYFMCG,2018-10-07 19:02,2018-10-07,http://www.niftyindices.com:80/IndexConstituent/ind_niftyfmcglist.csv,15,15,MATCH,0,,,
+NIFTYFMCG,2019-02-01 19:31,2019-02-01,http://niftyindices.com/IndexConstituent/ind_niftyfmcglist.csv,15,15,MATCH,0,,,
+NIFTYFMCG,2023-08-13 02:58,2023-08-13,https://www.niftyindices.com/IndexConstituent/ind_niftyfmcglist.csv,15,15,MATCH,0,,,

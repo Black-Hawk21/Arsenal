@@ -1,0 +1,13 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTY500,2014-07-09 19:48,2014-07-09,http://nseindia.com/content/indices/ind_cnx500list.csv,500,500,MATCH,0,,,
+NIFTY500,2015-03-25 16:51,2015-03-25,http://nseindia.com/content/indices/ind_cnx500list.csv,500,500,MATCH,0,,,
+NIFTY500,2018-10-04 16:26,2018-10-04,http://www.niftyindices.com:80/IndexConstituent/ind_nifty500list.csv,501,501,MATCH,0,,,
+NIFTY500,2019-02-01 23:21,2019-02-01,http://niftyindices.com/IndexConstituent/ind_nifty500list.csv,501,501,MATCH,0,,,
+NIFTY500,2020-07-25 19:50,2020-07-25,https://www1.nseindia.com/content/indices/ind_nifty500list.csv,501,501,STALE_FILE_MATCH,0,VEDL,SBICARD,2020-06-26
+NIFTY500,2022-10-09 21:39,2022-10-09,https://archives.nseindia.com/content/indices/ind_nifty500list.csv,501,501,MATCH,0,,,
+NIFTY500,2024-02-08 05:09,2024-02-08,https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv,501,501,MATCH,0,,,
+NIFTY500,2025-06-16 17:06,2025-06-16,https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv,503,503,MATCH,0,,,
+NIFTY500,2025-08-16 05:23,2025-08-16,https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv,501,501,MATCH,0,,,
+NIFTY500,2025-08-21 10:14,2025-08-21,https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv,501,501,MATCH,0,,,
+NIFTY500,2026-01-07 10:31,2026-01-07,https://niftyindices.com/IndexConstituent/ind_nifty500list.csv,501,501,MATCH,0,,,
+NIFTY500,2026-05-02 17:10,2026-05-02,https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv,504,504,MATCH,0,,,

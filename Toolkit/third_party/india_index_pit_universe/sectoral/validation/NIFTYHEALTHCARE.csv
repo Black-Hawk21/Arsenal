@@ -1,0 +1,4 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYHEALTHCARE,2021-05-25 13:02,2021-05-25,https://www.niftyindices.com/IndexConstituent/ind_niftyhealthcarelist.csv,20,20,STALE_FILE_MATCH,0,GLAXO,LAURUSLABS,2020-11-18
+NIFTYHEALTHCARE,2023-08-13 09:02,2023-08-13,https://www.niftyindices.com/IndexConstituent/ind_niftyhealthcarelist.csv,20,20,MATCH,0,,,
+NIFTYHEALTHCARE,2025-01-05 05:43,2025-01-05,https://niftyindices.com/IndexConstituent/ind_niftyhealthcarelist.csv,20,20,MATCH,0,,,

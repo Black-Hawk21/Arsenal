@@ -1,0 +1,5 @@
+effective_date,action,symbol,current_symbol,isin,company,source_url_or_file,notes,event_kind,bse_code
+2026-09-30,remove,JKLAKSHMI,JKLAKSHMI,INE786A01032,JK Lakshmi Cement Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,ORIENTCEM,ORIENTCEM,INE876N01018,Orient Cement Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,PRSMJOHNSN,PRSMJOHNSN,INE010A01011,Prism Johnson Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,remove,STARCEMENT,STARCEMENT,INE460H01021,Star Cement Ltd.,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,

@@ -1,0 +1,51 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+AAVAS,AAVAS,2022-02-02,2024-03-28,Aavas Financiers Ltd.,True
+ABCAPITAL,ABCAPITAL,2022-02-02,,Aditya Birla Capital Ltd.,True
+BAJAJFINSV,BAJAJFINSV,2022-02-02,,Bajaj Finserv Ltd.,True
+BAJAJHLDNG,BAJAJHLDNG,2022-02-02,2025-03-28,Bajaj Holdings & Investment Ltd.,True
+BAJFINANCE,BAJFINANCE,2022-02-02,,Bajaj Finance Ltd.,True
+CHOLAFIN,CHOLAFIN,2022-02-02,,Cholamandalam Investment and Finance Company Ltd.,True
+DHANI,DHANI,2022-02-02,2022-03-31,Dhani Services Ltd.,True
+GICRE,GICRE,2022-02-02,2022-03-31,General Insurance Corporation of India,True
+HDFC,HDFC,2022-02-02,2023-07-13,Housing Development Finance Corporation Ltd.,True
+HDFCAMC,HDFCAMC,2022-02-02,,HDFC Asset Management Company Ltd.,True
+HDFCLIFE,HDFCLIFE,2022-02-02,,HDFC Life Insurance Company Ltd.,True
+ICICIGI,ICICIGI,2022-02-02,,ICICI Lombard General Insurance Company Ltd.,True
+ICICILIFE,ICICIPRULI,2022-02-02,,ICICI Life Insurance Ltd.,True
+IDFC,IDFC,2022-02-02,2024-10-10,IDFC Ltd.,True
+IEX,IEX,2022-02-02,2026-03-30,Indian Energy Exchange Ltd.,True
+LICHSGFIN,LICHSGFIN,2022-02-02,,LIC Housing Finance Ltd.,True
+LTF,L&TFH,2022-02-02,2022-03-31,L&T Finance Ltd.,True
+M&MFIN,M&MFIN,2022-02-02,2025-09-30,Mahindra & Mahindra Financial Services Ltd.,True
+MANAPPURAM,MANAPPURAM,2022-02-02,2023-03-31,Manappuram Finance Ltd.,True
+MCX,MCX,2022-02-02,,Multi Commodity Exchange of India Ltd.,True
+MFSL,MFSL,2022-02-02,,Max Financial Services Ltd.,True
+MUTHOOTFIN,MUTHOOTFIN,2022-02-02,,Muthoot Finance Ltd.,True
+PEL,PEL,2022-02-02,2022-08-08,Piramal Enterprises Ltd.,True
+PFC,PFC,2022-02-02,,Power Finance Corporation Ltd.,True
+RECLTD,RECLTD,2022-02-02,,REC Ltd.,True
+SAMMAANCAP,IBULHSGFIN,2022-02-02,2022-09-30,Indiabulls Housing Finance Ltd.,True
+SBICARD,SBICARD,2022-02-02,,SBI Cards and Payment Services Ltd.,True
+SBILIFE,SBILIFE,2022-02-02,,SBI Life Insurance Company Ltd.,True
+SHRIRAMFIN,SRTRANSFIN,2022-02-02,,Shriram Finance Ltd.,True
+SUNDARMFIN,SUNDARMFIN,2022-02-02,2025-03-28,Sundaram Finance Ltd.,True
+CDSL,CDSL,2022-03-31,2024-03-28,Central Depository Services (India) Ltd.,False
+PAYTM,PAYTM,2022-03-31,2024-09-30,One 97 Communications Ltd.,False
+POLICYBZR,POLICYBZR,2022-03-31,,PB Fintech Ltd.,False
+LICI,LICI,2022-08-08,2024-03-28,Life Insurance Corporation of India,False
+BSE,BSE,2022-09-30,,BSE Ltd.,False
+PEL,PEL,2023-03-31,2025-09-23,Piramal Enterprises Ltd.,False
+POONAWALLA,POONAWALLA,2023-07-13,2024-03-28,Poonawalla Fincorp Ltd.,False
+CANFINHOME,CANFINHOME,2024-03-28,2025-03-28,Can Fin Homes Ltd.,False
+JIOFIN,JIOFIN,2024-03-28,,Jio Financial Services Ltd.,False
+LTF,L&TFH,2024-03-28,,L&T Finance Ltd.,False
+MANAPPURAM,MANAPPURAM,2024-03-28,2025-03-28,Manappuram Finance Ltd.,False
+IRFC,IRFC,2024-09-30,,Indian Railway Finance Corporation Ltd.,False
+LICI,LICI,2024-10-10,,Life Insurance Corporation of India,False
+ANGELONE,ANGELONE,2025-03-28,,Angel One Ltd.,False
+CAMS,CAMS,2025-03-28,,Computer Age Management Services Ltd.,False
+CDSL,CDSL,2025-03-28,,Central Depository Services (India) Ltd.,False
+PAYTM,PAYTM,2025-03-28,,One 97 Communications Ltd.,False
+360ONE,360ONE,2025-09-23,,360 ONE WAM Ltd.,False
+PNBHOUSING,PNBHOUSING,2025-09-30,,PNB Housing Finance Ltd.,False
+BAJAJHLDNG,BAJAJHLDNG,2026-03-30,,Bajaj Holdings & Investment Ltd.,False

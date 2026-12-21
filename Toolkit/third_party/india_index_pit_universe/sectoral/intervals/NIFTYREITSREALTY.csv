@@ -1,0 +1,17 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+ABREL,ABREL,2026-03-02,,Aditya Birla Real Estate Ltd.,True
+ANANTRAJ,ANANTRAJ,2026-03-02,,Anant Raj Ltd.,True
+BIRET,BIRET,2026-03-02,,Brookfield India Real Estate Trust,True
+BRIGADE,BRIGADE,2026-03-02,,Brigade Enterprises Ltd.,True
+DLF,DLF,2026-03-02,,DLF Ltd.,True
+EMBASSY,EMBASSY,2026-03-02,,EMBASSY OFFICE PARKS REIT,True
+GODREJPROP,GODREJPROP,2026-03-02,,Godrej Properties Ltd.,True
+KRT,KRT,2026-03-02,,Knowledge Realty Trust,True
+LODHA,LODHA,2026-03-02,,Lodha Developers Ltd.,True
+MINDSPACE,MINDSPACE,2026-03-02,,MINDSPACE BUSINESS PARKS REIT,True
+NXST,NXST,2026-03-02,,Nexus Select Trust,True
+OBEROIRLTY,OBEROIRLTY,2026-03-02,,Oberoi Realty Ltd.,True
+PHOENIXLTD,PHOENIXLTD,2026-03-02,,Phoenix Mills Ltd.,True
+PRESTIGE,PRESTIGE,2026-03-02,,Prestige Estates Projects Ltd.,True
+SOBHA,SOBHA,2026-03-02,2026-09-30,Sobha Ltd.,True
+BAGMANE,BAGMANE,2026-09-30,,Bagmane Prime Office REIT,False

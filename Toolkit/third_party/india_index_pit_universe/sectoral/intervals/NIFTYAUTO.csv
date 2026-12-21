@@ -1,0 +1,31 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+AMTEKAUTO,AMTEKAUTO,2015-01-01,2015-03-27,Amtek Auto Ltd.,True
+APOLLOTYRE,APOLLOTYRE,2015-01-01,2020-06-26,Apollo Tyres Ltd.,True
+ARE&M,AMARAJABAT,2015-01-01,2022-03-31,Amara Raja Batteries Ltd.,True
+ASHOKLEY,ASHOKLEY,2015-01-01,,Ashok Leyland Ltd.,True
+BAJAJ-AUTO,BAJAJ-AUTO,2015-01-01,,Bajaj Auto Ltd.,True
+BHARATFORG,BHARATFORG,2015-01-01,,Bharat Forge Ltd.,True
+BOSCHLTD,BOSCHLTD,2015-01-01,,Bosch Ltd.,True
+EICHERMOT,EICHERMOT,2015-01-01,,Eicher Motors Ltd.,True
+EXIDEIND,EXIDEIND,2015-01-01,2022-03-31,Exide Industries Ltd.,True
+HEROMOTOCO,HEROMOTOCO,2015-01-01,,Hero MotoCorp Ltd.,True
+M&M,M&M,2015-01-01,,Mahindra & Mahindra Ltd.,True
+MARUTI,MARUTI,2015-01-01,,Maruti Suzuki India Ltd.,True
+MOTHERSON,MOTHERSUMI,2015-01-01,2021-06-30,Samvardhana Motherson International Ltd.,True
+MRF,MRF,2015-01-01,2025-09-30,MRF Ltd.,True
+TMPV,TATAMOTORS,2015-01-01,,Tata Motors Passenger Vehicles Ltd.,True
+TVSMOTOR,TVSMOTOR,2015-03-27,,TVS Motor Company Ltd.,False
+TATAMTRDVR,TATAMTRDVR,2016-04-01,2019-03-29,Tata Motors Ltd. (DVR) *,False
+BALKRISIND,BALKRISIND,2020-06-26,2025-09-30,Balkrishna Industries Ltd.,False
+TIINDIA,TIINDIA,2021-06-30,2024-03-28,Tube Investments of India Ltd.,False
+ESCORTS,ESCORTS,2022-03-31,2022-09-30,Escorts Ltd.,False
+SONACOMS,SONACOMS,2022-03-31,2024-03-28,Sona BLW Precision Forgings Ltd.,False
+MOTHERSON,MOTHERSON,2022-09-30,,Samvardhana Motherson International Ltd.,False
+APOLLOTYRE,APOLLOTYRE,2024-03-28,2025-03-28,Apollo Tyres Ltd.,False
+EXIDEIND,EXIDEIND,2024-03-28,2026-09-30,Exide Industries Ltd.,False
+TATAMTRDVR,TATAMTRDVR,2024-03-28,2024-08-30,Tata Motors Ltd. (DVR) *,False
+TIINDIA,TIINDIA,2025-03-28,,Tube Investments of India Ltd.,False
+SONACOMS,SONACOMS,2025-09-30,,Sona BLW Precision Forgings Ltd.,False
+UNOMINDA,UNOMINDA,2025-09-30,,UNO Minda Ltd.,False
+TMCV,DUMMYTATAM,2025-10-14,2025-11-17,TML Commercial Vehicles (now Tata Motors Ltd) spun off from Tata Motors (now TMPV),False
+HYUNDAI,HYUNDAI,2026-09-30,,Hyundai Motor India Ltd.,False

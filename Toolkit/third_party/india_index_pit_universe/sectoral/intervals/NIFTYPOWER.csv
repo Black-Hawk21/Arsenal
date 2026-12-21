@@ -1,0 +1,24 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+ACMESOLAR,ACMESOLAR,2026-06-15,,ACME Solar Holdings Ltd.,True
+ADANIENSOL,ADANIENSOL,2026-06-15,,Adani Energy Solutions Ltd.,True
+ADANIGREEN,ADANIGREEN,2026-06-15,,Adani Green Energy Ltd.,True
+ADANIPOWER,ADANIPOWER,2026-06-15,,Adani Power Ltd.,True
+CESC,CESC,2026-06-15,,CESC Ltd.,True
+GMRP&UI,GMRP&UI,2026-06-15,,GMR Power and Urban Infra Ltd.,True
+JPPOWER,JPPOWER,2026-06-15,,Jaiprakash Power Ventures Ltd.,True
+JSWENERGY,JSWENERGY,2026-06-15,,JSW Energy Ltd.,True
+KPIGREEN,KPIGREEN,2026-06-15,,KPI Green Energy Ltd.,True
+NAVA,NAVA,2026-06-15,,Nava Ltd.,True
+NHPC,NHPC,2026-06-15,,NHPC Ltd.,True
+NLCINDIA,NLCINDIA,2026-06-15,,NLC India Ltd.,True
+NTPC,NTPC,2026-06-15,,NTPC Ltd.,True
+NTPCGREEN,NTPCGREEN,2026-06-15,,NTPC Green Energy Ltd.,True
+POWERGRID,POWERGRID,2026-06-15,,Power Grid Corporation of India Ltd.,True
+PTC,PTC,2026-06-15,,PTC India Ltd.,True
+RPOWER,RPOWER,2026-06-15,,Reliance Power Ltd.,True
+RTNPOWER,RTNPOWER,2026-06-15,,RattanIndia Power Ltd.,True
+SJVN,SJVN,2026-06-15,,SJVN Ltd.,True
+TATAPOWER,TATAPOWER,2026-06-15,,Tata Power Co. Ltd.,True
+TORNTPOWER,TORNTPOWER,2026-06-15,,Torrent Power Ltd.,True
+CLEANMAX,CLEANMAX,2026-09-30,,Clean Max Enviro Energy Solutions Ltd.,False
+VEDPOWER,VEDPOWER,2026-09-30,,Vedanta Power Ltd.,False

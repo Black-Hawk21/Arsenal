@@ -1,0 +1,9 @@
+fact,share_passing,stocks
+1 Absence of autocorrelation,1.0,300
+10 Volume/volatility correlation,1.0,300
+2 Heavy tails,0.9966666666666667,300
+3 Gain/loss asymmetry,0.5433333333333333,300
+4 Aggregational Gaussianity,0.83,300
+6 Volatility clustering,0.5233333333333333,300
+8 Slow decay of acf(|r|),0.9066666666666666,300
+9 Leverage effect,0.9133333333333333,300

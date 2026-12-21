@@ -1,0 +1,34 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+BSOFT,BSOFT,2022-08-03,2026-03-30,Birlasoft Ltd.,True
+COFORGE,COFORGE,2022-08-03,,Coforge Ltd.,True
+CYIENT,CYIENT,2022-08-03,,Cyient Ltd.,True
+FSL,FSL,2022-08-03,2023-03-31,Firstsource Solutions Ltd.,True
+HAPPSTMNDS,HAPPSTMNDS,2022-08-03,2024-09-30,Happiest Minds Technologies Ltd.,True
+HFCL,HFCL,2022-08-03,,HFCL Ltd.,True
+IDEA,IDEA,2022-08-03,2026-09-30,Vodafone Idea Ltd.,True
+INTELLECT,INTELLECT,2022-08-03,,Intellect Design Arena Ltd.,True
+KPITTECH,KPITTECH,2022-08-03,,KPIT Technologies Ltd.,True
+LTTS,LTTS,2022-08-03,,L&T Technology Services Ltd.,True
+MASTEK,MASTEK,2022-08-03,2023-03-31,Mastek Ltd.,True
+MPHASIS,MPHASIS,2022-08-03,2022-09-30,MphasiS Ltd.,True
+OFSS,OFSS,2022-08-03,,Oracle Financial Services Software Ltd.,True
+PERSISTENT,PERSISTENT,2022-08-03,,Persistent Systems Ltd.,True
+ROUTE,ROUTE,2022-08-03,2024-03-28,Route Mobile Ltd.,True
+SONATSOFTW,SONATSOFTW,2022-08-03,2026-09-30,Sonata Software Ltd.,True
+STLTECH,STLTECH,2022-08-03,2022-09-30,Sterlite Technologies Ltd.,True
+TATACOMM,TATACOMM,2022-08-03,,Tata Communications Ltd.,True
+TATAELXSI,TATAELXSI,2022-08-03,,Tata Elxsi Ltd.,True
+ZENSARTECH,ZENSARTECH,2022-08-03,2023-03-31,Zensar Technolgies Ltd.,True
+AFFLE,AFFLE,2022-09-30,,Affle 3i Ltd.,False
+TANLA,TANLA,2022-09-30,2025-03-28,Tanla Platforms Ltd.,False
+MPHASIS,MPHASIS,2023-03-31,,MphasiS Ltd.,False
+TEJASNET,TEJASNET,2023-03-31,2025-09-30,Tejas Networks Ltd.,False
+TTML,TTML,2023-03-31,2023-09-29,Tata Teleservices (Maharashtra) Ltd.,False
+INDUSTOWER,INDUSTOWER,2023-09-29,,Indus Towers Ltd.,False
+TATATECH,TATATECH,2024-03-28,,Tata Technologies Ltd.,False
+ZENSARTECH,ZENSARTECH,2024-09-30,,Zensar Technolgies Ltd.,False
+BHARTIHEXA,BHARTIHEXA,2025-03-28,,Bharti Hexacom Ltd.,False
+HEXT,HEXT,2025-09-30,,Hexaware Technologies Ltd.,False
+SAGILITY,SAGILITY,2026-03-30,,Sagility Ltd.,False
+IKS,IKS,2026-09-30,,Inventurus Knowledge Solutions Ltd.,False
+NETWEB,NETWEB,2026-09-30,,Netweb Technologies India Ltd.,False

@@ -1,0 +1,3 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYCHEMICALS,2025-03-17 08:48,2025-03-17,https://www.niftyindices.com/IndexConstituent/ind_niftyChemicals_list.csv,20,20,MATCH,0,,,
+NIFTYCHEMICALS,2025-03-22 16:10,2025-03-22,https://niftyindices.com/IndexConstituent/ind_niftyChemicals_list.csv,20,20,MATCH,0,,,

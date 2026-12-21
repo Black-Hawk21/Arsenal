@@ -1,0 +1,2 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTY500HEALTH,2026-03-11 18:48,2026-03-11,https://www.niftyindices.com/IndexConstituent/ind_nifty500Healthcare_list.csv,48,50,STALE_FILE_MATCH,0,ALIVUS,AGARWALEYE ONESOURCE WOCKPHARMA,2025-06-25

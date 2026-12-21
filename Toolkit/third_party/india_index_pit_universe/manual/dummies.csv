@@ -1,0 +1,18 @@
+dummy,final_symbol,add_pdf,add_effective,remove_pdf,remove_effective,remove_only_indices,notes
+DUMMYREL,JIOFIN,ind_prs17072023.pdf,2023-07-20,ind_prs05092023.pdf,2023-09-07,,Jio Financial Services spun off from Reliance Industries
+DUMMYSANOF,SANOFICONR,ind_prs07062024_2.pdf,2024-06-13,ind_prs19092024.pdf,2024-09-23,,Sanofi Consumer Healthcare spun off from Sanofi India
+DUMMYRAYMD,RAYMONDLSL,ind_prs05072024.pdf,2024-07-11,ind_prs13092024.pdf,2024-09-17,,Raymond Lifestyle spun off from Raymond
+DUMMYITC,ITCHOTELS,ind_prs30122024.pdf,2025-01-06,ind_prs06022025_1.pdf,2025-02-10,,ITC Hotels spun off from ITC
+DUMMYSIEMS,ENRIN,ind_prs02042025.pdf,2025-04-07,ind_prs25062025_2.pdf,2025-06-27,NIFTY100 NIFTYNEXT50 NIFTY500,Siemens Energy India spun off from Siemens (joint exclusion PR with ABLBL)
+DUMMYRAYMN,RAYMONDREL,ind_prs09052025.pdf,2025-05-14,ind_prs08072025.pdf,2025-07-10,,Raymond Realty spun off from Raymond
+DUMMYABFRL,ABLBL,ind_prs19052025.pdf,2025-05-22,ind_prs25062025_2.pdf,2025-06-27,NIFTY500 NIFTYMIDCAP150,Aditya Birla Lifestyle Brands spun off from ABFRL (joint exclusion PR with ENRIN)
+DUMMYDBRLT,ADVENTHTL,ind_prs15072025.pdf,2025-07-18,ind_prs26112025.pdf,2025-11-28,,Advent Hotels International spun off from Valor Estate (DBREALTY)
+DUMMYTATAM,TMCV,ind_prs07102025.pdf,2025-10-14,ind_prs13112025.pdf,2025-11-17,,TML Commercial Vehicles (now Tata Motors Ltd) spun off from Tata Motors (now TMPV)
+DUMMYSKFIN,SKFINDUS,ind_prs10102025.pdf,2025-10-15,ind_prs11122025_1.pdf,2025-12-15,,SKF India (Industrial) spun off from SKF India
+DUMMYHDLVR,KWIL,ind_prs28112025.pdf,2025-12-05,ind_prs20022026_1.pdf,2026-02-24,,Kwality Wall's (India) spun off from Hindustan Unilever
+DUMMYVEDL1,VAML,ind_prs23042026.pdf,2026-04-30,ind_prs19062026.pdf,2026-06-23,,Vedanta Aluminium Metal spun off from Vedanta
+DUMMYVEDL2,VEDPOWER,ind_prs23042026.pdf,2026-04-30,ind_prs17062026.pdf,2026-06-19,,Talwandi Sabo Power (Vedanta Power) spun off from Vedanta
+DUMMYVEDL3,VOGL,ind_prs23042026.pdf,2026-04-30,ind_prs22062026.pdf,2026-06-24,,Malco Energy (Vedanta Oil and Gas) spun off from Vedanta
+DUMMYVEDL4,VISL,ind_prs23042026.pdf,2026-04-30,ind_prs17062026.pdf,2026-06-19,,Vedanta Iron and Steel spun off from Vedanta
+DUMMYINXGN,DUMMYINXGN,ind_prs28072026_1.pdf,2026-07-31,,,,Inox Green demerger entity; still carried as dummy on 30 Nov 2026
+DUMMYHEG,HEGRAPHITE,ind_prs03092026.pdf,2026-09-07,,,,HEG Ltd (graphite business) spun off from HEG (now HEGAM); listed 27 Nov 2026; exclusion not yet announced on 30 Nov 2026

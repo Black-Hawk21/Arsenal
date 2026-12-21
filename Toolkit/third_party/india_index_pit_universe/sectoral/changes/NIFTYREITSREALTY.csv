@@ -1,0 +1,3 @@
+effective_date,action,symbol,current_symbol,isin,company,source_url_or_file,notes,event_kind,bse_code
+2026-09-30,remove,SOBHA,SOBHA,INE671H01015,Sobha Ltd.,https://www.niftyindices.com/Press_Release/ind_prs15092026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,
+2026-09-30,add,BAGMANE,BAGMANE,INE2OVN25015,Bagmane Prime Office REIT,https://www.niftyindices.com/Press_Release/ind_prs15092026.pdf,"Replacements in indices w.e.f. September 30, 2026",review/replacement,

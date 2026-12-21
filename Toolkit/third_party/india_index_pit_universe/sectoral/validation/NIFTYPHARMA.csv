@@ -1,0 +1,8 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYPHARMA,2014-07-09 09:26,2014-07-09,http://nseindia.com/content/indices/ind_cnxpharmalist.csv,10,10,MATCH,0,,,
+NIFTYPHARMA,2015-03-25 08:04,2015-03-25,http://nseindia.com/content/indices/ind_cnxpharmalist.csv,10,10,MATCH,0,,,
+NIFTYPHARMA,2018-02-15 19:34,2018-02-15,http://www.niftyindices.com:80/IndexConstituent/ind_niftypharmalist.csv,10,10,MATCH,0,,,
+NIFTYPHARMA,2018-04-28 02:29,2018-04-28,http://www.niftyindices.com:80/IndexConstituent/ind_niftypharmalist.csv,10,10,MATCH,0,,,
+NIFTYPHARMA,2018-07-23 06:00,2018-07-23,http://www.niftyindices.com:80/IndexConstituent/ind_niftypharmalist.csv,10,10,MATCH,0,,,
+NIFTYPHARMA,2018-09-22 07:28,2018-09-22,http://www.niftyindices.com:80/IndexConstituent/ind_niftypharmalist.csv,10,10,MATCH,0,,,
+NIFTYPHARMA,2023-08-13 12:45,2023-08-13,https://www.niftyindices.com/IndexConstituent/ind_niftypharmalist.csv,20,20,MATCH,0,,,

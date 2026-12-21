@@ -1,0 +1,24 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+AARTIIND,AARTIIND,2025-03-11,,Aarti Industries Ltd.,True
+ATUL,ATUL,2025-03-11,,Atul Ltd.,True
+BAYERCROP,BAYERCROP,2025-03-11,2026-09-30,Bayer Cropscience Ltd.,True
+CHAMBLFERT,CHAMBLFERT,2025-03-11,,Chambal Fertilizers & Chemicals Ltd.,True
+COROMANDEL,COROMANDEL,2025-03-11,,Coromandel International Ltd.,True
+DEEPAKNTR,DEEPAKNTR,2025-03-11,,Deepak Nitrite Ltd.,True
+EIDPARRY,EIDPARRY,2025-03-11,2025-09-30,E.I.D. Parry (India) Ltd.,True
+FLUOROCHEM,FLUOROCHEM,2025-03-11,,Gujarat Fluorochemicals Ltd.,True
+GNFC,GNFC,2025-03-11,2025-09-30,Gujarat Narmada Valley Fertilizers and Chemicals Ltd.,True
+HSCL,HSCL,2025-03-11,,Himadri Speciality Chemical Ltd.,True
+LINDEINDIA,LINDEINDIA,2025-03-11,,Linde India Ltd.,True
+NAVINFLUOR,NAVINFLUOR,2025-03-11,,Navin Fluorine International Ltd.,True
+PCBL,PCBL,2025-03-11,,PCBL Chemical Ltd.,True
+PIDILITIND,PIDILITIND,2025-03-11,,Pidilite Industries Ltd.,True
+PIIND,PIIND,2025-03-11,,PI Industries Ltd.,True
+SOLARINDS,SOLARINDS,2025-03-11,,Solar Industries India Ltd.,True
+SRF,SRF,2025-03-11,,SRF Ltd.,True
+SUMICHEM,SUMICHEM,2025-03-11,,Sumitomo Chemical India Ltd.,True
+TATACHEM,TATACHEM,2025-03-11,,Tata Chemicals Ltd.,True
+UPL,UPL,2025-03-11,,UPL Ltd.,True
+DEEPAKFERT,DEEPAKFERT,2025-09-30,,Deepak Fertilisers & Petrochemicals Corp. Ltd.,False
+SWANCORP,SWANCORP,2025-09-30,,Swan Corp Ltd.,False
+JUBLINGREA,JUBLINGREA,2026-09-30,,Jubilant Ingrevia Ltd.,False

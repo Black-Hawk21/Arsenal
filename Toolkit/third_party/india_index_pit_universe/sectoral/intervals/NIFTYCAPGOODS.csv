@@ -1,0 +1,53 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+ABB,ABB,2026-06-15,,ABB India Ltd.,True
+AIAENG,AIAENG,2026-06-15,,AIA Engineering Ltd.,True
+APARINDS,APARINDS,2026-06-15,,Apar Industries Ltd.,True
+APLAPOLLO,APLAPOLLO,2026-06-15,,APL Apollo Tubes Ltd.,True
+ASHOKLEY,ASHOKLEY,2026-06-15,,Ashok Leyland Ltd.,True
+ASTRAL,ASTRAL,2026-06-15,,Astral Ltd.,True
+ASTRAMICRO,ASTRAMICRO,2026-06-15,,Astra Microwave Products Ltd.,True
+BDL,BDL,2026-06-15,,Bharat Dynamics Ltd.,True
+BEL,BEL,2026-06-15,,Bharat Electronics Ltd.,True
+BEML,BEML,2026-06-15,,BEML Ltd.,True
+BHEL,BHEL,2026-06-15,,Bharat Heavy Electricals Ltd.,True
+CARBORUNIV,CARBORUNIV,2026-06-15,,Carborundum Universal Ltd.,True
+CGPOWER,CGPOWER,2026-06-15,,CG Power and Industrial Solutions Ltd.,True
+COCHINSHIP,COCHINSHIP,2026-06-15,,Cochin Shipyard Ltd.,True
+CUMMINSIND,CUMMINSIND,2026-06-15,,Cummins India Ltd.,True
+DATAPATTNS,DATAPATTNS,2026-06-15,,Data Patterns (India) Ltd.,True
+ELGIEQUIP,ELGIEQUIP,2026-06-15,,Elgi Equipments Ltd.,True
+ENRIN,ENRIN,2026-06-15,,Siemens Energy India Ltd.,True
+ESCORTS,ESCORTS,2026-06-15,,Escorts Kubota Ltd.,True
+FINCABLES,FINCABLES,2026-06-15,,Finolex Cables Ltd.,True
+FINPIPE,FINPIPE,2026-06-15,2026-09-30,Finolex Industries Ltd.,True
+GRSE,GRSE,2026-06-15,,Garden Reach Shipbuilders & Engineers Ltd.,True
+GVT&D,GVT&D,2026-06-15,,GE Vernova T&D India Ltd.,True
+HAL,HAL,2026-06-15,,Hindustan Aeronautics Ltd.,True
+HBLENGINE,HBLENGINE,2026-06-15,,HBL Engineering Ltd.,True
+HONAUT,HONAUT,2026-06-15,,Honeywell Automation India Ltd.,True
+INOXWIND,INOXWIND,2026-06-15,,Inox Wind Ltd.,True
+JYOTICNC,JYOTICNC,2026-06-15,,Jyoti CNC Automation Ltd.,True
+KAYNES,KAYNES,2026-06-15,,Kaynes Technology India Ltd.,True
+KEI,KEI,2026-06-15,,KEI Industries Ltd.,True
+KIRLOSENG,KIRLOSENG,2026-06-15,,Kirloskar Oil Eng Ltd.,True
+MAZDOCK,MAZDOCK,2026-06-15,,Mazagoan Dock Shipbuilders Ltd.,True
+POLYCAB,POLYCAB,2026-06-15,,Polycab India Ltd.,True
+POWERINDIA,POWERINDIA,2026-06-15,,Hitachi Energy India Ltd.,True
+PRAJIND,PRAJIND,2026-06-15,2026-09-30,Praj Industries Ltd.,True
+PREMIERENE,PREMIERENE,2026-06-15,,Premier Energies Ltd.,True
+PTCIL,PTCIL,2026-06-15,,PTC Industries Ltd.,True
+SIEMENS,SIEMENS,2026-06-15,,Siemens Ltd.,True
+SUPREMEIND,SUPREMEIND,2026-06-15,,Supreme Industries Ltd.,True
+SUZLON,SUZLON,2026-06-15,,Suzlon Energy Ltd.,True
+TDPOWERSYS,TDPOWERSYS,2026-06-15,,TD Power Systems Ltd.,True
+THERMAX,THERMAX,2026-06-15,,Thermax Ltd.,True
+TIMKEN,TIMKEN,2026-06-15,,Timken India Ltd.,True
+TITAGARH,TITAGARH,2026-06-15,,Titagarh Rail Systems Ltd.,True
+TMCV,TMCV,2026-06-15,,Tata Motors Ltd.,True
+TRITURBINE,TRITURBINE,2026-06-15,,Triveni Turbine Ltd.,True
+USHAMART,USHAMART,2026-06-15,,Usha Martin Ltd.,True
+VOLTAMP,VOLTAMP,2026-06-15,,Voltamp Transformers Ltd,True
+WAAREEENER,WAAREEENER,2026-06-15,,Waaree Energies Ltd.,True
+WELCORP,WELCORP,2026-06-15,,Welspun Corp Ltd.,True
+GRINDWELL,GRINDWELL,2026-09-30,,Grindwell Norton Ltd.,False
+MTARTECH,MTARTECH,2026-09-30,,MTAR Technologies Ltd.,False

@@ -1,0 +1,204 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+ABIRLANUVO,ABIRLANUVO,2015-01-01,2015-10-19,Aditya Birla Nuvo Ltd.,True
+ADANIENT,ADANIENT,2015-01-01,2015-05-29,Adani Enterprises Ltd.,True
+ADANIPORTS,ADANIPORTS,2015-01-01,2015-09-28,Adani Ports and Special Economic Zone Ltd.,True
+APOLLOHOSP,APOLLOHOSP,2015-01-01,2017-03-31,Apollo Hospitals Enterprises Ltd.,True
+AUROPHARMA,AUROPHARMA,2015-01-01,2016-04-01,Aurobindo Pharma Ltd.,True
+BAJAJFINSV,BAJAJFINSV,2015-01-01,2018-04-02,Bajaj Finserv Ltd.,True
+BAJAJHLDNG,BAJAJHLDNG,2015-01-01,2016-04-01,Bajaj Holdings & Investment Ltd.,True
+BANKINDIA,BANKINDIA,2015-01-01,2016-04-01,Bank of India,True
+BHARATFORG,BHARATFORG,2015-01-01,2017-03-31,Bharat Forge Ltd.,True
+BOSCHLTD,BOSCHLTD,2015-01-01,2015-05-29,Bosch Ltd.,True
+CANBK,CANBK,2015-01-01,2016-04-01,Canara Bank,True
+CGPOWER,CROMPGREAV,2015-01-01,2015-09-28,CG Power and Industrial Solutions Ltd.,True
+COLPAL,COLPAL,2015-01-01,2024-09-30,Colgate Palmolive (India) Ltd.,True
+CONCOR,CONCOR,2015-01-01,2021-03-31,Container Corporation of India Ltd.,True
+CUMMINSIND,CUMMINSIND,2015-01-01,2018-09-28,Cummins India Ltd.,True
+DABUR,DABUR,2015-01-01,2025-09-30,Dabur India Ltd.,True
+DIVISLAB,DIVISLAB,2015-01-01,2017-09-29,Divi's Laboratories Ltd.,True
+EXIDEIND,EXIDEIND,2015-01-01,2016-04-01,Exide Industries Ltd.,True
+FEDERALBNK,FEDERALBNK,2015-01-01,2016-04-01,Federal Bank Ltd.,True
+GLAXO,GLAXO,2015-01-01,2018-04-02,Glaxosmithkline Pharmaceuticals Ltd.,True
+GLENMARK,GLENMARK,2015-01-01,2018-04-02,Glenmark Pharmaceuticals Ltd.,True
+GODREJCP,GODREJCP,2015-01-01,,Godrej Consumer Products Ltd.,True
+GSKCONS,GSKCONS,2015-01-01,2018-04-02,GlaxoSmithkline Consumer Healthcare Ltd.,True
+HINDPETRO,HINDPETRO,2015-01-01,2017-09-29,Hindustan Petroleum Corporation Ltd.,True
+IDEA,IDEA,2015-01-01,2015-03-27,Vodafone Idea Ltd.,True
+INDUSTOWER,INFRATEL,2015-01-01,2016-04-01,Bharti Infratel Limited,True
+INGVYSYABK,INGVYSYABK,2015-01-01,2015-02-02,ING Vysya Bank Ltd.,True
+JSWSTEEL,JSWSTEEL,2015-01-01,2018-09-28,JSW Steel Ltd.,True
+LICHSGFIN,LICHSGFIN,2015-01-01,2019-03-29,LIC Housing Finance Ltd.,True
+M&MFIN,M&MFIN,2015-01-01,2016-04-01,Mahindra & Mahindra Financial Services Ltd.,True
+MOTHERSON,MOTHERSUMI,2015-01-01,2021-06-30,Samvardhana Motherson International Ltd.,True
+OFSS,OFSS,2015-01-01,2021-03-31,Oracle Financial Services Software Ltd.,True
+OIL,OIL,2015-01-01,2019-03-29,Oil India Ltd.,True
+PETRONET,PETRONET,2015-01-01,2016-04-01,Petronet LNG Ltd.,True
+PFC,PFC,2015-01-01,2018-09-28,Power Finance Corporation Ltd.,True
+RCOM,RCOM,2015-01-01,2016-09-30,Reliance Communications Ltd.,True
+RECLTD,RECLTD,2015-01-01,2016-09-30,Rural Electrification Corporation Ltd.,True
+RELCAPITAL,RELCAPITAL,2015-01-01,2016-04-01,Reliance Capital Ltd.,True
+RELINFRA,RELINFRA,2015-01-01,2016-04-01,Reliance Infrastructure Ltd.,True
+RPOWER,RPOWER,2015-01-01,2015-09-28,Reliance Power Ltd.,True
+SAIL,SAIL,2015-01-01,2019-09-27,Steel Authority of India Ltd.,True
+SHRIRAMFIN,SRTRANSFIN,2015-01-01,2020-09-25,Shriram Transport Finance Co. Ltd.,True
+SIEMENS,SIEMENS,2015-01-01,,Siemens Ltd.,True
+TATACHEM,TATACHEM,2015-01-01,2016-04-01,Tata Chemicals Ltd.,True
+TATACONSUM,TATAGLOBAL,2015-01-01,2016-04-01,Tata Global Beverages Ltd.,True
+TITAN,TITAN,2015-01-01,2018-04-02,Titan Company Ltd.,True
+UBL,UBL,2015-01-01,2017-09-29,United Breweries Ltd.,True
+UNIONBANK,UNIONBANK,2015-01-01,2015-09-28,Union Bank of India,True
+UPL,UPL,2015-01-01,2017-09-29,UPL Ltd.,True
+YESBANK,YESBANK,2015-01-01,2015-03-27,Yes Bank Ltd.,True
+EICHERMOT,EICHERMOT,2015-02-02,2016-04-01,Eicher Motors Ltd.,False
+SAMMAANCAP,IBULHSGFIN,2015-03-27,2017-03-31,Indiabulls Housing Finance Ltd.,False
+UNITDSPR,MCDOWELL-N,2015-03-27,2026-09-30,United Spirits Ltd.,False
+BRITANNIA,BRITANNIA,2015-05-29,2019-03-29,Britannia Industries Ltd.,False
+MRF,MRF,2015-05-29,2016-04-01,MRF Ltd.,False
+ASHOKLEY,ASHOKLEY,2015-09-28,2020-06-26,Ashok Leyland Ltd.,False
+MARICO,MARICO,2015-09-28,2024-09-30,Marico Ltd.,False
+NMDC,NMDC,2015-09-28,2022-08-08,NMDC Ltd.,False
+SUNDARMFIN,SUNDARMFIN,2015-09-28,2016-04-01,Sundaram Finance Ltd.,False
+IOC,IOC,2015-10-19,2017-03-31,Indian Oil Corporation Ltd.,False
+ABB,ABB,2016-04-01,2019-09-27,ABB India Ltd.,False
+BAJFINANCE,BAJFINANCE,2016-04-01,2017-09-29,Bajaj Finance Ltd.,False
+BEL,BEL,2016-04-01,2019-03-29,Bharat Electronics Ltd.,False
+CAIRN,CAIRN,2016-04-01,2016-11-15,Cairn India Ltd.,False
+CASTROLIND,CASTROLIND,2016-04-01,2017-03-31,Castrol India Ltd.,False
+DLF,DLF,2016-04-01,,DLF Ltd.,False
+EMAMILTD,EMAMILTD,2016-04-01,2018-09-28,Emami Ltd.,False
+HINDZINC,HINDZINC,2016-04-01,2021-03-31,Hindustan Zinc Ltd.,False
+NHPC,NHPC,2016-04-01,2020-09-25,NHPC Ltd.,False
+PGHH,PGHH,2016-04-01,2024-03-28,Procter & Gamble Hygiene & Health Care Ltd.,False
+PIDILITIND,PIDILITIND,2016-04-01,,Pidilite Industries Ltd.,False
+PNB,PNB,2016-04-01,2018-09-28,Punjab National Bank,False
+SHREECEM,SHREECEM,2016-04-01,2020-03-19,Shree Cement Ltd.,False
+TORNTPHARM,TORNTPHARM,2016-04-01,2018-04-02,Torrent Pharmaceuticals Ltd.,False
+VEDL,VEDL,2016-04-01,2017-05-26,Vedanta Ltd.,False
+ZYDUSLIFE,CADILAHC,2016-04-01,2022-09-30,Zydus Lifesciences Ltd.,False
+INDIGO,INDIGO,2016-09-30,2025-09-30,InterGlobe Aviation Ltd.,False
+PEL,PEL,2016-09-30,2022-08-08,Piramal Enterprises Ltd.,False
+HAVELLS,HAVELLS,2016-11-15,2026-03-30,Havells India Ltd.,False
+BHEL,BHEL,2017-03-31,2019-09-27,Bharat Heavy Electricals Ltd.,False
+ICICILIFE,ICICIPRULI,2017-03-31,2025-09-30,ICICI Prudential Life Insurance Company Ltd.,False
+IDEA,IDEA,2017-03-31,2020-06-26,Vodafone Idea Ltd.,False
+PETRONET,PETRONET,2017-03-31,2021-09-30,Petronet LNG Ltd.,False
+RECLTD,RECLTD,2017-03-31,2018-09-28,Rural Electrification Corporation Ltd.,False
+SUNTV,SUNTV,2017-05-26,2019-03-29,Sun TV Network Ltd.,False
+ACC,ACC,2017-09-29,2023-09-29,ACC Ltd.,False
+BANKBARODA,BANKBARODA,2017-09-29,2021-03-31,Bank of Baroda,False
+DMART,DMART,2017-09-29,,Avenue Supermarts Ltd.,False
+MRF,MRF,2017-09-29,2019-09-27,MRF Ltd.,False
+TATAPOWER,TATAPOWER,2017-09-29,2018-04-02,Tata Power Co. Ltd.,False
+ABCAPITAL,ABCAPITAL,2018-04-02,2019-03-29,Aditya Birla Capital Ltd.,False
+AMBUJACEM,AMBUJACEM,2018-04-02,,Ambuja Cements Ltd.,False
+AUROPHARMA,AUROPHARMA,2018-04-02,2022-03-31,Aurobindo Pharma Ltd.,False
+BOSCHLTD,BOSCHLTD,2018-04-02,,Bosch Ltd.,False
+GICRE,GICRE,2018-04-02,2021-03-31,General Insurance Corporation of India,False
+LTF,L&TFH,2018-04-02,2020-06-26,L&T Finance Holdings Ltd.,False
+SBILIFE,SBILIFE,2018-04-02,2020-09-25,SBI Life Insurance Company Ltd.,False
+BANDHANBNK,BANDHANBNK,2018-09-28,2023-03-31,Bandhan Bank Ltd.,False
+BIOCON,BIOCON,2018-09-28,2023-03-31,Biocon Ltd.,False
+HDFCLIFE,HDFCLIFE,2018-09-28,2020-07-09,HDFC Standard Life Insurance Company Ltd.,False
+ICICIGI,ICICIGI,2018-09-28,2026-03-30,ICICI Lombard General Insurance Company Ltd.,False
+LUPIN,LUPIN,2018-09-28,2022-09-30,Lupin Ltd.,False
+NIACL,NIACL,2018-09-28,2020-06-26,The New India Assurance Company Ltd.,False
+BAJAJHLDNG,BAJAJHLDNG,2019-03-29,,Bajaj Holdings & Investment Ltd.,False
+DIVISLAB,DIVISLAB,2019-03-29,2020-09-25,Divi's Laboratories Ltd.,False
+HDFCAMC,HDFCAMC,2019-03-29,2023-09-29,HDFC Asset Management Company Ltd.,False
+HINDPETRO,HINDPETRO,2019-03-29,2022-03-31,Hindustan Petroleum Corporation Ltd.,False
+PAGEIND,PAGEIND,2019-03-29,2020-09-25,Page Industries Ltd.,False
+UBL,UBL,2019-03-29,2021-09-30,United Breweries Ltd.,False
+BERGEPAINT,BERGEPAINT,2019-09-27,2024-09-30,Berger Paints India Ltd.,False
+PFC,PFC,2019-09-27,2021-03-31,Power Finance Corporation Ltd.,False
+PNB,PNB,2019-09-27,2022-09-30,Punjab National Bank,False
+SAMMAANCAP,IBULHSGFIN,2019-09-27,2020-06-26,Indiabulls Housing Finance Ltd.,False
+ADANIENSOL,ADANITRANS,2020-03-19,,Adani Energy Solutions Ltd.,False
+ABBOTINDIA,ABBOTINDIA,2020-06-26,2021-09-30,Abbott India Ltd.,False
+IGL,IGL,2020-06-26,2022-03-31,Indraprastha Gas Ltd.,False
+MUTHOOTFIN,MUTHOOTFIN,2020-06-26,2024-03-28,Muthoot Finance Ltd.,False
+NAUKRI,NAUKRI,2020-06-26,2026-03-30,Info Edge (India) Ltd.,False
+TORNTPHARM,TORNTPHARM,2020-06-26,,Torrent Pharmaceuticals Ltd.,False
+SBICARD,SBICARD,2020-07-09,2024-09-30,SBI Cards and Payment Services Ltd.,False
+ADANIGREEN,ADANIGREEN,2020-09-25,,Adani Green Energy Ltd.,False
+ALKEM,ALKEM,2020-09-25,2021-09-30,Alkem Laboratories Ltd.,False
+INDUSTOWER,INFRATEL,2020-09-25,2023-09-29,Bharti Infratel Limited,False
+LTM,LTI,2020-09-25,2023-07-13,LTM Ltd.,False
+TATACONSUM,TATACONSUM,2020-09-25,2021-03-31,Tata Global Beverages Ltd.,False
+ADANIENT,ADANIENT,2021-03-31,2022-09-30,Adani Enterprises Ltd.,False
+APOLLOHOSP,APOLLOHOSP,2021-03-31,2022-03-31,Apollo Hospitals Enterprises Ltd.,False
+GAIL,GAIL,2021-03-31,,GAIL (India) Ltd.,False
+JUBLFOOD,JUBLFOOD,2021-03-31,2022-09-30,Jubilant Foodworks Ltd.,False
+MRF,MRF,2021-03-31,2021-09-30,MRF Ltd.,False
+VEDL,VEDL,2021-03-31,,Vedanta Ltd.,False
+YESBANK,YESBANK,2021-03-31,2022-03-31,Yes Bank Ltd.,False
+GLAND,GLAND,2021-06-30,2023-03-31,Gland Pharma Ltd.,False
+BANKBARODA,BANKBARODA,2021-09-30,,Bank of Baroda,False
+CHOLAFIN,CHOLAFIN,2021-09-30,,Cholamandalam Investment and Finance Company Ltd.,False
+JINDALSTEL,JINDALSTEL,2021-09-30,2022-03-31,Jindal Steel Ltd.,False
+PIIND,PIIND,2021-09-30,2024-03-28,,False
+SAIL,SAIL,2021-09-30,2022-09-30,Steel Authority of India Ltd.,False
+ETERNAL,ZOMATO,2022-03-31,2025-03-28,Zomato Ltd.,False
+IOC,IOC,2022-03-31,,Indian Oil Corporation Ltd.,False
+MINDTREE,MINDTREE,2022-03-31,2022-09-30,MindTree Ltd.,False
+NYKAA,NYKAA,2022-03-31,2023-09-29,FSN E-Commerce Ventures Ltd.,False
+PAYTM,PAYTM,2022-03-31,2023-03-31,One 97 Communications Ltd.,False
+SRF,SRF,2022-03-31,2024-09-30,SRF Ltd.,False
+LICI,LICI,2022-08-08,2026-03-30,Life Insurance Corporation of India,False
+TATAPOWER,TATAPOWER,2022-08-08,,Tata Power Co. Ltd.,False
+ATGL,ATGL,2022-09-30,2025-03-28,Adani Total Gas Ltd.,False
+BEL,BEL,2022-09-30,2024-09-30,Bharat Electronics Ltd.,False
+HAL,HAL,2022-09-30,,Hindustan Aeronautics Ltd.,False
+IRCTC,IRCTC,2022-09-30,2025-03-28,Indian Railway Catering and Tourism Corporation Ltd.,False
+MOTHERSON,MOTHERSON,2022-09-30,,Samvardhana Motherson International Ltd.,False
+MPHASIS,MPHASIS,2022-09-30,2023-03-31,MphasiS Ltd.,False
+SHREECEM,SHREECEM,2022-09-30,2026-09-30,Shree Cement Ltd.,False
+ABB,ABB,2023-03-31,,ABB India Ltd.,False
+AWL,AWL,2023-03-31,2024-03-28,Adani Wilmar Ltd.,False
+CANBK,CANBK,2023-03-31,,Canara Bank,False
+PAGEIND,PAGEIND,2023-03-31,2023-09-29,Page Industries Ltd.,False
+VBL,VBL,2023-03-31,,Varun Beverages Ltd.,False
+JINDALSTEL,JINDALSTEL,2023-07-13,,Jindal Steel Ltd.,False
+PNB,PNB,2023-09-29,,Punjab National Bank,False
+SHRIRAMFIN,SHRIRAMFIN,2023-09-29,2024-03-28,Shriram Transport Finance Co. Ltd.,False
+TRENT,TRENT,2023-09-29,2024-09-30,Trent Ltd.,False
+TVSMOTOR,TVSMOTOR,2023-09-29,,TVS Motor Company Ltd.,False
+ZYDUSLIFE,ZYDUSLIFE,2023-09-29,,Zydus Lifesciences Ltd.,False
+ADANIPOWER,ADANIPOWER,2024-03-28,,Adani Power Ltd.,False
+IRFC,IRFC,2024-03-28,,Indian Railway Finance Corporation Ltd.,False
+JIOFIN,JIOFIN,2024-03-28,2025-03-28,Jio Financial Services Ltd.,False
+PFC,PFC,2024-03-28,,Power Finance Corporation Ltd.,False
+RECLTD,RECLTD,2024-03-28,2026-09-30,Rural Electrification Corporation Ltd.,False
+BHEL,BHEL,2024-09-30,2025-03-28,Bharat Heavy Electricals Ltd.,False
+DIVISLAB,DIVISLAB,2024-09-30,,Divi's Laboratories Ltd.,False
+JSWENERGY,JSWENERGY,2024-09-30,2026-03-30,JSW Energy Ltd.,False
+LODHA,LODHA,2024-09-30,2026-09-30,Macrotech Developers Ltd.,False
+LTM,LTIM,2024-09-30,,LTM Ltd.,False
+NHPC,NHPC,2024-09-30,2025-03-28,NHPC Ltd.,False
+UNIONBANK,UNIONBANK,2024-09-30,2025-03-28,Union Bank of India,False
+BAJAJHFL,BAJAJHFL,2025-03-28,2026-03-30,Bajaj Housing Finance Ltd.,False
+BPCL,BPCL,2025-03-28,,Bharat Petroleum Corporation Ltd.,False
+BRITANNIA,BRITANNIA,2025-03-28,,Britannia Industries Ltd.,False
+CGPOWER,CGPOWER,2025-03-28,,CG Power and Industrial Solutions Ltd.,False
+HYUNDAI,HYUNDAI,2025-03-28,,Hyundai Motor India Ltd.,False
+INDHOTEL,INDHOTEL,2025-03-28,2026-09-30,Indian Hotels Co. Ltd.,False
+SWIGGY,SWIGGY,2025-03-28,2025-09-30,Swiggy Ltd.,False
+ENRIN,DUMMYSIEMS,2025-04-07,2025-06-27,Siemens Energy India Ltd.,False
+ENRIN,ENRIN,2025-09-30,,Siemens Energy India Ltd.,False
+HINDZINC,HINDZINC,2025-09-30,,Hindustan Zinc Ltd.,False
+MAZDOCK,MAZDOCK,2025-09-30,,Mazagoan Dock Shipbuilders Ltd.,False
+SOLARINDS,SOLARINDS,2025-09-30,,Solar Industries India Ltd.,False
+CUMMINSIND,CUMMINSIND,2026-03-30,,Cummins India Ltd.,False
+HDFCAMC,HDFCAMC,2026-03-30,,HDFC Asset Management Company Ltd.,False
+MUTHOOTFIN,MUTHOOTFIN,2026-03-30,,Muthoot Finance Ltd.,False
+TATACAP,TATACAP,2026-03-30,,Tata Capital Ltd.,False
+TMCV,TMCV,2026-03-30,,Tata Motors Ltd.,False
+UNIONBANK,UNIONBANK,2026-03-30,,Union Bank of India,False
+VAML,DUMMYVEDL1,2026-04-30,2026-06-23,Vedanta Aluminium Metal Ltd.,False
+VEDPOWER,DUMMYVEDL2,2026-04-30,2026-06-19,Talwandi Sabo Power (Vedanta Power) spun off from Vedanta,False
+VISL,DUMMYVEDL4,2026-04-30,2026-06-19,Vedanta Iron and Steel spun off from Vedanta,False
+VOGL,DUMMYVEDL3,2026-04-30,2026-06-24,Malco Energy (Vedanta Oil and Gas) spun off from Vedanta,False
+IDEA,IDEA,2026-09-30,,Vodafone Idea Ltd.,False
+POLYCAB,POLYCAB,2026-09-30,,Polycab India Ltd.,False
+POWERINDIA,POWERINDIA,2026-09-30,,Hitachi Energy India Ltd.,False
+VAML,VAML,2026-09-30,,Vedanta Aluminium Metal Ltd.,False
+WIPRO,WIPRO,2026-09-30,,Wipro Ltd.,False

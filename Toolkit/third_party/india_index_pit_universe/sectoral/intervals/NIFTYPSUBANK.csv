@@ -1,0 +1,23 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+ALBK,ALBK,2015-01-01,2018-09-28,Allahabad Bank,True
+ANDHRABANK,ANDHRABANK,2015-01-01,2018-09-28,Andhra Bank,True
+BANKBARODA,BANKBARODA,2015-01-01,,Bank of Baroda,True
+BANKINDIA,BANKINDIA,2015-01-01,,Bank of India,True
+CANBK,CANBK,2015-01-01,,Canara Bank,True
+IDBI,IDBI,2015-01-01,2019-03-29,IDBI Bank Ltd.,True
+IOB,IOB,2015-01-01,2016-09-30,Indian Overseas Bank,True
+ORIENTBANK,ORIENTBANK,2015-01-01,2019-12-27,Oriental Bank of Commerce,True
+PNB,PNB,2015-01-01,,Punjab National Bank,True
+SBIN,SBIN,2015-01-01,,State Bank of India,True
+SYNDIBANK,SYNDIBANK,2015-01-01,2019-12-27,Syndicate Bank,True
+UNIONBANK,UNIONBANK,2015-01-01,,Union Bank of India,True
+INDIANB,INDIANB,2017-09-29,,Indian Bank,False
+CENTRALBK,CENTRALBK,2018-09-28,,Central Bank of India,False
+VIJAYABANK,VIJAYABANK,2018-09-28,2019-01-28,Vijaya Bank,False
+J&KBANK,J&KBANK,2019-01-28,2022-03-31,Jammu & Kashmir Bank Ltd.,False
+ALBK,ALBK,2019-03-29,2019-12-27,Allahabad Bank,False
+IOB,IOB,2019-12-27,,Indian Overseas Bank,False
+MAHABANK,MAHABANK,2019-12-27,,Bank of Maharashtra,False
+PSB,PSB,2019-12-27,2020-06-26,Punjab & Sind Bank,False
+UCOBANK,UCOBANK,2019-12-27,,UCO Bank,False
+PSB,PSB,2021-03-31,,Punjab & Sind Bank,False

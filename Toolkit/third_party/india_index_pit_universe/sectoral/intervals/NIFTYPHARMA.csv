@@ -1,0 +1,33 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+AUROPHARMA,AUROPHARMA,2015-01-01,,Aurobindo Pharma Ltd.,True
+CIPLA,CIPLA,2015-01-01,,Cipla Ltd.,True
+DIVISLAB,DIVISLAB,2015-01-01,,Divi's Laboratories Ltd.,True
+DRREDDY,DRREDDY,2015-01-01,,Dr. Reddy's Laboratories Ltd.,True
+GLAXO,GLAXO,2015-01-01,2018-04-02,Glaxosmithkline Pharmaceuticals Ltd.,True
+GLENMARK,GLENMARK,2015-01-01,2020-06-26,Glenmark Pharmaceuticals Ltd.,True
+LUPIN,LUPIN,2015-01-01,,Lupin Ltd.,True
+PEL,PEL,2015-01-01,2020-06-26,Piramal Enterprises Ltd.,True
+SUNPHARMA,SUNPHARMA,2015-01-01,,Sun Pharmaceutical Industries Ltd.,True
+ZYDUSLIFE,CADILAHC,2015-01-01,,Zydus Lifesciences Ltd.,True
+BIOCON,BIOCON,2018-04-02,,Biocon Ltd.,False
+ALKEM,ALKEM,2020-06-26,,Alkem Laboratories Ltd.,False
+TORNTPHARM,TORNTPHARM,2020-06-26,,Torrent Pharmaceuticals Ltd.,False
+ABBOTINDIA,ABBOTINDIA,2021-09-30,,Abbott India Ltd.,False
+APLLTD,APLLTD,2021-09-30,2022-09-30,,False
+GLAND,GLAND,2021-09-30,,Gland Pharma Ltd.,False
+GLENMARK,GLENMARK,2021-09-30,,Glenmark Pharmaceuticals Ltd.,False
+GRANULES,GRANULES,2021-09-30,2025-09-30,,False
+IPCALAB,IPCALAB,2021-09-30,,Ipca Laboratories Ltd.,False
+LAURUSLABS,LAURUSLABS,2021-09-30,,Laurus Labs Ltd.,False
+NATCOPHARM,NATCOPHARM,2021-09-30,2025-09-30,,False
+PFIZER,PFIZER,2021-09-30,2024-03-28,,False
+STAR,STAR,2021-09-30,2022-09-30,,False
+GLAXO,GLAXO,2022-09-30,2024-03-28,Glaxosmithkline Pharmaceuticals Ltd.,False
+SANOFI,SANOFI,2022-09-30,2024-09-30,Sanofi India Ltd.,False
+JBCHEPHARM,JBCHEPHARM,2024-03-28,2026-07-17,J.B. Chemicals & Pharmaceuticals Ltd.,False
+MANKIND,MANKIND,2024-03-28,,Mankind Pharma Ltd.,False
+SANOFICONR,DUMMYSANOF,2024-06-13,2024-09-23,Sanofi Consumer Healthcare spun off from Sanofi India,False
+AJANTPHARM,AJANTPHARM,2024-09-30,,Ajanta Pharmaceuticals Ltd.,False
+PPLPHARMA,PPLPHARMA,2025-09-30,,Piramal Pharma Ltd.,False
+WOCKPHARMA,WOCKPHARMA,2025-09-30,,Wockhardt Ltd.,False
+SAILIFE,SAILIFE,2026-07-17,,Sai Life Sciences Ltd.,False

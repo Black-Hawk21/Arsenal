@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/trade_record.db
+data/external/
+data/KILL

@@ -1,0 +1,3 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYMSHEALTH,2023-08-11 20:46,2023-08-11,https://www.niftyindices.com/IndexConstituent/ind_niftymidsmallhealthcare_list.csv,30,30,STALE_FILE_MATCH,0,ERIS MEDPLUS PGHL SOLARA STAR VIYASH,ASTERDM BIOCON GLAND LUPIN PPLPHARMA ZYDUSLIFE,2022-08-03
+NIFTYMSHEALTH,2026-05-05 00:31,2026-05-05,https://niftyindices.com/IndexConstituent/ind_niftymidsmallhealthcare_list.csv,30,30,MATCH,0,,,

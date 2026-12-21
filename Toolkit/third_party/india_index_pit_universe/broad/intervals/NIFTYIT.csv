@@ -1,0 +1,36 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+BSOFT,KPIT,2015-01-01,2015-05-29,KPIT Technologies Ltd.,True
+CMC,CMC,2015-01-01,2015-03-27,CMC Ltd.,True
+COFORGE,NIITTECH,2015-01-01,2015-05-29,Coforge Ltd.,True
+CYIENT,CYIENT,2015-01-01,2016-09-30,Cyient Ltd.,True
+ECLERX,ECLERX,2015-01-01,2015-05-29,eClerx Services Ltd.,True
+HCLTECH,HCLTECH,2015-01-01,,HCL Technologies Ltd.,True
+HEXAWARE,HEXAWARE,2015-01-01,2015-05-29,Hexaware Technologies Ltd.,True
+INFY,INFY,2015-01-01,,Infosys Ltd.,True
+JUSTDIAL,JUSTDIAL,2015-01-01,2017-09-29,Justdial Ltd.,True
+MINDTREE,MINDTREE,2015-01-01,2022-09-30,MindTree Ltd.*,True
+MPHASIS,MPHASIS,2015-01-01,2015-05-29,MphasiS Ltd.,True
+NAUKRI,NAUKRI,2015-01-01,2016-09-30,Info Edge (India) Ltd.,True
+OFSS,OFSS,2015-01-01,2019-09-27,Oracle Financial Services Software Ltd.,True
+PERSISTENT,PERSISTENT,2015-01-01,2015-05-29,Persistent Systems Ltd.,True
+ROLTA,ROLTA,2015-01-01,2015-05-29,Rolta India Ltd.,True
+TATAELXSI,TATAELXSI,2015-01-01,2015-05-29,Tata Elxsi Ltd.,True
+TCS,TCS,2015-01-01,,Tata Consultancy Services Ltd.,True
+TECHM,TECHM,2015-01-01,,Tech Mahindra Ltd.,True
+VAKRANGEE,VAKRANGEE,2015-01-01,2015-03-27,Vakrangee Ltd.,True
+WIPRO,WIPRO,2015-01-01,,Wipro Ltd.,True
+FSL,FSL,2015-03-27,2015-05-29,Firstsource Solutions Ltd.,False
+POLARIS,POLARIS,2015-03-27,2015-05-29,Polaris Financial Technology Ltd.,False
+BSOFT,KPIT,2016-09-30,2018-09-28,KPIT Technologies Ltd.,False
+TATAELXSI,TATAELXSI,2016-09-30,2020-06-26,Tata Elxsi Ltd.,False
+CCAVENUE,INFIBEAM,2017-09-29,2019-09-27,Infibeam Incorporation Ltd.,False
+COFORGE,NIITTECH,2018-09-28,,Coforge Ltd.,False
+HEXAWARE,HEXAWARE,2019-09-27,2020-06-26,Hexaware Technologies Ltd.,False
+JUSTDIAL,JUSTDIAL,2019-09-27,2020-06-26,Justdial Ltd.,False
+LTM,LTI,2020-06-26,,LTM Ltd.,False
+MPHASIS,MPHASIS,2020-06-26,,MphasiS Ltd.,False
+NAUKRI,NAUKRI,2020-06-26,2021-03-31,Info Edge (India) Ltd.,False
+OFSS,OFSS,2021-03-31,2021-09-30,Oracle Financial Services Software Ltd.,False
+LTTS,LTTS,2021-09-30,2025-03-28,,False
+PERSISTENT,PERSISTENT,2022-09-30,,Persistent Systems Ltd.,False
+OFSS,OFSS,2025-03-28,,Oracle Financial Services Software Ltd.,False

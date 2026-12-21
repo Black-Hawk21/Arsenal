@@ -1,0 +1,6 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYSMALLCAP250,2018-03-09 12:17,2018-03-09,http://www.niftyindices.com:80/IndexConstituent/ind_niftysmallcap250list.csv,250,250,MATCH,0,,,
+NIFTYSMALLCAP250,2019-02-02 05:56,2019-02-02,http://niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv,250,250,MATCH,0,,,
+NIFTYSMALLCAP250,2024-07-08 06:26,2024-07-08,https://niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv,251,251,MATCH,0,,,
+NIFTYSMALLCAP250,2026-09-08 22:10,2026-09-08,https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv,251,251,MATCH,0,,,
+NIFTYSMALLCAP250,2026-10-12 20:46,2026-10-12,https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv,251,251,MATCH,0,,,

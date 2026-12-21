@@ -1,0 +1,17 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+ACC,ACC,2026-02-16,,ACC Ltd.,True
+AMBUJACEM,AMBUJACEM,2026-02-16,,Ambuja Cements Ltd.,True
+BIRLACORPN,BIRLACORPN,2026-02-16,,Birla Corporation Ltd.,True
+DALBHARAT,DALBHARAT,2026-02-16,,Dalmia Bharat Ltd.,True
+GRASIM,GRASIM,2026-02-16,,Grasim Industries Ltd.,True
+INDIACEM,INDIACEM,2026-02-16,,India Cements Ltd.,True
+JKCEMENT,JKCEMENT,2026-02-16,,J.K. Cement Ltd.,True
+JKLAKSHMI,JKLAKSHMI,2026-02-16,2026-09-30,JK Lakshmi Cement Ltd.,True
+JSWCEMENT,JSWCEMENT,2026-02-16,,JSW Cement Ltd.,True
+NUVOCO,NUVOCO,2026-02-16,,Nuvoco Vistas Corporation Ltd.,True
+ORIENTCEM,ORIENTCEM,2026-02-16,2026-09-30,Orient Cement Ltd.,True
+PRSMJOHNSN,PRSMJOHNSN,2026-02-16,2026-09-30,Prism Johnson Ltd.,True
+RAMCOCEM,RAMCOCEM,2026-02-16,,The Ramco Cements Ltd.,True
+SHREECEM,SHREECEM,2026-02-16,,Shree Cement Ltd.,True
+STARCEMENT,STARCEMENT,2026-02-16,2026-09-30,Star Cement Ltd.,True
+ULTRACEMCO,ULTRACEMCO,2026-02-16,,UltraTech Cement Ltd.,True

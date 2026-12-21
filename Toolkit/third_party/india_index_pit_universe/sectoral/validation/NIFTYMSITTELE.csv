@@ -1,0 +1,2 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYMSITTELE,2023-08-10 21:00,2023-08-10,https://www.niftyindices.com/IndexConstituent/ind_niftymidsmallitAndtelecom_list.csv,20,20,STALE_FILE_MATCH,0,FSL MASTEK STLTECH ZENSARTECH,AFFLE TANLA TEJASNET TTML,2022-08-03

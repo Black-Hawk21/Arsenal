@@ -1,0 +1,35 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+ABBOTINDIA,ABBOTINDIA,2020-11-18,2021-09-30,Abbott India Ltd.,True
+ALKEM,ALKEM,2020-11-18,,Alkem Laboratories Ltd.,True
+APOLLOHOSP,APOLLOHOSP,2020-11-18,,Apollo Hospitals Enterprise Ltd.,True
+AUROPHARMA,AUROPHARMA,2020-11-18,,Aurobindo Pharma Ltd.,True
+BIOCON,BIOCON,2020-11-18,,Biocon Ltd.,True
+CIPLA,CIPLA,2020-11-18,,Cipla Ltd.,True
+DIVISLAB,DIVISLAB,2020-11-18,,Divi's Laboratories Ltd.,True
+DRREDDY,DRREDDY,2020-11-18,,Dr. Reddy's Laboratories Ltd.,True
+FORTIS,FORTIS,2020-11-18,2021-09-30,Fortis Healthcare Ltd.,True
+GLAXO,GLAXO,2020-11-18,2021-03-31,Glaxosmithkline Pharmaceuticals Ltd.,True
+GLENMARK,GLENMARK,2020-11-18,,Glenmark Pharmaceuticals Ltd.,True
+IPCALAB,IPCALAB,2020-11-18,,Ipca Laboratories Ltd.,True
+LALPATHLAB,LALPATHLAB,2020-11-18,2025-03-28,Dr. Lal Path Labs Ltd.,True
+LUPIN,LUPIN,2020-11-18,,Lupin Ltd.,True
+NATCOPHARM,NATCOPHARM,2020-11-18,2021-09-30,,True
+PFIZER,PFIZER,2020-11-18,2022-09-30,Pfizer Ltd.,True
+SANOFI,SANOFI,2020-11-18,2021-09-30,,True
+SUNPHARMA,SUNPHARMA,2020-11-18,,Sun Pharmaceutical Industries Ltd.,True
+TORNTPHARM,TORNTPHARM,2020-11-18,,Torrent Pharmaceuticals Ltd.,True
+ZYDUSLIFE,CADILAHC,2020-11-18,,Zydus Lifesciences Ltd.,True
+LAURUSLABS,LAURUSLABS,2021-03-31,,Laurus Labs Ltd.,False
+APLLTD,APLLTD,2021-09-30,2022-03-31,,False
+GRANULES,GRANULES,2021-09-30,2025-09-30,,False
+METROPOLIS,METROPOLIS,2021-09-30,2025-03-28,,False
+STAR,STAR,2021-09-30,2022-03-31,,False
+ABBOTINDIA,ABBOTINDIA,2022-03-31,,Abbott India Ltd.,False
+SYNGENE,SYNGENE,2022-03-31,2026-09-30,Syngene International Ltd.,False
+GLAND,GLAND,2022-09-30,2023-03-31,Gland Pharma Ltd.,False
+MAXHEALTH,MAXHEALTH,2023-03-31,,Max Healthcare Institute Ltd.,False
+FORTIS,FORTIS,2025-03-28,,Fortis Healthcare Ltd.,False
+MANKIND,MANKIND,2025-03-28,,Mankind Pharma Ltd.,False
+PPLPHARMA,PPLPHARMA,2025-09-30,2026-09-30,Piramal Pharma Ltd.,False
+GLAND,GLAND,2026-09-30,,Gland Pharma Ltd.,False
+KIMS,KIMS,2026-09-30,,Krishna Institute of Medical Sciences Ltd.,False

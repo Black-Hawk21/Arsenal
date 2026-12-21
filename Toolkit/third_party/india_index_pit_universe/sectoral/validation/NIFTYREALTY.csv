@@ -1,0 +1,10 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYREALTY,2014-07-09 09:35,2014-07-09,http://nseindia.com/content/indices/ind_cnxrealtylist.csv,10,10,MATCH,0,,,
+NIFTYREALTY,2015-03-25 08:09,2015-03-25,http://nseindia.com/content/indices/ind_cnxrealtylist.csv,10,10,MATCH,0,,,
+NIFTYREALTY,2017-11-13 15:56,2017-11-13,http://www.niftyindices.com:80/IndexConstituent/ind_niftyrealtylist.csv,10,10,MATCH,0,,,
+NIFTYREALTY,2018-09-04 03:19,2018-09-04,http://www.niftyindices.com:80/IndexConstituent/ind_niftyrealtylist.csv,10,10,MATCH,0,,,
+NIFTYREALTY,2019-02-01 22:33,2019-02-01,http://niftyindices.com/IndexConstituent/ind_niftyrealtylist.csv,10,10,MATCH,0,,,
+NIFTYREALTY,2019-03-26 05:55,2019-03-26,http://niftyindices.com:80/IndexConstituent/ind_niftyrealtylist.csv,10,10,MATCH,0,,,
+NIFTYREALTY,2023-08-11 18:33,2023-08-11,https://www.niftyindices.com/IndexConstituent/ind_niftyrealtylist.csv,10,10,MATCH,0,,,
+NIFTYREALTY,2023-08-12 22:05,2023-08-12,http://www.niftyindices.com/IndexConstituent/ind_niftyrealtylist.csv,10,10,MATCH,0,,,
+NIFTYREALTY,2024-04-14 02:17,2024-04-14,https://niftyindices.com/IndexConstituent/ind_niftyrealtylist.csv,10,10,MATCH,0,,,

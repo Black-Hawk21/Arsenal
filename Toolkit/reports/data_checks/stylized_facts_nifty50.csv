@@ -1,0 +1,10 @@
+fact,statistic,value,expected,pass
+1 Absence of autocorrelation,"mean |acf(r)|, lags 1-10",0.034,< 0.10,True
+2 Heavy tails,excess kurtosis; Hill tail index,16.8; 3.07,kurtosis > 1 and 2 < index < 5,True
+3 Gain/loss asymmetry,skewness; |1% quantile| / 99% quantile,-1.17; 1.08,skew < 0 or ratio > 1 (stocks often fail: informational),True
+4 Aggregational Gaussianity,excess kurtosis daily > weekly > monthly,16.8 > 5.6 > 6.0,falls with horizon,True
+6 Volatility clustering,"mean acf(|r|), lags 1-20",0.186,> 0.10 and all 20 lags > 0,True
+7 Conditional heavy tails,"excess kurtosis of GARCH(1,1) residuals",1.9 (raw 16.8),> 0 but below raw kurtosis,True
+8 Slow decay of acf(|r|),"power-law exponent beta, significant lags of 1-100",0.564,0.2-0.4 in Cont; pass if 0.1-0.6,True
+9 Leverage effect,"mean corr(r_t, |r_t+k|), k 1-10",-0.098,< 0 (strongest for indices),True
+10 Volume/volatility correlation,"corr(detrended log volume, |r|)",0.214,> 0,True

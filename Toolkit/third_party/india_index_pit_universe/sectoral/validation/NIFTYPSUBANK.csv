@@ -1,0 +1,8 @@
+index,capture_ist,date,url,snapshot_count,reconstructed_count,result,date_shift_days,in_snapshot_not_reconstructed,in_reconstructed_not_snapshot,stale_matches_state_from
+NIFTYPSUBANK,2017-11-13 16:19,2017-11-13,http://www.niftyindices.com:80/IndexConstituent/ind_niftypsubanklist.csv,12,12,MATCH,0,,,
+NIFTYPSUBANK,2018-02-13 09:06,2018-02-13,http://www.niftyindices.com:80/IndexConstituent/ind_niftypsubanklist.csv,12,12,MATCH,0,,,
+NIFTYPSUBANK,2018-02-14 19:48,2018-02-14,http://www.niftyindices.com:80/IndexConstituent/ind_niftypsubanklist.csv,12,12,MATCH,0,,,
+NIFTYPSUBANK,2019-02-02 03:48,2019-02-02,http://niftyindices.com/IndexConstituent/ind_niftypsubanklist.csv,12,12,MATCH,0,,,
+NIFTYPSUBANK,2019-03-12 19:40,2019-03-12,http://niftyindices.com:80/IndexConstituent/ind_niftypsubanklist.csv,12,12,MATCH,0,,,
+NIFTYPSUBANK,2023-08-09 04:44,2023-08-09,https://www.niftyindices.com/IndexConstituent/ind_niftypsubanklist.csv,12,12,MATCH,0,,,
+NIFTYPSUBANK,2023-08-12 22:03,2023-08-12,http://www.niftyindices.com/IndexConstituent/ind_niftypsubanklist.csv,12,12,MATCH,0,,,

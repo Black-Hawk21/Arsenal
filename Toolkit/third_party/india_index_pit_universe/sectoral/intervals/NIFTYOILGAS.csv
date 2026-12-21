@@ -1,0 +1,22 @@
+current_symbol,symbol_at_entry,start,end,company,start_is_index_start
+AEGISLOG,AEGISCHEM,2020-01-15,2021-03-31,Aegis Logistics Ltd.,True
+ATGL,ADANIGAS,2020-01-15,,Adani Total Gas Ltd.,True
+BPCL,BPCL,2020-01-15,,Bharat Petroleum Corporation Ltd.,True
+CASTROLIND,CASTROLIND,2020-01-15,,Castrol India Ltd.,True
+GAIL,GAIL,2020-01-15,,GAIL (India) Ltd.,True
+GSPL,GSPL,2020-01-15,2026-05-12,Gujarat State Petronet Ltd.,True
+GUJENERGY,GUJGASLTD,2020-01-15,2026-03-30,Gujarat Gas Ltd.,True
+HINDPETRO,HINDPETRO,2020-01-15,,Hindustan Petroleum Corporation Ltd.,True
+IGL,IGL,2020-01-15,,Indraprastha Gas Ltd.,True
+IOC,IOC,2020-01-15,,Indian Oil Corporation Ltd.,True
+MGL,MGL,2020-01-15,,Mahanagar Gas Ltd.,True
+OIL,OIL,2020-01-15,,Oil India Ltd.,True
+ONGC,ONGC,2020-01-15,,Oil & Natural Gas Corporation Ltd.,True
+PETRONET,PETRONET,2020-01-15,,Petronet LNG Ltd.,True
+RELIANCE,RELIANCE,2020-01-15,,Reliance Industries Ltd.,True
+GULFOILLUB,GULFOILLUB,2021-03-31,2021-09-30,Gulf Oil Lubricants India Ltd.,False
+MRPL,MRPL,2021-09-30,2022-03-31,,False
+AEGISLOG,AEGISCHEM,2022-03-31,,Aegis Logistics Ltd.,False
+JIOFIN,DUMMYREL,2023-07-20,2023-09-07,Jio Financial Services spun off from Reliance Industries,False
+CHENNPETRO,CHENNPETRO,2026-03-30,,Chennai Petroleum Corporation Ltd.,False
+AEGISVOPAK,AEGISVOPAK,2026-05-12,,Aegis Vopak Terminals Ltd.,False
