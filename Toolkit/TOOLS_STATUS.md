@@ -3,6 +3,25 @@
 Copy = taken unchanged. Adapt = copied and changed. Build = written here.
 Paper column: tracker number, in repo (yes) or still missing (no).
 
+## Production tools (second build)
+
+| Tool | How | Status | Where |
+|---|---|---|---|
+| Backtest engine | Copy **bt** 1.4.1 (MIT) + connector | Done; agrees with the draft engine (tests) | `arsenal/engines/bt_engine.py`, `scripts/backtest.py` |
+| Indian charges in backtests | Copy **OpenAlgo** 2.4.1 cost model (MIT) | Done; matches roadmap table and `arsenal/costs.py` | `bt_engine.charges` |
+| Data update | Copy EOD2 sync + build: never-delete mirror, ISIN merge | Done; rebuild reproduces the shipped database exactly | `arsenal/data/pipeline.py`, `scripts/update_data.py` |
+| New corporate actions | Copy jugaad-data | Written, untested here (NSE blocked) | `pipeline.refresh_actions` |
+| Monthly session | Build | Done; paper run on real data tested | `arsenal/live/session.py`, `scripts/monthly_session.py` |
+| Kite basket (one click, you confirm) | Build on Zerodha's documented basket POST | Done; not tried against Kite (no account here) | `arsenal/live/basket.py` |
+| NSE tick sizes | Build from NSE circular | Done | `arsenal/live/ticks.py` |
+| Holdings / tradebook import | Build | Done (Kite CSV, Console CSV/XLSX) | `arsenal/live/zerodha.py` |
+| Kite Connect read (holdings, cash, trades) | Copy `kiteconnect` (official) | Written, untested here | `zerodha.KiteReader` |
+| Fill matching, costs vs assumption, reconciliation | Build | Done | `arsenal/trading/record.py`, `scripts/import_fills.py` |
+| Monthly review, live vs bt replay | Build | Done | `scripts/monthly_review.py` |
+| TRI benchmark, IIMA factor check | Build | Done, waits for your files in data/external | `arsenal/data/external.py`, `scripts/factor_check.py` |
+
+## First build
+
 | # | Tool | How | Status | Where | Papers |
 |---|---|---|---|---|---|
 | 1 | Daily NSE prices, split/bonus adjusted | Copy EOD2 data + code | Done | `third_party/eod2`, `data/arsenal.db` | - |

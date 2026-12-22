@@ -104,10 +104,24 @@ def classify(subject: str) -> dict:
             "dividend_rs": div_rs, "dividend_pct": div_pct}
 
 
-def load_actions(db_path: Path) -> pd.DataFrame:
+def _row(name: str, subject: str, d) -> dict:
+    c = classify(subject or "")
+    factor = 1.0
+    if c["split_factor"]:
+        factor *= c["split_factor"]
+    if c["bonus_factor"]:
+        factor *= c["bonus_factor"]
+    return {"symbol": str(name).upper(), "ex_date": pd.Timestamp(d), "subject": subject,
+            "factor": factor if factor != 1.0 else None,
+            "dividend_rs": c["dividend_rs"], "dividend_pct": c["dividend_pct"]}
+
+
+def load_actions(db_path: Path, extra_csv: Path | None = None) -> pd.DataFrame:
     """All actions as one table: symbol, ex_date, subject and the parsed numbers.
 
     `factor` combines split and bonus (a "Bonus 1:1 / Split 10 to 2" line gives 2 x 5).
+    extra_csv (symbol, ex_date, subject): newer actions, e.g. from
+    scripts/update_data.py --refresh-actions; rows already in the database are ignored.
     """
     con = sqlite3.connect(str(db_path))
     rows = con.execute(
@@ -115,24 +129,17 @@ def load_actions(db_path: Path) -> pd.DataFrame:
         "WHERE a.exDate IS NOT NULL"
     ).fetchall()
     con.close()
-    out = []
-    for name, subject, ex in rows:
-        d = datetime.fromtimestamp(int(ex), tz=IST).date()
-        c = classify(subject or "")
-        factor = 1.0
-        if c["split_factor"]:
-            factor *= c["split_factor"]
-        if c["bonus_factor"]:
-            factor *= c["bonus_factor"]
-        out.append({
-            "symbol": name.upper(),
-            "ex_date": pd.Timestamp(d),
-            "subject": subject,
-            "factor": factor if factor != 1.0 else None,
-            "dividend_rs": c["dividend_rs"],
-            "dividend_pct": c["dividend_pct"],
-        })
+    out = [_row(n, subj, datetime.fromtimestamp(int(ex), tz=IST).date()) for n, subj, ex in rows]
     df = pd.DataFrame(out)
+    if extra_csv is not None and Path(extra_csv).exists():
+        x = pd.read_csv(extra_csv)
+        x["ex_date"] = pd.to_datetime(x["ex_date"], dayfirst=True, format="mixed", errors="coerce")
+        x = x.dropna(subset=["ex_date"])
+        seen = set(zip(df["symbol"], df["ex_date"], df["subject"].str.lower()))
+        add = [_row(r.symbol, r.subject, r.ex_date) for r in x.itertuples()
+               if (str(r.symbol).upper(), r.ex_date, str(r.subject).lower()) not in seen]
+        if add:
+            df = pd.concat([df, pd.DataFrame(add)], ignore_index=True)
     return df.sort_values(["symbol", "ex_date"]).reset_index(drop=True)
 
 

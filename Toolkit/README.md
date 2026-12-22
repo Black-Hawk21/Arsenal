@@ -1,127 +1,165 @@
-# Arsenal toolkit, first build (21 Dec 2026)
+# Arsenal toolkit
 
-Tools for the six-month roadmap (monthly NSE stock momentum, traded by hand), built from
-the papers that were in the repo on 21 Dec 2026. What was copied, what was built and what
-still waits for a paper is in **TOOLS_STATUS.md**.
+Tools to run the monthly NSE momentum strategy with real money at Zerodha, plus the
+practice pieces the roadmap asks you to build and check yourself.
 
-Built without you watching, so every choice I made is written down here; change any of
-them.
+## Production tools vs practice tools
 
-## Quick start
+| | Production (use these to trade) | Practice (learning, per the roadmap) |
+|---|---|---|
+| Backtests | `scripts/backtest.py`: **bt** (pmorissette/bt) with **OpenAlgo's** Indian cost model | `arsenal/backtest/engine.py`: the draft you rewrite in phase 2 |
+| Orders | `scripts/monthly_session.py`: Kite basket, CSV, limits, records | `scripts/make_order_list.py`: prints a list for any past date |
+| After trading | `scripts/import_fills.py`, `scripts/monthly_review.py` | - |
+| Data | `scripts/update_data.py`: EOD2 sync, never-delete mirror, rebuild | `scripts/build_db.py` |
+
+The two backtest engines are kept on purpose: `tests/test_bt_engine.py` checks that they
+agree (same 69 trades on test data, monthly correlation above 0.99 once the open/close
+valuation timing is aligned). When they disagree, one of them has a bug.
+
+Nothing here places an order by itself. The session writes a page with Kite baskets; you
+confirm every order in Kite. That needs no static IP (NSE's retail-algo circular makes a
+static IP mandatory only for API order placement).
+
+## Install
+
+Python 3.12 (bt ships Windows wheels for it):
 
 ```bash
 pip install -r requirements.txt
-python -m pytest -q                       # 50 tests: costs, backtester, cheat detectors, data
-python scripts/make_order_list.py --date 2022-12-30 --cash 25000   # practice session
+python -m pytest -q          # 79 tests, about a minute
 ```
 
-Reports already generated (open the README.md in each folder):
+## One-time setup for trading
 
-* `reports/data_checks/`: data quality, Cont's stylized facts, spreads, split repairs
-* `reports/momentum_insample/`: momentum vs roadmap phase 3 tests, in-sample only
+1. **EOD2** (daily NSE data), in its own folder and its own environment because it pins
+   older pandas:
+   ```bash
+   git clone --recurse-submodules https://github.com/BennyThadikaran/eod2.git
+   cd eod2 && python -m venv .venv && .venv\Scripts\pip install -r requirements.txt
+   ```
+2. **Kite Connect app** for one-click baskets: developers.kite.trade, sign up, create an
+   app (Personal plan is free). Copy `live_settings.example.json` to
+   `data/live_settings.json` and put the app's **API key** in `kite_api_key`. Never put
+   the API secret in a file; it is only needed for the optional `--kite` read mode, from
+   the `KITE_API_SECRET` environment variable. Zerodha's docs do not say whether a free
+   Personal key works for baskets: if Kite refuses it, use `orders.csv` by hand.
+3. Check the other settings in `data/live_settings.json`: `n_hold` (10; 5 for a smaller
+   account), `money_cap`, `worst_backtest_fall` (your stop rule), `variety`
+   (`regular`, or `amo` to place after hours for the next open).
 
-## What is in the box
+## The monthly routine
 
-| Folder | What |
-|---|---|
-| `data/arsenal.db` | SQLite: 2,812 NSE equities (143 no longer trading) + 169 indices, daily from 1995 to 18 Dec 2026, 8.2 million rows. Split/bonus-adjusted prices, raw and adjusted volume, dividends, corporate actions, a log of every repair |
-| `data/raw/eod2_delisted/` | 252 stock files EOD2 deleted after delisting, recovered from git history |
-| `data/trial_log.db` | Every backtest run so far (14) and every read of the hold-out (4, all data-quality checks) |
-| `arsenal/data/` | store, corporate actions, split repair, data checks, universe, liquidity |
-| `arsenal/costs.py` | Zerodha and Groww delivery charges, matches the roadmap's table to the rupee |
-| `arsenal/backtest/` | draft engine, hold-out lock, trial log, phase 3 validation harness |
-| `arsenal/stats/` | metrics, bootstrap, Sharpe significance (PSR/DSR/PBO via pypbo) |
-| `arsenal/strategy/momentum.py` | the roadmap's momentum rules, NSE-style score |
-| `arsenal/trading/` | buy/sell list, the roadmap's limits table as code, trade record |
-| `scripts/` | build_db, run_data_checks, run_momentum_insample, make_order_list, recover_delisted.sh, fetch_on_laptop |
-| `third_party/` | copied as-is with licences: EOD2 (GPL-3), eod2_utils corporate actions (GPL-3), pypbo (AGPL-3), marketcalls india-index-pit-universe (MIT). bidask, arch and statsmodels come from PyPI |
-
-## Choices I made for you (change them in one place)
-
-* **Hold-out starts 1 Jan 2023** (`arsenal/config.py`): four years, the roadmap's 3-4.
-  Loaders refuse later dates unless you give a reason, and every unlock is logged. The
-  hold-out has NOT been used for any strategy result.
-* **Universe**: each month-end, the 200 main-board stocks with the highest median daily
-  traded value over the previous 126 sessions (needs 100+ trading days; BZ series out).
-* **Backtester defaults**: Rs 25,000, Zerodha, 0.10% slippage per side, decide at close,
-  trade next open, dividends paid in cash, a stock that stops trading while held is sold
-  at its last price minus 30% (Shumway 1997's average delisting return).
-* **No trims**: for momentum, `trade_band=1.0`: a stock you keep is never trimmed or
-  topped up (roadmap: "buy equal amounts", "sell only when a stock has fallen well down").
-* **Costs**: today's charges applied to all history (what you will pay, not what was paid).
-
-## Things I found that change the plan
-
-1. **EOD2 never adjusted many pre-2011 splits.** ITC falls 93% on 21 Sep 2005 in the raw
-   data (its 10:1 split plus 1:2 bonus). I repaired 128 such events automatically (124
-   before 2011), each one logged in the `repairs` table with the evidence (price ratio, volume
-   jump, no scheme or rights issue nearby). 491 smaller or ambiguous cases are flagged, not
-   changed: `reports/data_checks/split_repair_candidates.csv`. Most flags in large caps are
-   real crashes (Infosys 2013, IndusInd March 2020), so leave them unless one looks wrong.
-2. **EOD2 adjusts prices but not volume** for splits, so turnover before a split was
-   understated. `adj_volume` and `traded_value` fix that; the universe uses them.
-3. **Demergers and rights issues are not adjusted** (85 and 43 days with 20%+ moves, e.g.
-   Vedanta 30 Apr 2026). These are fake losses on those days. Listed in
-   `jumps_over_20pct.csv`.
-4. **Survivorship is only partly fixed.** eod2_data's history starts in May 2023, so only
-   stocks delisted from about mid-2022 are recovered. Everything delisted from 1995 to
-   2021 is missing. In-sample results (2006-2022) are therefore biased upward. The
-   hold-out years are close to survivorship-free.
-5. **The roadmap's "Sharpe 0.5 needs 16 years, 1.0 needs about four"** uses the simple
-   standard error. Lo (2002)'s IID formula gives about 18 and 6 years. Paper 025 will settle it.
-6. **"Stop at 1.5x the worst backtest fall" breaks** when 2008 is in the sample: the
-   momentum backtest's worst fall is 74%, so 1.5x is 110%. The report gives a usable
-   alternative from the same data (bootstrap worst fall within a year: 95th percentile 46%).
-7. **Daily-bar spread estimators cannot measure large-cap spreads stock by stock**
-   (signed EDGE estimates are negative for 42% of the top 200). The group mean is about
-   0.08-0.13%; the backtest's 0.10% per side is deliberately above half of that.
-8. **Churn is the killer on a small account.** Random picks with a fresh draw each month
-   lose about 23% a year to costs at Rs 25,000; without costs they match the universe
-   average (the roadmap's phase 2 test passes).
-
-## Momentum, in-sample only (2006-2022, survivorship-biased, hold-out untouched)
-
-Roadmap rules as written: top 10 by NSE-style score, equal amounts, monthly check, sell
-below rank 30, Rs 25,000, all charges.
-
-* CAGR 25.3%, Sharpe 0.97 (90% bootstrap band 0.53-1.45), worst fall -74% (2008).
-* Top-200 equal weight, no costs: CAGR 10.1%.
-* Passes: look-ahead check, one-day-delay check, costs doubled (24.0%), every setting
-  moved 25% (21.8%-29.7%), 30-stock replica vs the published index (daily correlation 0.92).
-* 12 versions logged. The roadmap's hold-out test (beat Nifty 200 with dividends, one look) is
-  still ahead: it needs the TRI from `scripts/fetch_on_laptop.py`.
-
-These are in-sample numbers on data that is missing its failures. Treat them as "the code
-works", not "the strategy works".
-
-## What I could not do here
-
-* **NSE, niftyindices, IIMA and Zerodha sites were blocked** from the build machine. So:
-  no Nifty 200 TRI (needed for the hold-out benchmark), no IIMA factor cross-check, no
-  bhavcopy backfill of older delistings. `scripts/fetch_on_laptop.py` downloads the TRIs
-  on your laptop (untested here); the IIMA file is a manual download.
-* **OpenAlgo's cost model** was the copy-first choice, but installing it was blocked, so
-  `arsenal/costs.py` is a small own module checked against the roadmap's table and both
-  brokers' pages (21 Dec 2026).
-* **Statistics waiting for papers**: Deflated Sharpe and PBO are pypbo's code copied unchanged
-  and only the PSR formula is verified. Check them against 025, 026 and 030 when you add those.
-* **NSE momentum methodology document** not in the repo: the score follows the roadmap
-  and NSE's public description. Check the volatility window, any skipped month and the
-  eligibility filters (all parameters in `MomentumParams`).
-
-## Your checking routine (roadmap: "After June: the LLM codes, you verify")
-
-1. `python -m pytest -q`: all green before and after any change.
-2. `python scripts/run_data_checks.py` after each data update: read the counts.
-3. Rewrite `arsenal/backtest/engine.py: run()` yourself (roadmap phase 2); the tests in
-   `tests/test_engine.py` are the hand calculations your version must match.
-4. Every new idea goes through `backtest.validate.run_logged` so the trial count stays honest.
-
-## Updating the data
+After the close on your session day (the roadmap: the last trading day of the month):
 
 ```bash
-git clone https://github.com/BennyThadikaran/eod2_data.git ../eod2_data   # or git pull
-bash scripts/recover_delisted.sh            # optional: refresh delisted files
-python scripts/build_db.py --eod2 ../eod2_data
-python scripts/run_data_checks.py
+# 1. data (about 3 minutes after EOD2's own sync)
+python scripts/update_data.py --eod2 ..\eod2 --eod2-python ..\eod2\.venv\Scripts\python.exe
+
+# 2. orders: download holdings from Kite (Holdings > download) and read cash from Funds
+python scripts/monthly_session.py --holdings holdings.csv --cash 3150
+#    first session: python scripts/monthly_session.py --cash 25000
+#    practise first: add --paper
 ```
+
+3. Open `sessions/<date>/basket.html` in your browser. Press **SELL basket**, check and
+   confirm in Kite. Then **BUY basket**. With `variety: amo`, do this the same evening
+   and the orders go in at the next open; otherwise place them after 9:15 the next
+   morning. If Kite shows insufficient funds for the buys, wait for the sells to fill.
+4. The day after (or once the orders filled): download the tradebook from Console
+   (Reports > Tradebook) and a fresh holdings file, then
+   ```bash
+   python scripts/update_data.py --eod2 ..\eod2 --eod2-python ...   # so the fill-day opens exist
+   python scripts/import_fills.py --session <date> --tradebook tradebook.csv \
+       --charges <contract note total> --holdings-before holdings.csv --holdings-after holdings_new.csv
+   ```
+   It matches fills to the plan, flags anything you traded that the script did not ask
+   for, compares your costs with what the backtest assumed (charges plus 0.10% slippage
+   from the open), and checks the broker's holdings against what you should hold.
+5. `python scripts/monthly_review.py`: performance with deposits stripped out, fall from
+   peak against your stop, costs against the assumption, and the same rules replayed on
+   bt over your live dates. A gap of more than a few percent a year means something in
+   execution or discipline went wrong.
+
+What the session refuses to do (any of these blocks every order):
+data more than 5 days old; a stock you hold or are buying moved 20%+ yesterday with no
+known corporate action; an order outside the top 200; a limit price more than 1% from
+the last close; one stock above 1/n + 2% of equity; buys costing more than your cash plus
+sells; more than 10 orders; a fall from peak past your stop level; the file `data/KILL`
+existing (create it to stop everything).
+
+Choices it makes: sells anything ranked below 30th or out of the universe, never trims
+or tops up a stock it keeps, splits free cash equally across new entries, skips a stock
+whose one share costs more than a position and takes the next one, then spends cash left
+idle by whole shares one share at a time in rank order. Limit prices are last close
+±0.5%, rounded to NSE's tick size; trade-to-trade (BE series) stocks get Kite's `-BE`
+symbol.
+
+## Backtesting
+
+```bash
+python scripts/backtest.py --reason "why I am running this, written before I look"
+python scripts/backtest.py --n-hold 5 --exit-rank 20 --reason "fewer stocks for Rs 25k"
+```
+
+* Engine: bt, trading at each next open, whole shares, total-return prices (dividends
+  reinvested), delisted holdings marked down 30% (Shumway 1997).
+* Charges: OpenAlgo's `trade_cost` (Zerodha preset, NSE delivery, its 1 Apr 2026
+  schedule) plus the Rs 15.34 DP fee per sale, plus 0.10% slippage. It agrees with
+  `arsenal/costs.py` and the roadmap's table to the paisa (tests).
+* Every run is logged in `data/trial_log.db`; dates from 2023 on need
+  `--unlock-holdout "<reason>"`, also logged. The roadmap allows one look.
+* Benchmark: NIFTY 200 TRI once `data/external/nifty_200_tri.csv` exists (from
+  `scripts/fetch_on_laptop.py`), else the price index with a warning.
+
+Reference run (reports/backtests/20261221-235017): roadmap rules, 2006-2022, CAGR 26.0%,
+Sharpe 0.88, worst fall -77%. NIFTY 200 price index 2012-2022: 11.8% (no dividends).
+In-sample and survivorship-biased (see below): "the code works", not "the strategy works".
+
+## Data
+
+`data/arsenal.db` (SQLite): 2,812 NSE equities (143 no longer trading) + 169 indices,
+daily from 1995, split/bonus-adjusted prices, raw and adjusted volume, dividends,
+corporate actions, and a log of 128 repaired splits. `scripts/update_data.py` keeps it
+current and, from now on, never loses a stock EOD2 deletes after delisting.
+
+Known limits (details in reports/data_checks/README.md):
+1. Stocks delisted before mid-2022 are missing, so backtests before then look better than
+   they should. Delistings from mid-2022 on are in.
+2. Demergers and rights issues are not price-adjusted (fake one-day losses on those days).
+3. Corporate actions after July 2026 come only from `--refresh-actions` (jugaad-data, on
+   your laptop); without it, dividends after July 2026 are missing from backtests.
+
+## Files still on your laptop
+
+The first toolkit's `.gitignore` excluded `data/external/`, so the NIFTY TRI CSVs and
+the IIMA files never reached GitHub. That line is gone. Put them in `data/external/` and
+push. Then:
+* `scripts/backtest.py` and `scripts/monthly_review.py` use `nifty_200_tri.csv`
+* `python scripts/factor_check.py --iima data/external/<monthly file>`: the tracker's
+  phase 2 test (our momentum factor against IIMA's)
+
+## Git
+
+`.gitignore` keeps your trading records out of the repo (sessions/, trade_record.db,
+live_settings.json, the Kite token) because the repo is public, plus the 450 MB EOD2
+mirror. `data/arsenal.db` is in LFS now; each rebuild changes the whole file, and every
+committed version takes LFS storage. Commit it rarely, or stop tracking it: every input
+to rebuild it is in the repo or in EOD2.
+
+## Earlier findings that still apply
+
+* EOD2 never adjusted many pre-2011 splits (ITC shows -93% on 21 Sep 2005); 128 are
+  repaired automatically, 491 doubtful cases are listed, not changed.
+* EOD2 adjusts prices but not volume for splits; `adj_volume` fixes it.
+* The roadmap's "Sharpe 0.5 needs 16 years, 1.0 needs four" uses the simple standard
+  error; Lo (2002)'s IID formula gives about 18 and 6.
+* "Stop at 1.5x the worst backtest fall" gives 110% with 2008 in the sample; the default
+  stop here is the bootstrap 95th-percentile one-year fall, 46%. Set your own.
+* Daily-bar spread estimators cannot measure large-cap spreads stock by stock; the group
+  mean is about 0.08-0.13%, under the 0.10%-per-side slippage assumed.
+* Churn kills a small account: random monthly reshuffles lose about 23% a year to costs
+  at Rs 25,000.
+
+Practice material from the first build is unchanged: `reports/data_checks/`,
+`reports/momentum_insample/`, `scripts/run_data_checks.py`,
+`scripts/run_momentum_insample.py`, and `TOOLS_STATUS.md`.

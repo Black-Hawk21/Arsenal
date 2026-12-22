@@ -122,7 +122,8 @@ def _paise(x: pd.Series) -> list:
 
 
 def build(out_db: Path, eod2_root: Path, history_dir: Path | None, actions_db: Path,
-          kinds=("equity", "index"), verbose: bool = True) -> dict:
+          kinds=("equity", "index"), verbose: bool = True,
+          actions_extra: Path | None = None) -> dict:
     """Build the SQLite store from scratch. Returns a summary dict."""
     out_db = Path(out_db)
     out_db.parent.mkdir(parents=True, exist_ok=True)
@@ -131,7 +132,7 @@ def build(out_db: Path, eod2_root: Path, history_dir: Path | None, actions_db: P
     files = discover(Path(eod2_root) / "daily", history_dir,
                      Path(eod2_root) / "isin_symbol_map.json")
     files = files[files["kind"].isin(kinds)].reset_index(drop=True)
-    actions = act.load_actions(actions_db)
+    actions = act.load_actions(actions_db, actions_extra)
     by_sym = {s: g for s, g in actions.groupby("symbol")}
 
     con = sqlite3.connect(str(out_db))

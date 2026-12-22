@@ -1,0 +1,12 @@
+{
+  "kite_api_key": "",
+  "n_hold": 10,
+  "exit_rank": 30,
+  "money_cap": 25000.0,
+  "worst_backtest_fall": 0.46,
+  "stop_multiple": 1.0,
+  "limit_offset": 0.005,
+  "max_data_age_days": 5,
+  "variety": "regular",
+  "broker": "zerodha"
+}

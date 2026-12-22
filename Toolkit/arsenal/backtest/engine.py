@@ -146,7 +146,6 @@ def run(strategy: Strategy, data: MarketData, start, end, settings: Settings | N
     syms = list(data.close.columns)
     col = {s: j for j, s in enumerate(syms)}
     O = data.open.to_numpy(dtype=float)
-    C = data.close.to_numpy(dtype=float)
     Cf = data.close.ffill().to_numpy(dtype=float)
     D = data.dividend.to_numpy(dtype=float)
     last_trade = data.last_trade.reindex(syms)

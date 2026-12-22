@@ -1,6 +1,12 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+# personal trading records and settings: keep them out of a public repo
+sessions/
 data/trade_record.db
-data/external/
+data/live_settings.json
+data/kite_session.json
 data/KILL
+# large and rebuilt on your machine
+data/raw/eod2_mirror/
+data/*.building.db

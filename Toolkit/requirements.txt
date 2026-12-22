@@ -1,9 +1,14 @@
+# Python 3.12 recommended (bt publishes Windows wheels for it)
 pandas>=2.2
 numpy>=1.26
 scipy>=1.11
 statsmodels>=0.14
 arch>=7.0
 bidask>=2.0
+bt>=1.4            # production backtest engine (pmorissette/bt, MIT)
+openalgo>=2.4      # Indian charges model (marketcalls/openalgo, MIT)
+kiteconnect>=5.2   # Zerodha's official client, read-only use (optional)
+openpyxl>=3.1      # Console .xlsx downloads
 matplotlib>=3.8
 tabulate>=0.9
 pytest>=8.0
@@ -11,3 +16,5 @@ pytest>=8.0
 joblib
 psutil
 seaborn
+# on your laptop only (NSE access): total-return indices and new corporate actions
+# jugaad-data
