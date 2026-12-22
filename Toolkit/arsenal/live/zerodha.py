@@ -22,6 +22,7 @@ from pathlib import Path
 import pandas as pd
 
 from .. import config
+from ..data.external import parse_dates
 
 SUFFIX = re.compile(r"-(BE|BZ|BL|IL|SM|ST|EQ)$", re.I)
 TOKEN_FILE = config.DATA_DIR / "kite_session.json"
@@ -105,7 +106,7 @@ def read_tradebook(path) -> pd.DataFrame:
     px = _col(df, "price")
     dt = _col(df, "trade_date", "trade date", "date")
     t = pd.DataFrame({
-        "trade_date": pd.to_datetime(df[dt], dayfirst=True, format="mixed", errors="coerce").dt.date,
+        "trade_date": parse_dates(df[dt].to_numpy()).dt.date.to_numpy(),
         "symbol": [nse_symbol(s) for s in df[sym]],
         "side": df[side].str.strip().str.lower(),
         "qty": [_num(x) for x in df[qty]],

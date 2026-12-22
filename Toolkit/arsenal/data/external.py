@@ -30,21 +30,35 @@ def load_tri(name: str = "NIFTY 200", path: Path | None = None) -> pd.Series:
     dcol = next(c for c in df.columns if "date" in c.lower())
     vcol = next(c for c in df.columns if "total" in c.lower() or "tri" in c.lower())
     s = pd.Series(pd.to_numeric(df[vcol].astype(str).str.replace(",", ""), errors="coerce").to_numpy(),
-                  index=pd.to_datetime(df[dcol], dayfirst=True, format="mixed", errors="coerce"),
+                  index=pd.DatetimeIndex(parse_dates(df[dcol])),
                   name=f"{name} TRI")
     s = s[s.index.notna()].dropna()
     return s[~s.index.duplicated()].sort_index()
 
 
+def parse_dates(col) -> pd.Series:
+    """Dates in whatever form Indian sources use. ISO (2027-05-03) is read as ISO; only
+    other forms (03-05-2027, 03 May 2027) are read day first."""
+    x = pd.Series(col).astype(str).str.strip()
+    iso = x.str.fullmatch(r"\d{4}-\d{2}-\d{2}([ T].*)?")
+    out = pd.to_datetime(x.where(iso).str[:10], format="%Y-%m-%d", errors="coerce")
+    rest = ~iso
+    if rest.any():
+        out[rest] = pd.to_datetime(x[rest], dayfirst=True, format="mixed", errors="coerce")
+    return out
+
+
 def _parse_dates(col: pd.Series) -> pd.DatetimeIndex:
     x = col.astype(str).str.strip()
+    if x.str.fullmatch(r"\d{4}-\d{2}").all():     # YYYY-MM (IIMA monthly)
+        return pd.to_datetime(x, format="%Y-%m") + pd.offsets.MonthEnd(0)
     if x.str.fullmatch(r"\d{6}").all():          # YYYYMM
         return pd.to_datetime(x, format="%Y%m") + pd.offsets.MonthEnd(0)
     if x.str.fullmatch(r"\d{8}").all():          # YYYYMMDD
         return pd.to_datetime(x, format="%Y%m%d")
     if x.str.fullmatch(r"\d{4}").all():          # YYYY
         return pd.to_datetime(x, format="%Y") + pd.offsets.YearEnd(0)
-    return pd.to_datetime(x, dayfirst=True, format="mixed", errors="coerce")
+    return pd.DatetimeIndex(parse_dates(x))
 
 
 def load_iima(path) -> pd.DataFrame:

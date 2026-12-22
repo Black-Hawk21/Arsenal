@@ -133,7 +133,8 @@ def load_actions(db_path: Path, extra_csv: Path | None = None) -> pd.DataFrame:
     df = pd.DataFrame(out)
     if extra_csv is not None and Path(extra_csv).exists():
         x = pd.read_csv(extra_csv)
-        x["ex_date"] = pd.to_datetime(x["ex_date"], dayfirst=True, format="mixed", errors="coerce")
+        from .external import parse_dates
+        x["ex_date"] = parse_dates(x["ex_date"]).to_numpy()
         x = x.dropna(subset=["ex_date"])
         seen = set(zip(df["symbol"], df["ex_date"], df["subject"].str.lower()))
         add = [_row(r.symbol, r.subject, r.ex_date) for r in x.itertuples()

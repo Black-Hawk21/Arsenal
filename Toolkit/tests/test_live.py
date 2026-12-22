@@ -90,6 +90,7 @@ def test_read_tradebook_vwap(tmp_path):
                  "INFY,INE009A01021,2027-05-03,NSE,EQ,EQ,buy,false,1,1503,2,10,2027-05-03T09:15:03\n"
                  "ITC,INE154A01025,2027-05-03,NSE,EQ,EQ,sell,false,40,400,3,11,2027-05-03T09:15:04\n")
     t = zerodha.read_tradebook(f)
+    assert (pd.to_datetime(t["trade_date"]) == pd.Timestamp("2027-05-03")).all()  # not 5 March
     infy = t[t.symbol == "INFY"].iloc[0]
     assert infy["qty"] == 3 and infy["vwap"] == pytest.approx(1501.0)
 
@@ -176,3 +177,15 @@ def test_stale_data_blocks_session(tmp_path, monkeypatch):
     st = session.LiveSettings(max_data_age_days=5)
     r = session.run({}, 25_000, settings=st, today=pd.Timestamp("2027-02-01").date(), write=False)
     assert any("data check" in b for b in r.blocked)
+
+
+def test_parse_dates_iso_and_day_first():
+    d = external.parse_dates(["2027-05-03", "03-05-2027", "03 May 2027", "2027-05-03T09:15:02"])
+    assert (d == pd.Timestamp("2027-05-03")).all()
+
+
+def test_load_iima_daily_iso(tmp_path):
+    f = tmp_path / "d.csv"
+    f.write_text("Date,SMB,HML,WML,MF,RF\n1993-10-01,1.4,1.3,-0.6,NA,NA\n1993-10-04,0.3,0.3,-0.6,-0.9,0.02\n")
+    d = external.load_iima(f)
+    assert d.index[0] == pd.Timestamp("1993-10-01") and d.index[1] == pd.Timestamp("1993-10-04")
